@@ -1,0 +1,13 @@
+<archive>/10_archive/IoTJ_v1/S3/IoTJ-s3-final.bundle is okay
+The bundle contains these 10 refs:
+48909e20664c9fb3ae6240197326686ee15b52ea refs/heads/codex/s1-environment
+8f05133a80b947c3e3d6a523f244c4ddf47c04e8 refs/heads/codex/s2-theory
+2c082a3e0a0ff969967a9813ed811c6dfb082ecd refs/heads/codex/s3-pilot
+5fa2555996e79fa4e24c25196d07aa8398d4e856 refs/heads/main
+5f185cc3bda7eea6462532fb076916ec352188bb refs/tags/iotj-s0-r01
+8c31f06dc436a8dbbbfbd0970c61dba2001d8aec refs/tags/iotj-s1-r01
+4b38d3336be35d46208b07b4cd236e3219e72bf3 refs/tags/iotj-s2-r01
+a5b95204dbff38725106c7dbd2e187083d3103e2 refs/tags/iotj-s2-r02
+efa1031213947c6eae64b6e218728878fb91f6cf refs/tags/iotj-s3-r01
+2c082a3e0a0ff969967a9813ed811c6dfb082ecd HEAD
+The bundle records a complete history.

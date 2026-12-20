@@ -1,0 +1,7 @@
+configs/experiments.json: OK
+configs/protocol.json: OK
+fixtures/acceptance.json: OK
+templates/run_manifest.json: OK
+templates/审核记录.md: OK
+templates/输出字段.md: OK
+templates/进度回报.md: OK

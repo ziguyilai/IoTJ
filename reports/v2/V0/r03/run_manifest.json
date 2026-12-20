@@ -1,0 +1,225 @@
+{
+  "template_only": false,
+  "protocol": "IoTJ-delivery-v2.0",
+  "run_id": "Z00-r03",
+  "round": "r03",
+  "stage": "V0",
+  "experiment": "Z00",
+  "profile": "archive",
+  "method": [
+    "RESTORE"
+  ],
+  "scenario_overrides": {},
+  "root": "N/A: offline verification only, no training or new split",
+  "trial": "N/A: offline verification only, no training or new split",
+  "information": "Archived inputs or synthetic analytic examples only",
+  "mode": "offline",
+  "acquisition": {
+    "limit": "N/A: offline verification only, no training or new split",
+    "actual": "N/A: offline verification only, no training or new split",
+    "stop_reason": "N/A: offline verification only, no training or new split"
+  },
+  "started_at_utc": "2026-12-20T14:22:12.078768+00:00",
+  "finished_at_utc": "2026-12-20T14:22:13.828380+00:00",
+  "status": "passed",
+  "source_commit": "9af59282017f0c997b118c810e59fc9a2b06cb38",
+  "git_branch": "codex/v2-exact",
+  "clean_before_run": true,
+  "entry_command": "\"$PY\" -m delivery.v2.restore --archive \"$OLD\" --out \"$DEST\"/Z00-r03",
+  "replay_command": "\"$PY\" -m delivery.v2.restore --archive \"$OLD\" --out \"$DEST\"/Z00-r03",
+  "working_directory_relative": ".",
+  "protocol_sha256": "2b339526de379d153d2b43420c73e90951c52fa7f2bbbdb2a7f16ccd400e815d",
+  "matrix_sha256": "827a5b33b71264fbd4297d48e411377a7e7f64ac14a1159b2cb5f9201910ce4f",
+  "resolved_config_path": "resolved.json",
+  "resolved_config_sha256": "47952fed187c82483d8354ef2981dcbfdf45f0ccc53b712d359b924942c638fe",
+  "lockfile_sha256": "971d0729481ae49b1d2b2920a636ab176ff8175df68fed65526afdc781413178",
+  "host": {
+    "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "gpu": "disabled",
+    "threads": 1,
+    "python": "3.11.15",
+    "libraries_path": "dependencies.txt",
+    "deterministic_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    }
+  },
+  "data": {
+    "source": "archive",
+    "authorization": "project v2 first round",
+    "observed_fields": [],
+    "feature_fit_split": "N/A: offline verification only, no training or new split",
+    "split_counts": {},
+    "trajectory_sha256": {
+      "train": "N/A: offline verification only, no training or new split",
+      "validation": "N/A: offline verification only, no training or new split",
+      "calibration": "N/A: offline verification only, no training or new split",
+      "test": "N/A: offline verification only, no training or new split"
+    },
+    "seed_streams_path": "N/A: offline verification only, no training or new split",
+    "split_leakage_check_path": "N/A: offline verification only, no training or new split"
+  },
+  "learning": {
+    "selected_checkpoint_sha256": "N/A: offline verification only, no training or new split",
+    "selection_criterion": "N/A: offline verification only, no training or new split",
+    "selection_split": "N/A: offline verification only, no training or new split",
+    "training_steps": "N/A: offline verification only, no training or new split",
+    "interactions": "N/A: offline verification only, no training or new split",
+    "updates": "N/A: offline verification only, no training or new split",
+    "tuning_trials": "N/A: offline verification only, no training or new split"
+  },
+  "evaluation": {
+    "timing_mode": "offline",
+    "time_limit_ms": "N/A: offline verification only, no training or new split",
+    "violations": "N/A: offline verification only, no training or new split",
+    "timeouts": "N/A: offline verification only, no training or new split",
+    "failed_shifts": "N/A: offline verification only, no training or new split",
+    "metrics_path": "summary.json",
+    "comparison_group": [
+      "RESTORE"
+    ]
+  },
+  "files": [
+    {
+      "relative_path": "after.log",
+      "role": "after",
+      "byte_count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "before.log",
+      "role": "before",
+      "byte_count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "branch.log",
+      "role": "branch",
+      "byte_count": 42,
+      "sha256": "545d4c70c38a91d34e0af860d3fc772e5c0e03813a2fb67024935f3bc9c39468",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "bundle.log",
+      "role": "bundle",
+      "byte_count": 761,
+      "sha256": "6ea9dfa96334e8e9f1626eadc3167786e635caf8d802b2810dcea7c3f73b83f9",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "clone.log",
+      "role": "clone",
+      "byte_count": 20,
+      "sha256": "1b35088e18ec63221741c95528ffda12b9a4644c4d529bf7424937a743fb5c34",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "collect.log",
+      "role": "collect",
+      "byte_count": 2504,
+      "sha256": "e628af7340138957f6f870a4aa2d654b3794841d201dae155839016fcfc35ea8",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "dependencies.txt",
+      "role": "dependencies",
+      "byte_count": 243,
+      "sha256": "32205fbb2bbca1d0888b3cabadb20b187cad7b9aa8d94a16ffc62c4b20b95710",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "fsck.log",
+      "role": "fsck",
+      "byte_count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "head.txt",
+      "role": "head",
+      "byte_count": 41,
+      "sha256": "ce48d0e57b9360aa811f05174ea2a8f72d6156e5f00915f58cd0e22534f98509",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "legacy-pytest.log",
+      "role": "legacy-pytest",
+      "byte_count": 99,
+      "sha256": "0307ffd78c6cb80f3c7f1924f32badd2ef24e10cae0c31ea5cfe0edb4bc9987c",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "legacy-validate.log",
+      "role": "legacy-validate",
+      "byte_count": 82,
+      "sha256": "ba0f1b7158f3e1befde0b10fd9a8b6caadcd03664f46a881b6f91eadfc0ff0a4",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "refs.txt",
+      "role": "refs",
+      "byte_count": 645,
+      "sha256": "739c168d0951d4b24efe88c4f1d070f638cf0a026f4412d5f972cdfd454c74fd",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "resolved.json",
+      "role": "resolved",
+      "byte_count": 8886,
+      "sha256": "47952fed187c82483d8354ef2981dcbfdf45f0ccc53b712d359b924942c638fe",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "source-diff.log",
+      "role": "source-diff",
+      "byte_count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "subset.log",
+      "role": "subset",
+      "byte_count": 206,
+      "sha256": "663389f4c9cff79085539ab6ab5569ca328a6aec525df3df4b5d3e704e9dd04f",
+      "backup_id": "iotj-v2-v0-r03"
+    },
+    {
+      "relative_path": "summary.json",
+      "role": "summary",
+      "byte_count": 153,
+      "sha256": "419e16dff0c72013363774cef5845deca2f30b41d4d24f6ac24e9f09d09919be",
+      "backup_id": "iotj-v2-v0-r03"
+    }
+  ],
+  "exceptions": [
+    "Regenerated portable entry_command. Prior numerical outputs retained unchanged."
+  ],
+  "retry_of": "Z00-r02",
+  "review_notes": "Developer checks only. Pending human review.",
+  "task_id": "Z00",
+  "regime": "legacy",
+  "selector": "N/A: offline verification only, no training or new split",
+  "scenario_id": "归档只读",
+  "freeze_sha256": "N/A: offline verification only, no training or new split",
+  "implementation_version": "9af59282017f0c997b118c810e59fc9a2b06cb38",
+  "reused_from_run_id": "N/A: offline verification only, no training or new split",
+  "reference_hashes": {
+    "bundle": "024ccaf40bc698f1bb5e625f6d14b01a88e3e012ecc4eae5a906db69d85142b5",
+    "refs": "d8d0dcd73ecf05ba30b9a67a50f69b7cdcba1e1929e6307d010faa7baa90154c"
+  },
+  "split_role": "archive",
+  "variant": "legacy_validation",
+  "training_pool_hash": "N/A: offline verification only, no training or new split",
+  "purchased_ids_hash": "N/A: offline verification only, no training or new split",
+  "disclosure_cutoff": "N/A: offline verification only, no training or new split",
+  "branch_state": "clean",
+  "resource_limits": "N/A: offline verification only, no training or new split",
+  "first_divergence": "N/A: offline verification only, no training or new split",
+  "evidence_index_sha256": "8327dfe14edc1aa2eac82f3dc98edc1c170bdd29eaa42b8864c90245e177564c"
+}
