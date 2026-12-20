@@ -70,7 +70,11 @@ def start(args):
     dump(out/'resolved.json', dict(job=job, protocol=cfg, matrix_digest=sha(args.matrix)))
     (out/'dependencies.txt').write_text(cmd(sys.executable,'-c',
         'import importlib.metadata as m; print("\\n".join(sorted(d.name.lower()+"=="+d.version for d in m.distributions())))')+'\n')
-    check((out/'dependencies.txt').read_text().splitlines()==sorted(Path('requirements.lock').read_text().lower().splitlines()),'lock mismatch')
+    def pinned(path):
+        from packaging.utils import canonicalize_name
+        pairs = [line.split('==') for line in Path(path).read_text().splitlines()]
+        return sorted((canonicalize_name(name), version) for name, version in pairs)
+    check(pinned(out/'dependencies.txt') == pinned('requirements.lock'), 'lock mismatch')
     return cfg, job, now()
 
 
@@ -102,6 +106,9 @@ def finish(args, state, summary, extra):
              branch_state='clean', split_role=job['profile'], variant=job['check'] if 'check' in job else job['methods'],
              reference_hashes=refs, review_notes='Developer checks only. Pending human review.',
              information='Archived inputs or synthetic analytic examples only', mode='offline', **extra)
+    if args.id=='Z00' and out.name=='Z00-r02':
+        m['retry_of']='Z00-r01'
+        m['exceptions'].append('r01 stopped on distribution spelling. r02 canonicalizes names, exact versions unchanged.')
     m['host'].update(os=platform.platform(),cpu=next(x.split(':')[1].strip() for x in
         Path('/proc/cpuinfo').read_text().splitlines() if 'model name' in x),
         gpu='disabled',threads=1,python=platform.python_version(),libraries_path='dependencies.txt',
