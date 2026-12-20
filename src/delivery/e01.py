@@ -21,7 +21,7 @@ def run(p,e,root,folder):
         notes='Exact expectations. No sampled trajectories or real-time constraints. Indices are zero-based.'))
     man=read(BASE/'templates/run_manifest.json')
     cmd=shlex.join(['python','-m','delivery.cli','run','--id','E01','--root',str(root),'--out',str(folder)])
-    man.update(template_only=False,run_id=rid,round=1,stage='S2',experiment='E01',profile='tiny',
+    man.update(template_only=False,run_id=rid,round=2,stage='S2',experiment='E01',profile='tiny',
         method='joint verification',information='known discrete marginals and evaluation-only truth',
         root=root,mode='exact',started_at_utc=stamp(),status='interrupted',source_commit=git('rev-parse','HEAD'),
         git_branch=git('branch','--show-current'),clean_before_run=True,entry_command=cmd,
@@ -60,6 +60,7 @@ def run(p,e,root,folder):
         dump(folder/'diagnostics.json',diagnostics())
         dump(folder/'summary.json',result)
         print(result,flush=True)
+        man['retry_of']='IoTJ_E01_20261220_01'
         man['status']='completed'
         man['evaluation']['violations']=0
     except BaseException as exc:

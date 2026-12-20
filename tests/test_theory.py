@@ -48,3 +48,15 @@ def test_bellman_boundaries(T,K,n,c):
     assert len(initial)==3*data['initial']
     assert data['eq9_error']<1e-9
     assert data['eq17_violation']<1e-9
+
+def test_original_order_in_ties():
+    from delivery.dpcheck import verify
+    from delivery.io import read,PROTO
+    p=read(PROTO)
+    rows,initial,data=verify(p['model'],p['profiles']['tiny'])
+    end={r['order']:r for r in rows if r['method']=='ROBUST' and r['t']==2 and r['b']==1 and not r['load']}
+    assert end['AB']['S']==end['BA']['S']==(0,)
+    assert end['AB']['immediate']==1.5 and end['BA']['immediate']==.5
+    assert end['BA']['gap']==1 and end['AB']['gap']==0
+    assert abs(end['BA']['occupancy']-end['AB']['occupancy'])<1e-12
+    assert len(end)==16 and data['policies']['ROBUST']['loss']>0

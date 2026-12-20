@@ -22,8 +22,8 @@ Truth, seeds and all per-request records are evaluator-only. No online truth fee
 Run from clean source A after installing the locked environment and setting PYTHONPATH=src.
     python -m delivery.cli validate
     python -m pytest -q
-    python -m delivery.cli run --id E01 --root 1103 --out runs/E01-r1103-v01
-    python -m delivery.cli summarize --run runs/E01-r1103-v01
+    python -m delivery.cli run --id E01 --root 1103 --out runs/E01-r1103-v02
+    python -m delivery.cli summarize --run runs/E01-r1103-v02
 
 Exact deterministic verification, no trajectory samples or training. Joint tables have one run_id
 given by parent directory, summary and manifest, with relative file lists for each method.
@@ -31,7 +31,7 @@ F17.csv contains all permutations in itertools index order. F18.csv is fixed k=2
 grid_id joins grid.csv to grid_actions.csv. The two specified fixed costs are augmented by
 the midpoint; other prices are nondecreasing Cartesian low/mid/high combinations for each
 position. For zero price outside the terminal use nonterminal tie order. Terminal tie in F22.
-states.csv uses load 0 calm, 1 busy, class counts A B C D. Requests in canonical class order,
+states.csv uses load 0 calm, 1 busy, class counts A B C D. DP_TRUE uses count states. Policies use every original ordered request sequence,
 indices start at zero. For STATIC select at p=0, but evaluate R at BOTH valid continuation
 curves for Eq.17. ROBUST takes the three-candidate decision. Both receive exact single-column
 marginals only for instantaneous bounds; future curves for this theorem check use the true
