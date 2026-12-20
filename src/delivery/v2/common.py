@@ -88,10 +88,18 @@ def finish(args, state, summary, extra):
     code = cmd('git','rev-parse','HEAD')
     check(not cmd('git','status','--porcelain'), 'changes during run')
     refs = extra.pop('refs',{})
-    command = 'python -m delivery.v2.' + ('restore' if args.id=='Z00' else 'cli')+' '+shlex.join(sys.argv[1:])
-    for key in ('OLD','K','W'):
-        if os.getenv(key):
-            command = command.replace(os.environ[key], '+key+')
+    module='restore' if args.id=='Z00' else 'cli'
+    def portable(token):
+        # Quote each path as a shell variable plus a literal suffix.
+        paths=[('OLD',getattr(args,'archive',None)),
+               ('K',args.expected.parent.parent if getattr(args,'expected',None) else None),
+               ('DEST',out.parent)]
+        for key,folder in paths:
+            if folder is not None and Path(token).is_absolute() and Path(token).is_relative_to(folder):
+                tail=Path(token).relative_to(folder)
+                return '"$'+key+'"'+('' if str(tail)=='.' else '/'+shlex.quote(str(tail)))
+        return shlex.quote(token)
+    command = '"$PY" -m delivery.v2.'+module+' '+' '.join(map(portable,sys.argv[1:]))
     tag = 'iotj-v2-'+job['stage'].lower()+'-'+out.name.split('-')[-1]
     m.update(template_only=False, run_id=out.name, round=out.name.split('-')[-1],
              task_id=args.id, experiment=args.id, stage=job['stage'], profile=job['profile'],
@@ -109,6 +117,9 @@ def finish(args, state, summary, extra):
     if args.id=='Z00' and out.name=='Z00-r02':
         m['retry_of']='Z00-r01'
         m['exceptions'].append('r01 stopped on distribution spelling. r02 canonicalizes names, exact versions unchanged.')
+    if (args.id=='Z00' and out.name=='Z00-r03') or (args.id!='Z00' and out.name.endswith('-r02')):
+        m['retry_of']=args.id+('-r02' if args.id=='Z00' else '-r01')
+        m['exceptions'].append('Regenerated portable entry_command. Prior numerical outputs retained unchanged.')
     m['host'].update(os=platform.platform(),cpu=next(x.split(':')[1].strip() for x in
         Path('/proc/cpuinfo').read_text().splitlines() if 'model name' in x),
         gpu='disabled',threads=1,python=platform.python_version(),libraries_path='dependencies.txt',
