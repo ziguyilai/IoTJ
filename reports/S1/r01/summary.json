@@ -1,0 +1,93 @@
+{
+  "start": "2026-12-20T06:58:57.241899+00:00",
+  "end": "2026-12-20T06:58:57.279073+00:00",
+  "commit": "e092e612269956c716d767dab332ba85fa27f160",
+  "hashes": {
+    "train": "589c91ec91d1a2f7ccc7a3686cf150302457162911cd19f089176fbb4b161f36",
+    "validation": "68947cd073fb40ad388c62e0797270a16bb347f98e6a8fa0cee048e6a5df40ce",
+    "calibration": "599df3aa4ab01a35982681e1a7f4a2701a8b4d46ff748107a7130b5056d7cdfe",
+    "test": "45e3a88712f293c9992606dc6fff8f081b51d2eca9b0c9729dbdce550bab20bf"
+  },
+  "results": [
+    {
+      "run_id": "IoTJ_E00_20261220_01-PASS-limited",
+      "method": "PASS",
+      "timing_mode": "limited",
+      "n": 16,
+      "total": 183,
+      "mean": 11.4375,
+      "p95": 7,
+      "calls": 0,
+      "bytes": 0,
+      "timeouts": 0,
+      "violations": 0,
+      "first_validation_call_ms": 0.006307,
+      "latency_ms": [
+        0.0019825,
+        0.00241485,
+        0.00250395,
+        0.002521
+      ]
+    },
+    {
+      "run_id": "IoTJ_E00_20261220_01-NOW-limited",
+      "method": "NOW",
+      "timing_mode": "limited",
+      "n": 16,
+      "total": 139,
+      "mean": 8.6875,
+      "p95": 7,
+      "calls": 16,
+      "bytes": 16384,
+      "timeouts": 0,
+      "violations": 0,
+      "first_validation_call_ms": 0.010741,
+      "latency_ms": [
+        0.0038025,
+        0.00462475,
+        0.00476544,
+        0.00482
+      ]
+    },
+    {
+      "run_id": "IoTJ_E00_20261220_01-PASS-unlimited",
+      "method": "PASS",
+      "timing_mode": "unlimited",
+      "n": 16,
+      "total": 183,
+      "mean": 11.4375,
+      "p95": 7,
+      "calls": 0,
+      "bytes": 0,
+      "timeouts": 0,
+      "violations": 0,
+      "first_validation_call_ms": 0.006182,
+      "latency_ms": [
+        0.00298,
+        0.0034575499999999998,
+        0.0036140400000000002,
+        0.00365
+      ]
+    },
+    {
+      "run_id": "IoTJ_E00_20261220_01-NOW-unlimited",
+      "method": "NOW",
+      "timing_mode": "unlimited",
+      "n": 16,
+      "total": 139,
+      "mean": 8.6875,
+      "p95": 7,
+      "calls": 16,
+      "bytes": 16384,
+      "timeouts": 0,
+      "violations": 0,
+      "first_validation_call_ms": 0.012116,
+      "latency_ms": [
+        0.006500499999999999,
+        0.0073036,
+        0.007783980000000001,
+        0.007983
+      ]
+    }
+  ]
+}

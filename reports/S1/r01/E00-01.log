@@ -1,0 +1,9 @@
+..............................                                           [100%]
+30 passed in 0.04s
+[{"bytes":0,"calls":0,"first_validation_call_ms":0.006307,"latency_ms":[0.0019825,0.00241485,0.00250395,0.002521],"mean":11.4375,"method":"PASS","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_01-PASS-limited","timeouts":0,"timing_mode":"limited","total":183,"violations":0},{"bytes":16384,"calls":16,"first_validation_call_ms":0.010741,"latency_ms":[0.0038025,0.00462475,0.00476544,0.00482],"mean":8.6875,"method":"NOW","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_01-NOW-limited","timeouts":0,"timing_mode":"limited","total":139,"violations":0},{"bytes":0,"calls":0,"first_validation_call_ms":0.006182,"latency_ms":[0.00298,0.0034575499999999998,0.0036140400000000002,0.00365],"mean":11.4375,"method":"PASS","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_01-PASS-unlimited","timeouts":0,"timing_mode":"unlimited","total":183,"violations":0},{"bytes":16384,"calls":16,"first_validation_call_ms":0.012116,"latency_ms":[0.006500499999999999,0.0073036,0.007783980000000001,0.007983],"mean":8.6875,"method":"NOW","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_01-NOW-unlimited","timeouts":0,"timing_mode":"unlimited","total":139,"violations":0}]
+PASS-limited verified 64 requests, 16 shifts, W 183 calls 0
+NOW-limited verified 64 requests, 16 shifts, W 139 calls 16
+PASS-unlimited verified 64 requests, 16 shifts, W 183 calls 0
+NOW-unlimited verified 64 requests, 16 shifts, W 139 calls 16
+limited diff [0, 7, 7, 0, 0, 0, 7, 1, 3, 4, 3, 3, 1, 0, 7, 1]
+unlimited diff [0, 7, 7, 0, 0, 0, 7, 1, 3, 4, 3, 3, 1, 0, 7, 1]
