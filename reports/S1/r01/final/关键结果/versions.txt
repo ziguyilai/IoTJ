@@ -1,0 +1,46 @@
+2026-12-20T14:59:49+08:00
+43a858f (HEAD -> codex/s1-environment, tag: iotj-s1-r01) S1: archive E00 paired checks, run manifests and raw file index
+e092e61 S1: external streams, isolated observations, atomic settlement, E00 replay and independent ledger checks
+5fa2555 (tag: iotj-s0-r01, main) S0: verify clean local restore and pin checks
+65b1509 S0: lock IoTJ inputs, validation and isolated CPU environment
+43a858f69d6cde1a9f84f712e3e6a1734a812109 S1: archive E00 paired checks, run manifests and raw file index
+e092e612269956c716d767dab332ba85fa27f160 S1: external streams, isolated observations, atomic settlement, E00 replay and independent ledger checks
+5fa2555996e79fa4e24c25196d07aa8398d4e856 S0: verify clean local restore and pin checks
+65b15099a138783af0a6543c3d0f466b02212c4c S0: lock IoTJ inputs, validation and isolated CPU environment
+codex/s1-environment
+1987acabe4517226a8a348db12e72694be90f7aee10414e037529ea0e00be32d  configs/experiments.json
+44a15a1ccc7d75b02a2567b77e6bf18aaec94c849e3083b6a0200fd8b73ebd72  configs/protocol.json
+43f04046a19f028976f1290e04ce820ec365dad1e7b358d179e73fbb5fbd3d10  requirements.lock
+64b8882855da2c9b240f893aa9c1143fbe70c3d4e682fcbf0d64456edc9a57c6  /home/stella/R02_Research/10_archive/IoTJ_v1/iotj-s0-r01.bundle
+da15ea5d85424100a0d2cb806740bd252de45de277473d8b20d0471d6cd6a38c  /home/stella/R02_Research/10_archive/IoTJ_v1/iotj-s1-r01.bundle
+15500 /home/stella/R02_Research/10_archive/IoTJ_v1/iotj-s0-r01.bundle
+37078 /home/stella/R02_Research/10_archive/IoTJ_v1/iotj-s1-r01.bundle
+65b15099a138783af0a6543c3d0f466b02212c4c
+configs/experiments.json: OK
+configs/protocol.json: OK
+fixtures/acceptance.json: OK
+templates/run_manifest.json: OK
+templates/审核记录.md: OK
+templates/输出字段.md: OK
+templates/进度回报.md: OK
+IoTJ-delivery-1.0 ['E00', 'E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'E07', 'E08']
+..........                                                               [100%]
+10 passed in 0.01s
+Python 3.11.15
+43f04046a19f028976f1290e04ce820ec365dad1e7b358d179e73fbb5fbd3d10  requirements.lock
+Linux 6.8.0-149-generic
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  457G  264G  171G  61% /
+RESTORE_MATCH all 4 JSON inputs and all 15 CSV tables except IDs and elapsed_ms
+Restore checked on /dev/nvme0n1p2 only, not independent.
+Raw directory: /home/stella/R02_Research/04_experiments/IoTJ_E00_20261220_01
+Source: /home/stella/R02_Research/03_source/IoTJ_delivery
+Logs: /home/stella/R02_Research/07_logs/IoTJ_v1
+Review: reports/S1/r01
+Recovery from Stella, new output directory required:
+cd /home/stella/R02_Research/10_archive/IoTJ_v1/s1-review
+export PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+P=/home/stella/R02_Research/01_environment/IoTJ_v1/recovery/bin/python
+"$P" -m pytest -q
+"$P" -m delivery.cli run --id E00 --root 1103 --out /home/stella/R02_Research/04_experiments/IoTJ_E00_next
+"$P" audit.py /home/stella/R02_Research/04_experiments/IoTJ_E00_next

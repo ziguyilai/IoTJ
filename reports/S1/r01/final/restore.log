@@ -1,0 +1,24 @@
+43a858f69d6cde1a9f84f712e3e6a1734a812109
+HEAD is now at e092e61 S1: external streams, isolated observations, atomic settlement, E00 replay and independent ledger checks
+Using CPython 3.11.15
+Creating virtual environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/recovery
+Activate with: source /home/stella/R02_Research/01_environment/IoTJ_v1/recovery/bin/activate
+Using Python 3.11.15 environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/recovery
+Resolved 6 packages in 3ms
+Installed 6 packages in 45ms
+ + iniconfig==2.3.1
+ + numpy==2.2.6
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==8.4.2
+..............................                                           [100%]
+30 passed in 0.12s
+[{"bytes":0,"calls":0,"first_validation_call_ms":0.006374,"latency_ms":[0.0018995,0.00241795,0.0026474400000000005,0.002733],"mean":11.4375,"method":"PASS","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_restore01-PASS-limited","timeouts":0,"timing_mode":"limited","total":183,"violations":0},{"bytes":16384,"calls":16,"first_validation_call_ms":0.012798,"latency_ms":[0.0063490000000000005,0.0069586,0.00707263,0.007112],"mean":8.6875,"method":"NOW","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_restore01-NOW-limited","timeouts":0,"timing_mode":"limited","total":139,"violations":0},{"bytes":0,"calls":0,"first_validation_call_ms":0.004673,"latency_ms":[0.0019830000000000004,0.0024857,0.00269986,0.00276],"mean":11.4375,"method":"PASS","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_restore01-PASS-unlimited","timeouts":0,"timing_mode":"unlimited","total":183,"violations":0},{"bytes":16384,"calls":16,"first_validation_call_ms":0.008063,"latency_ms":[0.003724,0.0045452,0.004908180000000001,0.005008],"mean":8.6875,"method":"NOW","n":16,"p95":7,"run_id":"IoTJ_E00_20261220_restore01-NOW-unlimited","timeouts":0,"timing_mode":"unlimited","total":139,"violations":0}]
+PASS-limited verified 64 requests, 16 shifts, W 183 calls 0
+NOW-limited verified 64 requests, 16 shifts, W 139 calls 16
+PASS-unlimited verified 64 requests, 16 shifts, W 183 calls 0
+NOW-unlimited verified 64 requests, 16 shifts, W 139 calls 16
+limited diff [0, 7, 7, 0, 0, 0, 7, 1, 3, 4, 3, 3, 1, 0, 7, 1]
+unlimited diff [0, 7, 7, 0, 0, 0, 7, 1, 3, 4, 3, 3, 1, 0, 7, 1]
+RESTORE_MATCH all 4 JSON inputs and all 15 CSV tables except IDs and elapsed_ms
