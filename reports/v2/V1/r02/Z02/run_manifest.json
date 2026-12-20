@@ -1,0 +1,343 @@
+{
+  "template_only": false,
+  "protocol": "IoTJ-delivery-v2.0",
+  "run_id": "Z02-r02",
+  "round": "r02",
+  "stage": "V1",
+  "experiment": "Z02",
+  "profile": "archive",
+  "method": [
+    "ROLL",
+    "TAB",
+    "GUIDED",
+    "PPO",
+    "PPO_I"
+  ],
+  "scenario_overrides": {},
+  "root": [
+    1103,
+    2207
+  ],
+  "trial": "N/A: offline verification only, no training or new split",
+  "information": "Archived inputs or synthetic analytic examples only",
+  "mode": "offline",
+  "acquisition": {
+    "limit": "N/A: offline verification only, no training or new split",
+    "actual": "N/A: offline verification only, no training or new split",
+    "stop_reason": "N/A: offline verification only, no training or new split"
+  },
+  "started_at_utc": "2026-12-20T14:23:02.627841+00:00",
+  "finished_at_utc": "2026-12-20T14:23:07.130101+00:00",
+  "status": "passed",
+  "source_commit": "b0bec8e40b99358e29bee5771afd9ece50ffe7f7",
+  "git_branch": "codex/v2-exact",
+  "clean_before_run": true,
+  "entry_command": "\"$PY\" -m delivery.v2.cli run --id Z02 --config configs/v2/protocol_v2.json --matrix configs/v2/experiments_v2.json --archive \"$OLD\" --expected \"$K\"/'audit/E02_三种方法漏解逐时隙复核_补审.csv' --out \"$DEST\"/Z02-r02",
+  "replay_command": "\"$PY\" -m delivery.v2.cli run --id Z02 --config configs/v2/protocol_v2.json --matrix configs/v2/experiments_v2.json --archive \"$OLD\" --expected \"$K\"/'audit/E02_三种方法漏解逐时隙复核_补审.csv' --out \"$DEST\"/Z02-r02",
+  "working_directory_relative": ".",
+  "protocol_sha256": "2b339526de379d153d2b43420c73e90951c52fa7f2bbbdb2a7f16ccd400e815d",
+  "matrix_sha256": "827a5b33b71264fbd4297d48e411377a7e7f64ac14a1159b2cb5f9201910ce4f",
+  "resolved_config_path": "resolved.json",
+  "resolved_config_sha256": "7523299790c61ee60959074c5d8c60a7d1194eeb6480dfc72a1284b9d2a8face",
+  "lockfile_sha256": "971d0729481ae49b1d2b2920a636ab176ff8175df68fed65526afdc781413178",
+  "host": {
+    "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "gpu": "disabled",
+    "threads": 1,
+    "python": "3.11.15",
+    "libraries_path": "dependencies.txt",
+    "deterministic_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    }
+  },
+  "data": {
+    "source": "archive",
+    "authorization": "project v2 first round",
+    "observed_fields": [
+      "t",
+      "T",
+      "load",
+      "c",
+      "b_before",
+      "K",
+      "item.id",
+      "item.cls",
+      "item.a",
+      "train statistics"
+    ],
+    "feature_fit_split": "N/A: offline verification only, no training or new split",
+    "split_counts": {
+      "test": {
+        "1103": 256,
+        "2207": 256
+      }
+    },
+    "trajectory_sha256": {
+      "train": "N/A: offline verification only, no training or new split",
+      "validation": "N/A: offline verification only, no training or new split",
+      "calibration": "N/A: offline verification only, no training or new split",
+      "test": {
+        "1103": "efcc20aeea61d5b7b890ab1bc3fb1e35ea22774468beb925e4e02a6dc57f75b1",
+        "2207": "65af71ec8ac57ba958f2641da7267d5fa6f0e0b1ad812fea8c1483b78573c453"
+      }
+    },
+    "seed_streams_path": "N/A: offline verification only, no training or new split",
+    "split_leakage_check_path": "N/A: offline verification only, no training or new split"
+  },
+  "learning": {
+    "selected_checkpoint_sha256": [
+      "28cfa7f81b784e7d69bb027045b5c12dbc86398b038aaf80a6015f150e769fd9",
+      "93af5c9121ae10b44190c40e39cf4006af3c46d76c0c7a92abc477e070302c09",
+      "dec3cd6897786d73a26590d9d73ee077c8688ce3430ddd8125df598195158877",
+      "ded1a28bebbd6343753fcf61fa2e73a325e2641cac833e09d3cb7c65d8030372",
+      "9495202e228697fb98ab5bab6f67d76b00f7eecaee0519a661a822408f05bf78",
+      "9595b42f5d4dbadb2550bfd8273ee3be5879c3d21272a073a1fc832ac60373e9"
+    ],
+    "selection_criterion": "frozen archive index",
+    "selection_split": "legacy validation",
+    "training_steps": "N/A: offline verification only, no training or new split",
+    "interactions": "N/A: offline verification only, no training or new split",
+    "updates": "N/A: offline verification only, no training or new split",
+    "tuning_trials": "N/A: offline verification only, no training or new split"
+  },
+  "evaluation": {
+    "timing_mode": "archived limited",
+    "time_limit_ms": "N/A: offline verification only, no training or new split",
+    "violations": "N/A: offline verification only, no training or new split",
+    "timeouts": "N/A: offline verification only, no training or new split",
+    "failed_shifts": "N/A: offline verification only, no training or new split",
+    "metrics_path": "summary.json",
+    "comparison_group": [
+      "ROLL",
+      "TAB",
+      "GUIDED",
+      "PPO",
+      "PPO_I"
+    ]
+  },
+  "files": [
+    {
+      "relative_path": "GUIDED/1103/predictions.csv",
+      "role": "predictions",
+      "byte_count": 881373,
+      "sha256": "54a693cc127a210a9377fe49f5e748d2364d37fdea5f2d820f57ba8e7f204aae",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "GUIDED/1103/slot_audit.csv",
+      "role": "slot_audit",
+      "byte_count": 179406,
+      "sha256": "9e6067c503bbfa5f8c71c0420654231d7745e29c9fedaf6294d48ab813401c3f",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "GUIDED/2207/predictions.csv",
+      "role": "predictions",
+      "byte_count": 882147,
+      "sha256": "90242244ebeb378757d54a69a8f159fc7a0b01b51020f149c8db1153688439ca",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "GUIDED/2207/slot_audit.csv",
+      "role": "slot_audit",
+      "byte_count": 189510,
+      "sha256": "0dc12acc4da8a5bc25594faf6f8c797fbab57d39e9e6d4e923685335a275836d",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "PPO/1103/predictions.csv",
+      "role": "predictions",
+      "byte_count": 42205,
+      "sha256": "fda4b2221186db0bc98e09d0990caca26992c555879bac1c4b678e652676d4af",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "PPO/2207/predictions.csv",
+      "role": "predictions",
+      "byte_count": 49885,
+      "sha256": "0b8b07b633dbc15b75c38d26d15658d7071df4a804ceae5342ee7cf7ea8527fd",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "PPO_I/1103/predictions.csv",
+      "role": "predictions",
+      "byte_count": 49885,
+      "sha256": "ec75657ccdaef39289e981a33b9b6581765320c9a8e2431cc8f920ece94a40bf",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "PPO_I/2207/predictions.csv",
+      "role": "predictions",
+      "byte_count": 49885,
+      "sha256": "e31ee9b0521763693143052c5b39c2aae7b3b937c30f1acb0f15a63f41ed6fae",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "ROLL/1103/slot_audit.csv",
+      "role": "slot_audit",
+      "byte_count": 196836,
+      "sha256": "0668c52fafbe083eb33cf87494a1317785cfc4bc1fdb7a371cff704682488723",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "ROLL/2207/slot_audit.csv",
+      "role": "slot_audit",
+      "byte_count": 200865,
+      "sha256": "73e6fafba7ad76e6eadb763232e0b2616aa4112156fc03e5f405dcb652642bc8",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "TAB/1103/slot_audit.csv",
+      "role": "slot_audit",
+      "byte_count": 184380,
+      "sha256": "f68ddfff08b81a30aec3c3e9367a15de30fa0e99dd023624f9cee8fb1c3cdbe1",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "TAB/2207/slot_audit.csv",
+      "role": "slot_audit",
+      "byte_count": 188979,
+      "sha256": "a94994a9d41fcbcdecc6f7b653db5bee35d15a76810e2afe3a63269fb9c4b10c",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "denominators.csv",
+      "role": "denominators",
+      "byte_count": 328,
+      "sha256": "04e4c2cd9a5a64579c9460a0f9f41f0ac8598ff698431a66268acd3cf49deb68",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "dependencies.txt",
+      "role": "dependencies",
+      "byte_count": 243,
+      "sha256": "32205fbb2bbca1d0888b3cabadb20b187cad7b9aa8d94a16ffc62c4b20b95710",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "misses.csv",
+      "role": "misses",
+      "byte_count": 42791,
+      "sha256": "b29ae810a73516314576a3b31fd85d246f06e74c9da8b3e7f1412bf312fd8bb1",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "missing.csv",
+      "role": "missing",
+      "byte_count": 73,
+      "sha256": "8639f92b41ae499d2fc114f3e0cb932ffb355f8607b1f610889d76eefbc860e6",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "replay.csv",
+      "role": "replay",
+      "byte_count": 682,
+      "sha256": "2c6e2b822686f4380f22f4e0baf4f81705c5d810f80c5be80e1063c1044bcdfb",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "resolved.json",
+      "role": "resolved",
+      "byte_count": 9057,
+      "sha256": "7523299790c61ee60959074c5d8c60a7d1194eeb6480dfc72a1284b9d2a8face",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "summary.json",
+      "role": "summary",
+      "byte_count": 2346,
+      "sha256": "2d0f539f55a86cc9d56c1fe011ab604a1cc19a52fa2664af180352e28e82142a",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "unexpected.csv",
+      "role": "unexpected",
+      "byte_count": 73,
+      "sha256": "8639f92b41ae499d2fc114f3e0cb932ffb355f8607b1f610889d76eefbc860e6",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "value_diff.csv",
+      "role": "value_diff",
+      "byte_count": 55,
+      "sha256": "61cf07498916c9be123093f677e1c8f7ed1daf28c8701452e58c739a9052331e",
+      "backup_id": "iotj-v2-v1-r02"
+    }
+  ],
+  "exceptions": [
+    "Regenerated portable entry_command. Prior numerical outputs retained unchanged."
+  ],
+  "retry_of": "Z02-r01",
+  "review_notes": "Developer checks only. Pending human review.",
+  "task_id": "Z02",
+  "regime": "legacy",
+  "selector": "exact_item",
+  "scenario_id": "原 E02 limited",
+  "freeze_sha256": "N/A: offline verification only, no training or new split",
+  "implementation_version": "b0bec8e40b99358e29bee5771afd9ece50ffe7f7",
+  "reused_from_run_id": "IoTJ_E02_20261220_01",
+  "reference_hashes": {
+    "index/selected_weights.csv": "458880393daf75adc23461b038940282034aed0e6f7b5789fb06810208e09a2d",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/resolved.json": "dfb9ee47cc6b44417577e8f266fa8f64f4e1b60eec014b255fc6b9307111114a",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/data.json": "9b47342c37a798f730dc5c9b9e2ec8671a531b9ab5082ded5b4beadc2e70f6cf",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/truth.json": "36dc7a546d4afddd5bf9eb654b7c9dbb52839c8f79a5b480ce56bc67bc6e06aa",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/ROLL/limited/slots.csv": "5a7dc698a56b8abfd843e856a94ff6f9b9851b4a94a95b63cce7af1dfd60b0ce",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/ROLL/limited/decisions.csv": "66fb2ee4f8584d6c30bf42fa2d700d429d9c5b06298b8837845dbf91dbb5028e",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/TAB/limited/slots.csv": "d98144371d3bea83ae3da97ead806d1b4051b49a7ea645eaf3762c19fdcd18dc",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/TAB/limited/decisions.csv": "5cc419375f6cf0783e40a2f1bda40aba3f33bc14723b7adc96e0553210a34364",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/GUIDED/metrics.json": "7acc6d9190e67f62a3613aa4c6353bdad308da941183550d0dcd4eb5fc08b29e",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/GUIDED/run_manifest.json": "41b37a5e9c61ade75da778c3767d13327a68165a42bc1597914be66a0ad1db7b",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/GUIDED/checkpoint-32.pt": "28cfa7f81b784e7d69bb027045b5c12dbc86398b038aaf80a6015f150e769fd9",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/GUIDED/limited/slots.csv": "ddb0ba3b4453b0b3748d6ac7300471763d799a26decf07f5969039a9fd851ebb",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/GUIDED/limited/decisions.csv": "a55a9b539bf683b8574daad88da1494f73119c14646ef5b6fc988d09f62860db",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO/metrics.json": "a25f7eee1ff677d3363cce28a6ab246f7aec66f4144553804ad11ef4f3762bf5",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO/run_manifest.json": "2282c0c81d6437ac68a16fb230e216f6809fdeff020c23047c03d27dff5d3a3b",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO/checkpoint-02.pt": "93af5c9121ae10b44190c40e39cf4006af3c46d76c0c7a92abc477e070302c09",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO/limited/slots.csv": "02048bd9da6fd16e80d4d46077d46374d4716787c6441a09c5105986c575b13c",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO_I/metrics.json": "bc8d130e09e69200ed47b90f0adffe279b726971269290b6b909bd2134fb468c",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO_I/run_manifest.json": "4328b8133df0a0c2593b631e51683e8e9e242303b0a405ac3cf4095f026b68f3",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO_I/checkpoint-08.pt": "dec3cd6897786d73a26590d9d73ee077c8688ce3430ddd8125df598195158877",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r1103/PPO_I/limited/slots.csv": "d1e89cbd7c4c7479dd211a6bfcebadc99052a9f5b319a05df078b5b6dae44de5",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/resolved.json": "2178594cd05e270e09798b7d10954e54c1eade1fcf0fa651fb617a05208b8424",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/data.json": "cb9f05498d430eb33ebcf72f84aaf2ad73362302e05b2c6807194d95b60ced5e",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/truth.json": "cfd018f17c186afc3df76f1c41f3e66e752045aa3afa49d88628de30967f929a",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/ROLL/limited/slots.csv": "5656f1a6255a5ec7345f496f23ac367d87884ee7ef7a44035c10ea8f02d489ab",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/ROLL/limited/decisions.csv": "6d19273d5fc32d433a6c34f0b098760fe5f1d748ba4df7ca94c0557b966a448e",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/TAB/limited/slots.csv": "e1ccd781fcea1ba3cd525464f203e6916857a8083c5bf12a09d8e1bb0ff17d72",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/TAB/limited/decisions.csv": "11154372e2577f4049df58ddbfa3dcd734458fba5b6f7b561bcb8545456d4d7d",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/GUIDED/metrics.json": "1b9244dc34cdb255a66e8f349a40475b450e9b9c81d831f60d4f9067c77a57da",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/GUIDED/run_manifest.json": "4577c6fae1e458c43f0b23868c0ae5c87f201cbd95a7aed0b093eda9830c46d5",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/GUIDED/checkpoint-28.pt": "ded1a28bebbd6343753fcf61fa2e73a325e2641cac833e09d3cb7c65d8030372",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/GUIDED/limited/slots.csv": "ab6ac45be31efe2e74099cf0d8de57e5cbea6d5167d07daf3116fbc574a24b3f",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/GUIDED/limited/decisions.csv": "e7e07c71a2b5ce6c040c2a079d34e51bde5ee9427197bde278e31b32444c5ca7",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO/metrics.json": "475f2bdae52509fbfa35831a5437d8742b1caa1d3f0ac40120d58cdc6a552be0",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO/run_manifest.json": "8587aa529cc1bc5b2550c12539690ecde57482933d35b498d3a9bcac61f4f0f7",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO/checkpoint-04.pt": "9495202e228697fb98ab5bab6f67d76b00f7eecaee0519a661a822408f05bf78",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO/limited/slots.csv": "d8063e0f31a4e961a5afb0f9f801b725aa7a0626d9d7586d4a8b58b05da0b27a",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO_I/metrics.json": "c768f6e0d271062e1ab48b0f262103a9d2b8e818f158f9be9aa969a83ec6fa08",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO_I/run_manifest.json": "1304acf59b5f0566f10d0516992cb158cebd0059c034a6acca5d052b5407a1f3",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO_I/checkpoint-16.pt": "9595b42f5d4dbadb2550bfd8273ee3be5879c3d21272a073a1fc832ac60373e9",
+    "04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207/PPO_I/limited/slots.csv": "e09be2dd67105c8c32af2a34a8caf496b241fb5a244513cc5714a5a86c39ceee",
+    "audit_csv": "e8a5fff98826b0a641a703b7cdc1e15f40a5aebc234c7a437676ce42292d7ff0"
+  },
+  "split_role": "archive",
+  "variant": [
+    "ROLL",
+    "TAB",
+    "GUIDED",
+    "PPO",
+    "PPO_I"
+  ],
+  "training_pool_hash": "N/A: offline verification only, no training or new split",
+  "purchased_ids_hash": "N/A: offline verification only, no training or new split",
+  "disclosure_cutoff": "N/A: offline verification only, no training or new split",
+  "branch_state": "clean",
+  "resource_limits": "N/A: offline verification only, no training or new split",
+  "first_divergence": "none",
+  "evidence_index_sha256": "9a334efc53a4508cfbe0ea60523385eb4bd5164bf80bdf3c7f2881cdaa29db30"
+}

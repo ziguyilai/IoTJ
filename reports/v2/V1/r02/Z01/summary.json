@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "grid_ITEM": 1452,
+  "u2": 234,
+  "old_misses": 20,
+  "misses_u2": 20,
+  "exact_misses": 0,
+  "illegal": 0,
+  "failures": 0,
+  "grid_ITEM_actions": 5160,
+  "grid_GROUP": 4584,
+  "grid_GROUP_actions": 17262,
+  "fixture_ITEM": 6,
+  "fixture_ITEM_actions": 20,
+  "fixture_GROUP": 19,
+  "fixture_GROUP_actions": 79,
+  "max_error": 0.0,
+  "actions": 22521,
+  "fixtures_passed": 8,
+  "tolerance": 1e-09
+}

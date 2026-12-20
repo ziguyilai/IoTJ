@@ -1,0 +1,9 @@
+relative_path,role,byte_count,sha256,backup_id
+BRUTE/scores.csv,scores,1122144,876745a1c727c6d9f08821c8004f4415894168e6edbe571d128a7ec4632737d3,iotj-v2-v1-r02
+GROUP/cases.csv,cases,256673,6d38ba425e96b3ce810807ccbc17f9fd239918fe41314838232f44ec6746c1eb,iotj-v2-v1-r02
+ITEM/cases.csv,cases,74267,5fb64361864c01780b8ba0a13cf4a8a054dc28151620f7e7f59f523e5012ed47,iotj-v2-v1-r02
+dependencies.txt,dependencies,243,32205fbb2bbca1d0888b3cabadb20b187cad7b9aa8d94a16ffc62c4b20b95710,iotj-v2-v1-r02
+fixtures.csv,fixtures,1437,ba9f878f40f07a08835019ec88ca6a7961dd0ee94e33e2034c260bd017d121bb,iotj-v2-v1-r02
+resolved.json,resolved,9530,344f5f64b729425d6a7f20a15edec188cd7055428b8bc1925d0ba609e0e59359,iotj-v2-v1-r02
+scores.csv,scores,2892678,d7d8945aa8ffde69256993d66f8d0216604b9e40d0c23c9424d3fd79fb333dd8,iotj-v2-v1-r02
+summary.json,summary,421,04377d0bd50fa4ed1c12512754eeb0bee97bfb3fa98b09862ac9b91871f8f047,iotj-v2-v1-r02

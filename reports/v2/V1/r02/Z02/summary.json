@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "missing": 0,
+  "unexpected": 0,
+  "value_diff": 0,
+  "max_audit_error": 8.881784197001252e-16,
+  "misses": {
+    "ROLL": 242,
+    "TAB": 113,
+    "GUIDED": 81
+  },
+  "denominators": [
+    {
+      "root": 1103,
+      "method": "ROLL",
+      "total": 2048,
+      "eligible": 1599,
+      "misses": 121,
+      "rate": 0.07567229518449031,
+      "timeouts": 0
+    },
+    {
+      "root": 1103,
+      "method": "TAB",
+      "total": 2048,
+      "eligible": 1677,
+      "misses": 58,
+      "rate": 0.0345855694692904,
+      "timeouts": 0
+    },
+    {
+      "root": 1103,
+      "method": "GUIDED",
+      "total": 2048,
+      "eligible": 1659,
+      "misses": 35,
+      "rate": 0.02109704641350211,
+      "timeouts": 0
+    },
+    {
+      "root": 2207,
+      "method": "ROLL",
+      "total": 2048,
+      "eligible": 1634,
+      "misses": 121,
+      "rate": 0.0740514075887393,
+      "timeouts": 0
+    },
+    {
+      "root": 2207,
+      "method": "TAB",
+      "total": 2048,
+      "eligible": 1704,
+      "misses": 55,
+      "rate": 0.03227699530516432,
+      "timeouts": 0
+    },
+    {
+      "root": 2207,
+      "method": "GUIDED",
+      "total": 2048,
+      "eligible": 1677,
+      "misses": 46,
+      "rate": 0.027429934406678593,
+      "timeouts": 0
+    }
+  ],
+  "guided_action_sizes": {
+    "0": 61,
+    "2": 20
+  },
+  "guided_always_one": true,
+  "score_error": 1.7763568394002505e-15,
+  "max_head_error": 0.0,
+  "ordered_mismatch": 0,
+  "hashes": [
+    "28cfa7f81b784e7d69bb027045b5c12dbc86398b038aaf80a6015f150e769fd9",
+    "93af5c9121ae10b44190c40e39cf4006af3c46d76c0c7a92abc477e070302c09",
+    "dec3cd6897786d73a26590d9d73ee077c8688ce3430ddd8125df598195158877",
+    "ded1a28bebbd6343753fcf61fa2e73a325e2641cac833e09d3cb7c65d8030372",
+    "9495202e228697fb98ab5bab6f67d76b00f7eecaee0519a661a822408f05bf78",
+    "9595b42f5d4dbadb2550bfd8273ee3be5879c3d21272a073a1fc832ac60373e9"
+  ],
+  "test_hashes": {
+    "1103": "efcc20aeea61d5b7b890ab1bc3fb1e35ea22774468beb925e4e02a6dc57f75b1",
+    "2207": "65af71ec8ac57ba958f2641da7267d5fa6f0e0b1ad812fea8c1483b78573c453"
+  },
+  "test_counts": {
+    "1103": 256,
+    "2207": 256
+  },
+  "actions": 105764,
+  "replayed": 12288,
+  "observed_fields": [
+    "t",
+    "T",
+    "load",
+    "c",
+    "b_before",
+    "K",
+    "item.id",
+    "item.cls",
+    "item.a",
+    "train statistics"
+  ]
+}

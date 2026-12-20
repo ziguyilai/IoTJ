@@ -1,0 +1,181 @@
+{
+  "template_only": false,
+  "protocol": "IoTJ-delivery-v2.0",
+  "run_id": "Z01-r02",
+  "round": "r02",
+  "stage": "V1",
+  "experiment": "Z01",
+  "profile": "analytic",
+  "method": [
+    "ITEM",
+    "GROUP",
+    "BRUTE"
+  ],
+  "scenario_overrides": {},
+  "root": "N/A: offline verification only, no training or new split",
+  "trial": "N/A: offline verification only, no training or new split",
+  "information": "Archived inputs or synthetic analytic examples only",
+  "mode": "offline",
+  "acquisition": {
+    "limit": "N/A: offline verification only, no training or new split",
+    "actual": "N/A: offline verification only, no training or new split",
+    "stop_reason": "N/A: offline verification only, no training or new split"
+  },
+  "started_at_utc": "2026-12-20T14:23:00.655129+00:00",
+  "finished_at_utc": "2026-12-20T14:23:02.101540+00:00",
+  "status": "passed",
+  "source_commit": "b0bec8e40b99358e29bee5771afd9ece50ffe7f7",
+  "git_branch": "codex/v2-exact",
+  "clean_before_run": true,
+  "entry_command": "\"$PY\" -m delivery.v2.cli run --id Z01 --config configs/v2/protocol_v2.json --matrix configs/v2/experiments_v2.json --fixtures fixtures/v2/acceptance_v2.json --out \"$DEST\"/Z01-r02",
+  "replay_command": "\"$PY\" -m delivery.v2.cli run --id Z01 --config configs/v2/protocol_v2.json --matrix configs/v2/experiments_v2.json --fixtures fixtures/v2/acceptance_v2.json --out \"$DEST\"/Z01-r02",
+  "working_directory_relative": ".",
+  "protocol_sha256": "2b339526de379d153d2b43420c73e90951c52fa7f2bbbdb2a7f16ccd400e815d",
+  "matrix_sha256": "827a5b33b71264fbd4297d48e411377a7e7f64ac14a1159b2cb5f9201910ce4f",
+  "resolved_config_path": "resolved.json",
+  "resolved_config_sha256": "344f5f64b729425d6a7f20a15edec188cd7055428b8bc1925d0ba609e0e59359",
+  "lockfile_sha256": "971d0729481ae49b1d2b2920a636ab176ff8175df68fed65526afdc781413178",
+  "host": {
+    "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "gpu": "disabled",
+    "threads": 1,
+    "python": "3.11.15",
+    "libraries_path": "dependencies.txt",
+    "deterministic_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    }
+  },
+  "data": {
+    "source": "analytic",
+    "authorization": "project v2 first round",
+    "observed_fields": [],
+    "feature_fit_split": "N/A: offline verification only, no training or new split",
+    "split_counts": {},
+    "trajectory_sha256": {
+      "train": "N/A: offline verification only, no training or new split",
+      "validation": "N/A: offline verification only, no training or new split",
+      "calibration": "N/A: offline verification only, no training or new split",
+      "test": "N/A: offline verification only, no training or new split"
+    },
+    "seed_streams_path": "N/A: offline verification only, no training or new split",
+    "split_leakage_check_path": "N/A: offline verification only, no training or new split"
+  },
+  "learning": {
+    "selected_checkpoint_sha256": "N/A: offline verification only, no training or new split",
+    "selection_criterion": "N/A: offline verification only, no training or new split",
+    "selection_split": "N/A: offline verification only, no training or new split",
+    "training_steps": "N/A: offline verification only, no training or new split",
+    "interactions": "N/A: offline verification only, no training or new split",
+    "updates": "N/A: offline verification only, no training or new split",
+    "tuning_trials": "N/A: offline verification only, no training or new split"
+  },
+  "evaluation": {
+    "timing_mode": "offline",
+    "time_limit_ms": "N/A: offline verification only, no training or new split",
+    "violations": "N/A: offline verification only, no training or new split",
+    "timeouts": "N/A: offline verification only, no training or new split",
+    "failed_shifts": "N/A: offline verification only, no training or new split",
+    "metrics_path": "summary.json",
+    "comparison_group": [
+      "ITEM",
+      "GROUP",
+      "BRUTE"
+    ]
+  },
+  "files": [
+    {
+      "relative_path": "BRUTE/scores.csv",
+      "role": "scores",
+      "byte_count": 1122144,
+      "sha256": "876745a1c727c6d9f08821c8004f4415894168e6edbe571d128a7ec4632737d3",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "GROUP/cases.csv",
+      "role": "cases",
+      "byte_count": 256673,
+      "sha256": "6d38ba425e96b3ce810807ccbc17f9fd239918fe41314838232f44ec6746c1eb",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "ITEM/cases.csv",
+      "role": "cases",
+      "byte_count": 74267,
+      "sha256": "5fb64361864c01780b8ba0a13cf4a8a054dc28151620f7e7f59f523e5012ed47",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "dependencies.txt",
+      "role": "dependencies",
+      "byte_count": 243,
+      "sha256": "32205fbb2bbca1d0888b3cabadb20b187cad7b9aa8d94a16ffc62c4b20b95710",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "fixtures.csv",
+      "role": "fixtures",
+      "byte_count": 1437,
+      "sha256": "ba9f878f40f07a08835019ec88ca6a7961dd0ee94e33e2034c260bd017d121bb",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "resolved.json",
+      "role": "resolved",
+      "byte_count": 9530,
+      "sha256": "344f5f64b729425d6a7f20a15edec188cd7055428b8bc1925d0ba609e0e59359",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "scores.csv",
+      "role": "scores",
+      "byte_count": 2892678,
+      "sha256": "d7d8945aa8ffde69256993d66f8d0216604b9e40d0c23c9424d3fd79fb333dd8",
+      "backup_id": "iotj-v2-v1-r02"
+    },
+    {
+      "relative_path": "summary.json",
+      "role": "summary",
+      "byte_count": 421,
+      "sha256": "04377d0bd50fa4ed1c12512754eeb0bee97bfb3fa98b09862ac9b91871f8f047",
+      "backup_id": "iotj-v2-v1-r02"
+    }
+  ],
+  "exceptions": [
+    "Regenerated portable entry_command. Prior numerical outputs retained unchanged."
+  ],
+  "retry_of": "Z01-r01",
+  "review_notes": "Developer checks only. Pending human review.",
+  "task_id": "Z01",
+  "regime": "analytic",
+  "selector": [
+    "legacy_three_item",
+    "exact_item",
+    "exact_group",
+    "independent_brute"
+  ],
+  "scenario_id": "原网格与分组例",
+  "freeze_sha256": "N/A: offline verification only, no training or new split",
+  "implementation_version": "b0bec8e40b99358e29bee5771afd9ece50ffe7f7",
+  "reused_from_run_id": "N/A: offline verification only, no training or new split",
+  "reference_hashes": {
+    "fixtures": "0051ba1fed72eced5cd975a0903712c81ebd70723aa0ea73c3ffdcbdf4508b64"
+  },
+  "split_role": "analytic",
+  "variant": [
+    "ITEM",
+    "GROUP",
+    "BRUTE"
+  ],
+  "training_pool_hash": "N/A: offline verification only, no training or new split",
+  "purchased_ids_hash": "N/A: offline verification only, no training or new split",
+  "disclosure_cutoff": "N/A: offline verification only, no training or new split",
+  "branch_state": "clean",
+  "resource_limits": "N/A: offline verification only, no training or new split",
+  "first_divergence": "N/A: offline verification only, no training or new split",
+  "evidence_index_sha256": "1b1c142d7d470341f58479307afaefeeed78f7da050ddf3e49c5bd2e316589e0"
+}

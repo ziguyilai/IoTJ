@@ -1,0 +1,9 @@
+case_id,expected,actual,passed
+A01,"{""rows"":[[[],2,0,2],[[1],1,1.4,1.4],[[2],1,1.4,1.4],[[1,2],0,2.8,2.8]],""chosen"":[1],""optimal_ID_sets"":[[1],[2]],""unique_optimal_group_vector"":true,""second_group_gap"":0.6,""old_three_chosen"":[],""old_three_gap"":0.6}","{""chosen"":[1],""rows"":[[[],2.0,0.0,2.0],[[1],1.0,1.4,1.4],[[2],1.0,1.4,1.4],[[1,2],0.0,2.8,2.8]],""optimal_ID_sets"":[[1],[2]],""unique_optimal_group_vector"":true,""second_group_gap"":0.6000000000000001,""old_three_chosen"":[],""old_three_gap"":0.6000000000000001}",True
+A02,"{""rows"":[[[],3,3,3],[[1],0,0,0],[[2],0,0,0]],""chosen"":[1],""independent_item_R_for_id1"":2}","{""chosen"":[1],""rows"":[[[],3.0,3.0,3.0],[[1],0.0,0.0,0.0],[[2],0.0,0.0,0.0]],""independent_item_R_for_id1"":2.0}",True
+A03,"{""rows"":[[[],0,0,0]],""chosen"":[]}","{""chosen"":[],""rows"":[[[],0.0,0.0,0.0]]}",True
+A04,"{""rows"":[[[],0,0,0]],""chosen"":[]}","{""chosen"":[],""rows"":[[[],0.0,0.0,0.0]]}",True
+A09,"{""dot_at_endpoints"":[0.8,1.2],""support"":1.2}","{""dot_at_endpoints"":[0.7999999999999998,1.2000000000000002],""support"":1.2000000000000002}",True
+A10,"{""dot_at_endpoints"":[2,2],""support"":2,""independent_box_support"":2.2}","{""dot_at_endpoints"":[2.0,2.0],""support"":2.0,""independent_box_support"":2.2}",True
+A15,"{""chosen"":[1,2],""all_R"":0}","{""chosen"":[1,2],""all_R"":0.0}",True
+A16,"{""chosen"":[],""all_R"":0}","{""chosen"":[],""all_R"":0.0}",True

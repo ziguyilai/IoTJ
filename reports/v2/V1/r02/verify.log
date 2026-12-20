@@ -1,0 +1,4 @@
+tests-01 and tests-02: exit 0
+run-01 and run-02: exit 0
+r01 portable command check: failed (+key+)
+r02 portable command and archived comparison checks: passed
