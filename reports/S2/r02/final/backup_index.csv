@@ -1,0 +1,16 @@
+run_id,relative_path,byte_count,sha256,backup_copy_id,verified_utc,restore_result
+IoTJ_E01_20261220_02,BRUTE/run_manifest.json,4133,64d771ec6ceb28329462fe955f6c9b69425ec50e8f7ab5b040eb554b4a929474,S2/outputs-r02,2026-12-20T07:18:31.592244+00:00,verified same device only
+IoTJ_E01_20261220_02,DP_TRUE/run_manifest.json,3931,b3b6a97fdeaf902f035e3f98fd5045ce75cc980358c0789b1f3c383cd5f0cc12,S2/outputs-r02,2026-12-20T07:18:31.592281+00:00,verified same device only
+IoTJ_E01_20261220_02,F17.csv,729960,2bfc315be31dca3b08dbca2e3e94150fe7e9caee27f2414a9d2d7f1d979b8017,S2/outputs-r02,2026-12-20T07:18:31.593201+00:00,verified same device only
+IoTJ_E01_20261220_02,F18.csv,489119,d762ef920b1482ead22e9fd3917f5b5f1c2653f6b4cdd03e07f0e1c1a44c16ca,S2/outputs-r02,2026-12-20T07:18:31.593572+00:00,verified same device only
+IoTJ_E01_20261220_02,ROBUST/run_manifest.json,4363,fc6f9d642ec11bc23ae5e1ea2afa9dc96ba8d66756769b72f3f47f274af609b2,S2/outputs-r02,2026-12-20T07:18:31.593605+00:00,verified same device only
+IoTJ_E01_20261220_02,STATIC/run_manifest.json,3929,5188985539320a4e65ea0cfbf5e77d8566fec0a72876ab2e0bf0de5aca2983b3,S2/outputs-r02,2026-12-20T07:18:31.593633+00:00,verified same device only
+IoTJ_E01_20261220_02,checks.csv,2476,35701e0066b8e6367fe4150c0822e922648548783b76acd34209a6092c0fc388,S2/outputs-r02,2026-12-20T07:18:31.593657+00:00,verified same device only
+IoTJ_E01_20261220_02,conditional.csv,7800,9768103656faedf184dcd73e10cbd115be7f767f76776652456faf532aee9821,S2/outputs-r02,2026-12-20T07:18:31.593685+00:00,verified same device only
+IoTJ_E01_20261220_02,diagnostics.json,1770,20f9e726f8c1062d589f6f8d27efac0420530b619d36b385ffeb2e542dda1ee8,S2/outputs-r02,2026-12-20T07:18:31.593707+00:00,verified same device only
+IoTJ_E01_20261220_02,grid.csv,129689,68e668bdca2efdea9ef49ca6948be22bcd1e03f5162151e4ef72862f1b1bd2c2,S2/outputs-r02,2026-12-20T07:18:31.593805+00:00,verified same device only
+IoTJ_E01_20261220_02,grid_actions.csv,123155,6d2e01b217cf0555a059e3fd705f2777cd5283a91dadf9baeb05ba51083257ee,S2/outputs-r02,2026-12-20T07:18:31.593899+00:00,verified same device only
+IoTJ_E01_20261220_02,resolved.json,6870,583053c9de16c4284d5ab03d205f7497f699784d69e7495c2fdc35cb423a20e9,S2/outputs-r02,2026-12-20T07:18:31.593921+00:00,verified same device only
+IoTJ_E01_20261220_02,run_manifest.json,4968,32b6e04233cfd7bfa057d563dd697b33f5bf065d6c6cc36b563142cc0d9787d5,S2/outputs-r02,2026-12-20T07:18:31.593943+00:00,verified same device only
+IoTJ_E01_20261220_02,states.csv,50260,061793441e1ea5f624a4bfcd154d106c57736b043da6827440dd06515759f1dd,S2/outputs-r02,2026-12-20T07:18:31.593992+00:00,verified same device only
+IoTJ_E01_20261220_02,summary.json,1260,1e52d46bb332c4fa142015d409261344500278c0e5780a7338422a17420fae92,S2/outputs-r02,2026-12-20T07:18:31.594011+00:00,verified same device only

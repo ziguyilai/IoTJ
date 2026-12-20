@@ -1,0 +1,42 @@
+2026-12-20T15:16:25+08:00
+c4a36b0a04419a006d67e37620598fa3a23fc005 S2 r02: preserve corrected grid, original-order tie and rational audit evidence
+169055cbf65034745602e7353297e536c5d1cd17 S2 r02: integrate original position orders, regress AB vs BA, independently sum all 1024 paths
+5ac8e02f3e71c4271dca538401eeb2011cc4d043 S2 r01: flag canonical-order bias and preserve original evidence
+0e2a99684a13d1249cc0d83ef87c3d00ba9f295b S2: exact finite Bellman reference, regret threshold solver, coupling checks and exhaustive E01
+codex/s2-theory
+4b38d3336be35d46208b07b4cd236e3219e72bf3 refs/tags/iotj-s2-r01
+5ac8e02f3e71c4271dca538401eeb2011cc4d043 refs/tags/iotj-s2-r01^{}
+a5b95204dbff38725106c7dbd2e187083d3103e2 refs/tags/iotj-s2-r02
+c4a36b0a04419a006d67e37620598fa3a23fc005 refs/tags/iotj-s2-r02^{}
+1987acabe4517226a8a348db12e72694be90f7aee10414e037529ea0e00be32d  configs/experiments.json
+44a15a1ccc7d75b02a2567b77e6bf18aaec94c849e3083b6a0200fd8b73ebd72  configs/protocol.json
+43f04046a19f028976f1290e04ce820ec365dad1e7b358d179e73fbb5fbd3d10  requirements.lock
+a44524bc554eaad91b0afe82675afcdf9870a30fff8a0a522484b12ae1866e3a  fixtures/acceptance.json
+435c9d4646c661feedd8c68cb1c40dba383e242d5f02f99fe976dacc33b6bf4a  /home/stella/R02_Research/10_archive/IoTJ_v1/S2/iotj-s2-r01.bundle
+02c9501686cb0a03dfa6f1fad4d3685ec563e238ff556fc4b1b4699eac00d35b  /home/stella/R02_Research/10_archive/IoTJ_v1/S2/iotj-s2-r02.bundle
+0a7c4c8a779cc9ab89fbc524959748473b816a2d7947e0ff217e1caca33b7047  /home/stella/R02_Research/10_archive/IoTJ_v1/S2/pre-s2.bundle
+170662 /home/stella/R02_Research/10_archive/IoTJ_v1/S2/iotj-s2-r01.bundle
+178569 /home/stella/R02_Research/10_archive/IoTJ_v1/S2/iotj-s2-r02.bundle
+152895 /home/stella/R02_Research/10_archive/IoTJ_v1/S2/pre-s2.bundle
+Raw /home/stella/R02_Research/04_experiments/IoTJ_E01_20261220_02
+Logs /home/stella/R02_Research/07_logs/IoTJ_v1/IoTJ_E01_20261220_02
+Code /home/stella/R02_Research/03_source/IoTJ_delivery
+Local archive only: /home/stella/R02_Research/10_archive/IoTJ_v1/S2. No independent disk backup.
+Superseded: IoTJ_E01_20261220_01 (canonical ordering bias; invalid policy evaluation)
+Current: IoTJ_E01_20261220_02. Changes: preserve original order, regress ties, add independent path sum.
+Recovery replay from Stella in the verified clean checkout, use a unique output directory:
+cd /home/stella/R02_Research/10_archive/IoTJ_v1/S2/review-r02
+export PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+P=/home/stella/R02_Research/01_environment/IoTJ_v1/s2-recovery/bin/python
+D=/home/stella/R02_Research/04_experiments/IoTJ_E01_next
+"$P" -m pytest -q && "$P" -m delivery.cli run --id E01 --root 1103 --out "$D" && "$P" audit_e01.py "$D"
+F17.csv MATCH except run ID
+F18.csv MATCH except run ID
+checks.csv MATCH except run ID
+conditional.csv MATCH except run ID
+diagnostics.json MATCH except run ID
+grid.csv MATCH except run ID
+grid_actions.csv MATCH except run ID
+resolved.json MATCH except run ID
+states.csv MATCH except run ID
+summary.json MATCH except run ID

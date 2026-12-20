@@ -1,0 +1,12 @@
+run_id,case_id,stage,input_ref,expected,actual,abs_error,tolerance,passed,failure_detail
+IoTJ_E01_20261220_02,F10,S2,fixtures/acceptance.json#F10,"{""crossed"":2,""independent"":1,""lower"":0,""synchronous"":0,""upper"":2}","{""crossed"":2.0,""independent"":1.0,""lower"":0,""synchronous"":0.0,""upper"":2.0}",0,1e-09,True,
+IoTJ_E01_20261220_02,F11,S2,fixtures/acceptance.json#F11,"{""lower"":2,""upper"":2}","{""lower"":2.0,""upper"":2.0}",0.0,1e-09,True,
+IoTJ_E01_20261220_02,F12,S2,fixtures/acceptance.json#F12,"{""optimal_q"":1,""top_vector"":[4,3],""value"":7}","{""optimal_q"":1,""top_vector"":[4,3],""value"":7}",0,1e-09,True,
+IoTJ_E01_20261220_02,F13,S2,fixtures/acceptance.json#F13,"{""R"":0.2,""R_by_set"":{""A"":0.2,""B"":0.7,""empty"":1.7},""selected"":[""A""]}","{""R"":0.20000000000000018,""R_by_set"":{""A"":0.20000000000000018,""B"":0.7,""empty"":1.7},""selected"":[""A""]}",1.6653345369377348e-16,1e-09,True,
+IoTJ_E01_20261220_02,F14,S2,fixtures/acceptance.json#F14,"{""R"":0.4,""R_by_set"":{""A"":0.7,""B"":1.1,""empty"":0.4},""halfwidth_bound"":0.4,""midpoint_optimum"":0,""selected"":[]}","{""R"":0.3999999999999999,""R_by_set"":{""A"":0.7000000000000002,""B"":1.1,""empty"":0.3999999999999999},""halfwidth_bound"":0.4,""midpoint_optimum"":0,""selected"":[]}",2.220446049250313e-16,1e-09,True,
+IoTJ_E01_20261220_02,F15,S2,fixtures/acceptance.json#F15,"{""R"":0,""R_by_set"":{""A"":0,""AB"":3,""B"":2,""empty"":1},""selected"":[""A""]}","{""R"":0,""R_by_set"":{""A"":0,""AB"":3,""B"":2,""empty"":1},""selected"":[""A""]}",0,1e-09,True,
+IoTJ_E01_20261220_02,F16,S2,fixtures/acceptance.json#F16,"{""V1"":2,""lambda_1"":2,""myopic_gap"":1,""myopic_value"":1,""optimal_first_q"":0}","{""V1"":2.0,""lambda_1"":2.0,""myopic_gap"":1.0,""myopic_value"":1,""optimal_first_q"":0}",0.0,1e-09,True,
+IoTJ_E01_20261220_02,F17,S2,fixtures/acceptance.json#F17,"{""groups"":4900,""nontrivial_groups"":1926,""pairings"":117600}","{""groups"":4900,""nontrivial_groups"":1926,""pairings"":117600}",0,1e-09,True,
+IoTJ_E01_20261220_02,F18,S2,fixtures/acceptance.json#F18,"{""interval_set_combinations"":7776,""zero_regret"":810}","{""interval_set_combinations"":7776,""zero_regret"":810}",0,1e-09,True,
+IoTJ_E01_20261220_02,F22,S2,fixtures/acceptance.json#F22,"{""R"":0,""selected"":[""A""]}","{""R"":0,""selected"":[""A""]}",0,1e-09,True,
+IoTJ_E01_20261220_02,F23,S2,fixtures/acceptance.json#F23,"{""R"":0,""selected"":[]}","{""R"":0,""selected"":[]}",0,1e-09,True,

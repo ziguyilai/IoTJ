@@ -1,0 +1,38 @@
+c4a36b0a04419a006d67e37620598fa3a23fc005
+HEAD is now at 169055c S2 r02: integrate original position orders, regress AB vs BA, independently sum all 1024 paths
+Using CPython 3.11.15
+Creating virtual environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/s2-recovery
+Activate with: source /home/stella/R02_Research/01_environment/IoTJ_v1/s2-recovery/bin/activate
+Using Python 3.11.15 environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/s2-recovery
+Resolved 6 packages in 3ms
+Installed 6 packages in 44ms
+ + iniconfig==2.3.1
+ + numpy==2.2.6
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==8.4.2
+.................................................                        [100%]
+49 passed in 0.28s
+F10 {'lower': 0, 'upper': 2.0, 'independent': 1.0, 'synchronous': 0.0, 'crossed': 2.0}
+F11 {'lower': 2.0, 'upper': 2.0}
+F12 {'top_vector': (4, 3), 'optimal_q': 1, 'value': 7}
+F13 {'selected': ['A'], 'R': 0.20000000000000018, 'R_by_set': {'empty': 1.7, 'A': 0.20000000000000018, 'B': 0.7}}
+F14 {'selected': [], 'R': 0.3999999999999999, 'R_by_set': {'empty': 0.3999999999999999, 'A': 0.7000000000000002, 'B': 1.1}, 'midpoint_optimum': 0, 'halfwidth_bound': 0.4}
+F15 {'selected': ['A'], 'R': 0, 'R_by_set': {'empty': 1, 'A': 0, 'B': 2, 'AB': 3}}
+F16 {'lambda_1': 2.0, 'V1': 2.0, 'optimal_first_q': 0, 'myopic_value': 1, 'myopic_gap': 1.0}
+F17 {'groups': 4900, 'pairings': 117600, 'nontrivial_groups': 1926}
+F18 {'interval_set_combinations': 7776, 'zero_regret': 810}
+F22 {'selected': ['A'], 'R': 0}
+F23 {'selected': [], 'R': 0}
+{'run_id': 'IoTJ_E01_20261220_restore02', 'source_commit': '169055cbf65034745602e7353297e536c5d1cd17', 'tolerance': 1e-09, 'F17': {'groups': 4900, 'pairings': 117600, 'nontrivial_groups': 1926}, 'F18': {'interval_set_combinations': 7776, 'zero_regret': 810}, 'passed': 11, 'grid': {'configs': 1452, 'nonempty': 720, 'actions': 5160, 'fixed_checks': 4356, 'max_error': 0, 'misses': 20, 'max_gap': 1, 'min_slack': 0.0}, 'dp': {'count_states': 80, 'states': 128, 'positive_budget': 64, 'initial': 32, 'eq8_error': 0, 'eq9_error': 0, 'eq17_violation': 0, 'policies': {'STATIC': {'optimum': 3.2244984375000008, 'value': 2.8759999999999994, 'loss': 0.34849843749999987, 'R_sum': 1.14755875, 'slack': 0.7990603124999998}, 'ROBUST': {'optimum': 3.2244984375000008, 'value': 3.1723406249999995, 'loss': 0.0521578125, 'R_sum': 0.8098000000000002, 'slack': 0.7576421875000001}, 'known': {'optimum': 3.2244984375000008, 'value': 3.2244984375000008, 'loss': 0.0, 'R_sum': 0.0, 'slack': 0.0}}}}
+F17.csv MATCH except run ID
+F18.csv MATCH except run ID
+checks.csv MATCH except run ID
+conditional.csv MATCH except run ID
+diagnostics.json MATCH except run ID
+grid.csv MATCH except run ID
+grid_actions.csv MATCH except run ID
+resolved.json MATCH except run ID
+states.csv MATCH except run ID
+summary.json MATCH except run ID
