@@ -7,7 +7,7 @@ def main():
     parser.add_argument('action',choices=['validate','run','summarize'])
     parser.add_argument('--config',default=PROTO)
     parser.add_argument('--matrix',default=MATRIX)
-    parser.add_argument('--id',choices=['E00','E01'])
+    parser.add_argument('--id',choices=['E00','E01','E02'])
     parser.add_argument('--root',type=int)
     parser.add_argument('--out',type=Path)
     parser.add_argument('--run',type=Path)
@@ -20,7 +20,9 @@ def main():
         print(p['protocol'],[r['id'] for r in e['runs']])
     elif opts.action=='run':
         check(opts.id and opts.out and opts.root,'missing parameters')
-        if opts.id=='E01':
+        if opts.id=='E02':
+            from .e02 import run
+        elif opts.id=='E01':
             from .e01 import run
         else:
             from .evaluation import run

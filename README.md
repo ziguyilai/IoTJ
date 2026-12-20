@@ -39,3 +39,19 @@ transition as an explicit idealized input. 'known' uses true means and continuat
 consistency control, not an online competitor. conditional.csv gives one row per initial
 observation and policy with occupancy calculated along its own decisions. Units are ticks of
 expected saving. No empirical network guarantee implied. diagnostics.json is not in the grid.
+
+## E02 S3 pilot
+Python 3.11.15. Use uv pip sync with requirements.lock and an explicit CPU PyTorch index.
+export PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONHASHSEED=0
+python -m pytest -q
+python check_all.py runs/new/checks
+for r in 1103 2207; do python -m delivery.cli run --id E02 --root "$r" --out "runs/new/E02-$r" || exit 1; done
+
+Pilot only. Validation every four fitted passes (post-sync frozen self-target) or two PPO batches.
+Choose earliest min recursive MSE or mean validation W respectively. Validation is untimed, no tuning.
+PPO uses STOP first and raw order, -1 for forced completion. Joint log ratio recomputed per slot.
+PPO and PPO_I differ only in interval channels and specified independent seed stream.
+GUIDED scores one whole curve per head, sorted then projected, without budget input.
+ROLL window includes current, TAB uses full horizon. True process parameters excluded from features.
+One sequential process per method. Report maximum RSS including Python/torch and evaluator.
+All features derived from training data. The calibration group is generated but never fitted.
