@@ -1,0 +1,59 @@
+{
+  "action_checks": [
+    {
+      "root": 1103,
+      "method": "PPO",
+      "eligible": 2048,
+      "stop_first": 2048,
+      "min_stop_gap": 0.18749596178531647,
+      "max_stop_gap": 0.2463894635438919,
+      "mean_stop_probability": 0.2367136925458908,
+      "max_joint_error": 9.5367431640625e-07
+    },
+    {
+      "root": 1103,
+      "method": "PPO_I",
+      "eligible": 768,
+      "stop_first": 0,
+      "min_stop_gap": -0.5668617486953735,
+      "max_stop_gap": -0.46699345111846924,
+      "mean_stop_probability": 0.12954659759998322,
+      "max_joint_error": 7.152557373046875e-07
+    },
+    {
+      "root": 1103,
+      "method": "GUIDED",
+      "max_curve_difference": 1.430511474609375e-06
+    },
+    {
+      "root": 2207,
+      "method": "PPO",
+      "eligible": 768,
+      "stop_first": 0,
+      "min_stop_gap": -0.7679463624954224,
+      "max_stop_gap": -0.6067736148834229,
+      "mean_stop_probability": 0.11381450295448303,
+      "max_joint_error": 9.5367431640625e-07
+    },
+    {
+      "root": 2207,
+      "method": "PPO_I",
+      "eligible": 768,
+      "stop_first": 0,
+      "min_stop_gap": -0.387087345123291,
+      "max_stop_gap": -0.3131241798400879,
+      "mean_stop_probability": 0.15148212015628815,
+      "max_joint_error": 1.1920928955078125e-06
+    },
+    {
+      "root": 2207,
+      "method": "GUIDED",
+      "max_curve_difference": 1.430511474609375e-06
+    }
+  ],
+  "checkpoints_equal": 48,
+  "identical_checkpoint_files": 48,
+  "paired_shifts": 512,
+  "verified_request_rows": 262144,
+  "verified_slot_rows": 65536
+}

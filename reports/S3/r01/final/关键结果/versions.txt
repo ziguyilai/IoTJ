@@ -1,0 +1,44 @@
+2026-12-20T15:27:54+08:00
+703542a329072186d3b5f26e36b9eb36029ded08 S3 E02 evidence: paired audit, coverage diagnosis, restore logs, unchanged baseline and manifests
+e8fbc92b180dac1bb14bbd813a4d19a49ea4f7c1 S3: integrate paired training bounds, planning, masked joint PPO and fitted marginal heads for pilot
+codex/s3-pilot
+efa1031213947c6eae64b6e218728878fb91f6cf refs/tags/iotj-s3-r01
+703542a329072186d3b5f26e36b9eb36029ded08 refs/tags/iotj-s3-r01^{}
+1987acabe4517226a8a348db12e72694be90f7aee10414e037529ea0e00be32d  configs/experiments.json
+44a15a1ccc7d75b02a2567b77e6bf18aaec94c849e3083b6a0200fd8b73ebd72  configs/protocol.json
+971d0729481ae49b1d2b2920a636ab176ff8175df68fed65526afdc781413178  requirements.lock
+a44524bc554eaad91b0afe82675afcdf9870a30fff8a0a522484b12ae1866e3a  fixtures/acceptance.json
+05cbc8ce48084c637038b483d1765bdba7c45cd8d01660259aee2871f0d20052  /home/stella/R02_Research/10_archive/IoTJ_v1/S3/iotj-s3-r01.bundle
+ed8a8abc7bc9b1dfe1aae373170d3d2fdef556488a1a61e4e02fdab39e9aea4e  /home/stella/R02_Research/10_archive/IoTJ_v1/S3/pre-s3.bundle
+069ebb3685e69e3bec30216fd391fb28d69c46b0bdb82f0ab60e6aaf4105de24  /home/stella/R02_Research/10_archive/IoTJ_v1/S3/source.bundle
+385386 /home/stella/R02_Research/10_archive/IoTJ_v1/S3/iotj-s3-r01.bundle
+324393 /home/stella/R02_Research/10_archive/IoTJ_v1/S3/pre-s3.bundle
+337727 /home/stella/R02_Research/10_archive/IoTJ_v1/S3/source.bundle
+filelock==4.7.0
+fsspec==2026.9.0
+iniconfig==2.3.1
+jinja2==3.1.6
+markupsafe==3.0.4
+mpmath==1.3.0
+networkx==3.6.1
+numpy==2.2.6
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0
+pytest==8.4.2
+sympy==1.14.0
+torch==2.8.0+cpu
+typing-extensions==4.16.0
+Raw /home/stella/R02_Research/04_experiments/IoTJ_E02_20261220_01
+Recovered /home/stella/R02_Research/04_experiments/IoTJ_E02_20261220_restore01
+Logs /home/stella/R02_Research/07_logs/IoTJ_v1/IoTJ_E02_20261220_01
+Code /home/stella/R02_Research/03_source/IoTJ_delivery
+Same device only: /home/stella/R02_Research/10_archive/IoTJ_v1/S3. No independent disk backup.
+Clean rerun on Stella in an unused output directory
+cd /home/stella/R02_Research/10_archive/IoTJ_v1/S3/restore01
+export PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONHASHSEED=0 CUDA_VISIBLE_DEVICES=""
+P=/home/stella/R02_Research/01_environment/IoTJ_v1/s3-recovery/bin/python
+D=/home/stella/R02_Research/04_experiments/IoTJ_E02_next
+"$P" -m pytest -q && "$P" check_all.py "$D/checks" || exit 1
+for r in 1103 2207; do "$P" -m delivery.cli run --id E02 --root "$r" --out "$D/$(basename "$D")-r$r" || exit 1; done
+Original audits: /home/stella/R02_Research/03_source/IoTJ_delivery/audit_e02.py and /home/stella/R02_Research/03_source/IoTJ_delivery/diagnose_e02.py
