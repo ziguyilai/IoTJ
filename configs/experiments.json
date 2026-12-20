@@ -1,0 +1,187 @@
+{
+  "protocol": "IoTJ-delivery-1.0",
+  "base": "protocol.json",
+  "default_profile": "tiny",
+  "design": "one_factor_at_a_time",
+  "runs": [
+    {
+      "id": "E00",
+      "stage": "S1",
+      "profile": "tiny",
+      "purpose": "unit",
+      "methods": [
+        "PASS",
+        "NOW"
+      ],
+      "fixture": "../fixtures/acceptance.json"
+    },
+    {
+      "id": "E01",
+      "stage": "S2",
+      "profile": "tiny",
+      "purpose": "exact_oracle",
+      "methods": [
+        "BRUTE",
+        "DP_TRUE",
+        "ROBUST",
+        "STATIC"
+      ],
+      "fixture": "../fixtures/acceptance.json"
+    },
+    {
+      "id": "E02",
+      "stage": "S3",
+      "profile": "pilot",
+      "purpose": "integration",
+      "methods": [
+        "PASS",
+        "NOW",
+        "STATIC",
+        "ROLL",
+        "TAB",
+        "PPO",
+        "PPO_I",
+        "GUIDED"
+      ],
+      "information": "paired_all",
+      "mode": "empirical"
+    },
+    {
+      "id": "E03",
+      "stage": "S4",
+      "profile": "main",
+      "purpose": "solver",
+      "methods": [
+        "PASS",
+        "NOW",
+        "STATIC",
+        "ROLL",
+        "TAB",
+        "PPO",
+        "PPO_I",
+        "GUIDED"
+      ],
+      "information": "paired_all",
+      "mode": "empirical",
+      "primary_pair": [
+        "GUIDED",
+        "ROLL"
+      ],
+      "secondary_pair": [
+        "GUIDED",
+        "PPO_I"
+      ]
+    },
+    {
+      "id": "E04",
+      "stage": "S4",
+      "profile": "main",
+      "purpose": "information",
+      "methods": [
+        "GUIDED"
+      ],
+      "information": [
+        "bounds_only",
+        "independent",
+        "uniform",
+        "random",
+        "lucb_style",
+        "selective",
+        "paired_all"
+      ],
+      "budget_path": "bounds.information_budgets",
+      "mode": "empirical",
+      "primary_budget": 1024,
+      "primary_pair": [
+        "selective",
+        "uniform"
+      ]
+    },
+    {
+      "id": "E05",
+      "stage": "S4",
+      "profile": "main",
+      "purpose": "ablation",
+      "methods": [
+        "GUIDED",
+        "NO_FUTURE",
+        "MID_ONLY",
+        "NO_SORT_TRAIN",
+        "TAB"
+      ],
+      "information": "paired_all",
+      "mode": "empirical"
+    },
+    {
+      "id": "E06",
+      "stage": "S4",
+      "profile": "main",
+      "purpose": "sensitivity",
+      "methods": [
+        "GUIDED",
+        "STATIC",
+        "ROLL",
+        "PPO_I"
+      ],
+      "information": "paired_all",
+      "mode": "empirical",
+      "grid": {
+        "model.q": [
+          0.5,
+          0.55,
+          0.75,
+          0.95
+        ],
+        "model.stay_probability": [
+          0.5,
+          0.85,
+          0.95
+        ],
+        "profiles.main.K": [
+          4,
+          12,
+          24
+        ]
+      }
+    },
+    {
+      "id": "E07",
+      "stage": "S4",
+      "profile": "tiny",
+      "purpose": "coverage",
+      "methods": [
+        "DP_TRUE",
+        "GUIDED",
+        "TAB"
+      ],
+      "information": "paired_all",
+      "modes": [
+        "empirical",
+        "finite_calibrated"
+      ],
+      "overrides": {
+        "profiles.tiny.train": 512,
+        "profiles.tiny.validation": 128,
+        "profiles.tiny.calibration": 2048,
+        "profiles.tiny.test": 256,
+        "profiles.tiny.repeats": 5
+      }
+    },
+    {
+      "id": "E08",
+      "stage": "S5",
+      "profile": "main",
+      "purpose": "independent_replay",
+      "replay_run": "E03",
+      "methods": [
+        "ROLL",
+        "GUIDED"
+      ],
+      "roots": [
+        1103
+      ],
+      "information": "paired_all",
+      "mode": "empirical"
+    }
+  ]
+}

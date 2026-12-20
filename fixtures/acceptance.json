@@ -1,0 +1,578 @@
+{
+  "protocol": "IoTJ-delivery-1.0",
+  "scope": "手算验收值与原章复核目标。均非本项目运行结果。公式按审阅稿编号，时长单位为 tick，集合比较忽略排列。",
+  "cases": [
+    {
+      "id": "F01",
+      "stage": "S1",
+      "rule": "eq2",
+      "input": {
+        "H": 10,
+        "D": 1,
+        "B": 5,
+        "a": 1
+      },
+      "expect": {
+        "passive_wait": 4,
+        "active_wait": 0,
+        "delta": 4
+      }
+    },
+    {
+      "id": "F02",
+      "stage": "S1",
+      "rule": "eq2",
+      "input": {
+        "H": 10,
+        "D": 5,
+        "B": 5,
+        "a": 1
+      },
+      "expect": {
+        "passive_wait": 0,
+        "active_wait": 0,
+        "delta": 0
+      }
+    },
+    {
+      "id": "F03",
+      "stage": "S1",
+      "rule": "eq2",
+      "input": {
+        "H": 10,
+        "D": 0,
+        "B": 3,
+        "a": 6
+      },
+      "expect": {
+        "passive_wait": 3,
+        "active_wait": 3,
+        "delta": 0,
+        "charge_if_launched": 1
+      }
+    },
+    {
+      "id": "F04",
+      "stage": "S1",
+      "rule": "eq2",
+      "input": {
+        "H": 10,
+        "D": 4,
+        "B": 15,
+        "a": 7
+      },
+      "expect": {
+        "passive_wait": 6,
+        "active_wait": 3,
+        "delta": 3
+      }
+    },
+    {
+      "id": "F05",
+      "stage": "S1",
+      "rule": "eq1",
+      "input": {
+        "b": 1,
+        "c": 2,
+        "ids": [
+          "a",
+          "b"
+        ],
+        "chosen": [
+          "a",
+          "b"
+        ]
+      },
+      "expect": {
+        "reject": true,
+        "b_unchanged": 1
+      }
+    },
+    {
+      "id": "F06",
+      "stage": "S1",
+      "rule": "eq1",
+      "input": {
+        "b": 3,
+        "c": 2,
+        "ids": [
+          "a",
+          "b"
+        ],
+        "chosen": [
+          "a",
+          "a"
+        ]
+      },
+      "expect": {
+        "reject": true,
+        "b_unchanged": 3
+      }
+    },
+    {
+      "id": "F07",
+      "stage": "S1",
+      "rule": "eq1",
+      "input": {
+        "b": 0,
+        "c": 2,
+        "ids": [
+          "a"
+        ],
+        "chosen": []
+      },
+      "expect": {
+        "u": 0,
+        "b_next": 0,
+        "R": 0
+      }
+    },
+    {
+      "id": "F08",
+      "stage": "S1",
+      "rule": "eq1",
+      "input": {
+        "b": 3,
+        "c": 2,
+        "ids": [],
+        "chosen": []
+      },
+      "expect": {
+        "u": 0,
+        "b_next": 3,
+        "R": 0
+      }
+    },
+    {
+      "id": "F09",
+      "stage": "S1",
+      "rule": "replay",
+      "input": {
+        "H": 10,
+        "K": 1,
+        "c": 1,
+        "slots": [
+          [
+            {
+              "id": "x",
+              "D": 1,
+              "B": 5,
+              "a": 1
+            }
+          ],
+          [
+            {
+              "id": "y",
+              "D": 0,
+              "B": 7,
+              "a": 1
+            }
+          ]
+        ],
+        "decisions": [
+          [],
+          [
+            "y"
+          ]
+        ]
+      },
+      "expect": {
+        "b_sequence": [
+          1,
+          1,
+          0
+        ],
+        "calls": 1,
+        "passive_total": 11,
+        "wait_total": 5,
+        "saved_total": 6
+      }
+    },
+    {
+      "id": "F10",
+      "stage": "S2",
+      "rule": "eq4_eq5_known_marginals",
+      "input": {
+        "H": 10,
+        "D": [
+          1,
+          5
+        ],
+        "B": [
+          1,
+          5
+        ],
+        "a": 1,
+        "each_probability": 0.5
+      },
+      "expect": {
+        "lower": 0,
+        "upper": 2,
+        "independent": 1,
+        "synchronous": 0,
+        "crossed": 2
+      }
+    },
+    {
+      "id": "F11",
+      "stage": "S2",
+      "rule": "eq5_ready",
+      "input": {
+        "H": 10,
+        "D": [
+          0,
+          0
+        ],
+        "B": [
+          1,
+          5
+        ],
+        "a": 1,
+        "each_probability": 0.5
+      },
+      "expect": {
+        "lower": 2,
+        "upper": 2
+      }
+    },
+    {
+      "id": "F12",
+      "stage": "S2",
+      "rule": "eq9",
+      "input": {
+        "K": 2,
+        "c": 2,
+        "current_means": [
+          3,
+          1
+        ],
+        "future_marginals": [
+          4,
+          2
+        ],
+        "b": 2
+      },
+      "expect": {
+        "top_vector": [
+          4,
+          3
+        ],
+        "optimal_q": 1,
+        "value": 7
+      }
+    },
+    {
+      "id": "F13",
+      "stage": "S2",
+      "rule": "eq13_to_eq16",
+      "input": {
+        "intervals": {
+          "A": [
+            1.4,
+            1.7
+          ],
+          "B": [
+            1,
+            1.6
+          ]
+        },
+        "b": 1,
+        "c": 1,
+        "p_low": [
+          0
+        ],
+        "p_high": [
+          0
+        ],
+        "terminal": true
+      },
+      "expect": {
+        "R_by_set": {
+          "empty": 1.7,
+          "A": 0.2,
+          "B": 0.7
+        },
+        "selected": [
+          "A"
+        ],
+        "R": 0.2
+      }
+    },
+    {
+      "id": "F14",
+      "stage": "S2",
+      "rule": "eq13_to_eq16",
+      "input": {
+        "intervals": {
+          "A": [
+            1.4,
+            1.7
+          ],
+          "B": [
+            1,
+            1.6
+          ]
+        },
+        "b": 1,
+        "c": 1,
+        "p_low": [
+          1.3
+        ],
+        "p_high": [
+          2.1
+        ],
+        "terminal": false
+      },
+      "expect": {
+        "R_by_set": {
+          "empty": 0.4,
+          "A": 0.7,
+          "B": 1.1
+        },
+        "selected": [],
+        "R": 0.4,
+        "midpoint_optimum": 0,
+        "halfwidth_bound": 0.4
+      }
+    },
+    {
+      "id": "F15",
+      "stage": "S2",
+      "rule": "eq13_to_eq16",
+      "input": {
+        "intervals": {
+          "A": [
+            3,
+            3
+          ],
+          "B": [
+            1,
+            1
+          ]
+        },
+        "b": 2,
+        "c": 2,
+        "p_low": [
+          2,
+          4
+        ],
+        "p_high": [
+          2,
+          4
+        ],
+        "terminal": false
+      },
+      "expect": {
+        "R_by_set": {
+          "empty": 1,
+          "A": 0,
+          "B": 2,
+          "AB": 3
+        },
+        "selected": [
+          "A"
+        ],
+        "R": 0
+      }
+    },
+    {
+      "id": "F16",
+      "stage": "S2",
+      "rule": "eq9_eq17_known_transition",
+      "input": {
+        "T": 2,
+        "K": 1,
+        "c": 1,
+        "current_deterministic_gain": 1,
+        "next_gain_distribution": [
+          [
+            0,
+            0.5
+          ],
+          [
+            4,
+            0.5
+          ]
+        ]
+      },
+      "expect": {
+        "lambda_1": 2,
+        "V1": 2,
+        "optimal_first_q": 0,
+        "myopic_value": 1,
+        "myopic_gap": 1
+      }
+    },
+    {
+      "id": "F17",
+      "stage": "S2",
+      "rule": "classical_coupling_check",
+      "input": {
+        "reference": "第三章 3.7",
+        "D_B": "各为长度4、取自1至4的非降序列，允许重复；按索引枚举24种排列",
+        "a": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "expect": {
+        "groups": 4900,
+        "pairings": 117600,
+        "nontrivial_groups": 1926
+      }
+    },
+    {
+      "id": "F18",
+      "stage": "S2",
+      "rule": "classical_fixed_size_regret",
+      "input": {
+        "reference": "第三章 3.7",
+        "n": 4,
+        "exactly_k": 2,
+        "allowed_endpoints": [
+          0,
+          1,
+          2
+        ],
+        "inclusive": true
+      },
+      "expect": {
+        "interval_set_combinations": 7776,
+        "zero_regret": 810
+      }
+    },
+    {
+      "id": "F19",
+      "stage": "S3",
+      "rule": "boundary",
+      "input": {
+        "H": 10,
+        "K": 3,
+        "t": 2,
+        "T": 2,
+        "b": 2
+      },
+      "expect": {
+        "lambda_low": [
+          0,
+          0,
+          0
+        ],
+        "lambda_high": [
+          0,
+          0,
+          0
+        ],
+        "rho_t": 0
+      }
+    },
+    {
+      "id": "F20",
+      "stage": "S3",
+      "rule": "finite_missing_calibration",
+      "input": {
+        "H": 10,
+        "K": 2,
+        "t": 1,
+        "T": 2,
+        "one_supported_state_n": 0
+      },
+      "expect": {
+        "rho_t": 10,
+        "low": [
+          0,
+          0
+        ],
+        "high": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "id": "F21",
+      "stage": "S3",
+      "rule": "projection",
+      "input": {
+        "low_branch_after_scale": [
+          3,
+          7,
+          1
+        ],
+        "high_branch_after_scale": [
+          4,
+          6,
+          2
+        ]
+      },
+      "expect": {
+        "low_sorted": [
+          6,
+          3,
+          1
+        ],
+        "high_sorted": [
+          7,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "id": "F22",
+      "stage": "S2",
+      "rule": "eq16_tie",
+      "input": {
+        "intervals": {
+          "A": [
+            0,
+            0
+          ]
+        },
+        "b": 1,
+        "c": 1,
+        "p_low": [
+          0
+        ],
+        "p_high": [
+          0
+        ],
+        "terminal": true
+      },
+      "expect": {
+        "selected": [
+          "A"
+        ],
+        "R": 0
+      }
+    },
+    {
+      "id": "F23",
+      "stage": "S2",
+      "rule": "eq16_tie",
+      "input": {
+        "intervals": {
+          "A": [
+            1,
+            1
+          ]
+        },
+        "b": 1,
+        "c": 1,
+        "p_low": [
+          1
+        ],
+        "p_high": [
+          1
+        ],
+        "terminal": false
+      },
+      "expect": {
+        "selected": [],
+        "R": 0
+      }
+    }
+  ]
+}

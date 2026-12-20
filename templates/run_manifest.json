@@ -1,0 +1,88 @@
+{
+  "template_only": true,
+  "protocol": "IoTJ-delivery-1.0",
+  "run_id": null,
+  "round": null,
+  "stage": null,
+  "experiment": null,
+  "profile": null,
+  "method": null,
+  "scenario_overrides": {},
+  "root": null,
+  "trial": null,
+  "information": null,
+  "mode": null,
+  "acquisition": {
+    "limit": null,
+    "actual": null,
+    "stop_reason": null
+  },
+  "started_at_utc": null,
+  "finished_at_utc": null,
+  "status": null,
+  "source_commit": null,
+  "git_branch": null,
+  "clean_before_run": null,
+  "entry_command": null,
+  "replay_command": null,
+  "working_directory_relative": null,
+  "protocol_sha256": null,
+  "matrix_sha256": null,
+  "resolved_config_path": null,
+  "resolved_config_sha256": null,
+  "lockfile_sha256": null,
+  "host": {
+    "os": null,
+    "cpu": null,
+    "gpu": null,
+    "threads": null,
+    "python": null,
+    "libraries_path": null,
+    "deterministic_settings": null
+  },
+  "data": {
+    "source": null,
+    "authorization": null,
+    "observed_fields": [],
+    "feature_fit_split": null,
+    "split_counts": {},
+    "trajectory_sha256": {
+      "train": null,
+      "validation": null,
+      "calibration": null,
+      "test": null
+    },
+    "seed_streams_path": null,
+    "split_leakage_check_path": null
+  },
+  "learning": {
+    "selected_checkpoint_sha256": null,
+    "selection_criterion": null,
+    "selection_split": null,
+    "training_steps": null,
+    "interactions": null,
+    "updates": null,
+    "tuning_trials": null
+  },
+  "evaluation": {
+    "timing_mode": null,
+    "time_limit_ms": null,
+    "violations": null,
+    "timeouts": null,
+    "failed_shifts": null,
+    "metrics_path": null,
+    "comparison_group": null
+  },
+  "files": [
+    {
+      "relative_path": null,
+      "role": null,
+      "byte_count": null,
+      "sha256": null,
+      "backup_id": null
+    }
+  ],
+  "exceptions": [],
+  "retry_of": null,
+  "review_notes": null
+}
