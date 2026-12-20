@@ -1,0 +1,6 @@
+c71a4c320b4846431c3dca69c7413931069592f122379d1223e4ef81e4f1e179  return-iotj-v2-v0-r02.zip
+evidence files verified
+fd60f863e64c93de4596c911762b2fc3dcc508ae
+05ff52b872655b6321cbe43310714b97466b67a3
+{"passed": true, "tests": 55, "head": "2c082a3e0a0ff969967a9813ed811c6dfb082ecd", "tags": 5, "clean": true, "legacy_code_unchanged": true}
+replay summaries and data CSVs identical
