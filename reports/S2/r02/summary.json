@@ -1,0 +1,57 @@
+{
+  "run_id": "IoTJ_E01_20261220_02",
+  "source_commit": "169055cbf65034745602e7353297e536c5d1cd17",
+  "tolerance": 1e-09,
+  "F17": {
+    "groups": 4900,
+    "pairings": 117600,
+    "nontrivial_groups": 1926
+  },
+  "F18": {
+    "interval_set_combinations": 7776,
+    "zero_regret": 810
+  },
+  "passed": 11,
+  "grid": {
+    "configs": 1452,
+    "nonempty": 720,
+    "actions": 5160,
+    "fixed_checks": 4356,
+    "max_error": 0,
+    "misses": 20,
+    "max_gap": 1,
+    "min_slack": 0.0
+  },
+  "dp": {
+    "count_states": 80,
+    "states": 128,
+    "positive_budget": 64,
+    "initial": 32,
+    "eq8_error": 0,
+    "eq9_error": 0,
+    "eq17_violation": 0,
+    "policies": {
+      "STATIC": {
+        "optimum": 3.2244984375000008,
+        "value": 2.8759999999999994,
+        "loss": 0.34849843749999987,
+        "R_sum": 1.14755875,
+        "slack": 0.7990603124999998
+      },
+      "ROBUST": {
+        "optimum": 3.2244984375000008,
+        "value": 3.1723406249999995,
+        "loss": 0.0521578125,
+        "R_sum": 0.8098000000000002,
+        "slack": 0.7576421875000001
+      },
+      "known": {
+        "optimum": 3.2244984375000008,
+        "value": 3.2244984375000008,
+        "loss": 0.0,
+        "R_sum": 0.0,
+        "slack": 0.0
+      }
+    }
+  }
+}

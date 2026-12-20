@@ -1,0 +1,380 @@
+{
+  "protocol": {
+    "protocol": "IoTJ-delivery-1.0",
+    "purpose": "implementation_specification",
+    "units": {
+      "time": "synthetic_tick",
+      "budget": "calls_per_shift",
+      "traffic": "synthetic_extra_bytes_per_call"
+    },
+    "model": {
+      "first_t": 1,
+      "H": 10,
+      "gamma": 1,
+      "one_shot": true,
+      "retain_normal_path": true,
+      "action_affects_only_budget": true,
+      "initial_load": [
+        0.5,
+        0.5
+      ],
+      "load_order": [
+        "calm",
+        "busy"
+      ],
+      "stay_probability": 0.85,
+      "load_transition": "symmetric",
+      "class_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "class_weights": [
+        [
+          0.35,
+          0.35,
+          0.1,
+          0.2
+        ],
+        [
+          0.25,
+          0.25,
+          0.4,
+          0.1
+        ]
+      ],
+      "q": 0.75,
+      "classes": {
+        "A": {
+          "D": [
+            1,
+            5
+          ],
+          "B": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "a": 1,
+          "cross": "q"
+        },
+        "B": {
+          "D": [
+            1,
+            5
+          ],
+          "B": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "a": 1,
+          "cross": "1-q"
+        },
+        "C": {
+          "D": [
+            0,
+            2
+          ],
+          "B": [
+            [
+              3,
+              6
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "a": 2,
+          "cross": 0.5
+        },
+        "D": {
+          "D": [
+            5,
+            9
+          ],
+          "B": [
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          "a": 2,
+          "cross": 0.5
+        }
+      },
+      "bytes_per_pull": 1024
+    },
+    "profiles": {
+      "tiny": {
+        "T": 2,
+        "K": 1,
+        "c": 1,
+        "n": 2,
+        "train": 32,
+        "validation": 8,
+        "calibration": 16,
+        "test": 16,
+        "repeats": 1
+      },
+      "pilot": {
+        "T": 8,
+        "K": 6,
+        "c": 2,
+        "n": 4,
+        "train": 512,
+        "validation": 128,
+        "calibration": 256,
+        "test": 256,
+        "repeats": 2
+      },
+      "main": {
+        "T": 16,
+        "K": 12,
+        "c": 2,
+        "n": 4,
+        "train": 4096,
+        "validation": 512,
+        "calibration": 2048,
+        "test": 1024,
+        "repeats": 5
+      }
+    },
+    "rng": {
+      "generator": "numpy.random.Generator(PCG64(SeedSequence))",
+      "roots": [
+        1103,
+        2207,
+        3301,
+        4409,
+        5519
+      ],
+      "split": {
+        "train": 11,
+        "validation": 22,
+        "calibration": 33,
+        "test": 44
+      },
+      "stream": {
+        "load": 1,
+        "classes": 2,
+        "rank": 3,
+        "cross": 4,
+        "acquisition": 5,
+        "network": 6,
+        "policy": 7,
+        "shuffle": 8,
+        "bootstrap": 9,
+        "planning": 10
+      },
+      "bootstrap_seed": 78011,
+      "profile_code": {
+        "tiny": 1,
+        "pilot": 2,
+        "main": 3,
+        "E07": 4
+      },
+      "method_order": [
+        "PASS",
+        "NOW",
+        "STATIC",
+        "ROLL",
+        "TAB",
+        "PPO",
+        "PPO_I",
+        "GUIDED",
+        "NO_FUTURE",
+        "MID_ONLY",
+        "NO_SORT_TRAIN",
+        "DP_TRUE",
+        "BRUTE",
+        "ROBUST"
+      ],
+      "trial_base": 1
+    },
+    "bounds": {
+      "M": 8,
+      "alpha_g": 0.025,
+      "alpha_v": 0.025,
+      "checkpoints": [
+        0,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768,
+        65536,
+        131072
+      ],
+      "J": 16,
+      "eps_stop": 0.1,
+      "coverage_mode": [
+        "empirical",
+        "finite_calibrated"
+      ],
+      "information_budgets": [
+        64,
+        256,
+        1024,
+        4096
+      ]
+    },
+    "value": {
+      "encoder_widths": [
+        64,
+        64
+      ],
+      "trunk_widths": [
+        128,
+        128
+      ],
+      "activation": "ReLU",
+      "heads": 2,
+      "outputs_per_head": "K",
+      "optimizer": "Adam",
+      "lr": 0.0003,
+      "batch_size": 256,
+      "fit_passes": 32,
+      "target_sync_passes": 1,
+      "gradient_norm": 1,
+      "loss": "two_head_MSE_over_K",
+      "output_scale": "H",
+      "terminal_zero": true
+    },
+    "ppo": {
+      "encoder_widths": [
+        64,
+        64
+      ],
+      "trunk_widths": [
+        128,
+        128
+      ],
+      "activation": "ReLU",
+      "optimizer": "Adam",
+      "lr": 0.0003,
+      "clip": 0.2,
+      "gae_lambda": 0.95,
+      "entropy_coef": 0.01,
+      "value_coef": 0.5,
+      "epochs": 4,
+      "rollout_shifts": 32,
+      "minibatch_slots": 128,
+      "gradient_norm": 0.5,
+      "stop_token": true,
+      "greedy_test": true
+    },
+    "comparison": {
+      "roll_horizon": 4,
+      "transition_pseudocount": 1,
+      "lr_trials": [
+        0.0001,
+        0.0003,
+        0.001
+      ],
+      "max_tuning_trials": 3,
+      "validation_frequency_passes": 4,
+      "online_time_limit_ms": 50,
+      "fallback": "empty_set",
+      "bootstrap_draws": 2000,
+      "interval": 0.95,
+      "atol_analytic": 1e-09,
+      "atol_network": 1e-05,
+      "meaningful_gap": null,
+      "warmup_slots": 50
+    },
+    "modes": {
+      "empirical": "raw_monotone_heads_no_uniform_guarantee",
+      "finite_calibrated": "frozen_independent_calibration_with_unseen_fallback"
+    },
+    "prohibited_inputs": [
+      "future_state",
+      "actual_D",
+      "actual_B",
+      "delta",
+      "simulator_q",
+      "latent_rank",
+      "actual_cross",
+      "future_seed",
+      "true_transition",
+      "oracle_gain"
+    ]
+  },
+  "experiment": {
+    "id": "E01",
+    "stage": "S2",
+    "profile": "tiny",
+    "purpose": "exact_oracle",
+    "methods": [
+      "BRUTE",
+      "DP_TRUE",
+      "ROBUST",
+      "STATIC"
+    ],
+    "fixture": "../fixtures/acceptance.json"
+  },
+  "root": 1103,
+  "profile": {
+    "T": 2,
+    "K": 1,
+    "c": 1,
+    "n": 2,
+    "train": 32,
+    "validation": 8,
+    "calibration": 16,
+    "test": 16,
+    "repeats": 1
+  },
+  "grid": {
+    "n": "0..4",
+    "c": "0..2",
+    "b": "0..3",
+    "support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "p_low": [
+      0,
+      0
+    ],
+    "p_high": [
+      1,
+      2
+    ]
+  },
+  "notes": "Exact expectations. No sampled trajectories or real-time constraints. Indices are zero-based."
+}

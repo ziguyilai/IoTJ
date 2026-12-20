@@ -1,0 +1,25 @@
+................................................F                        [100%]
+=================================== FAILURES ===================================
+_________________________ test_original_order_in_ties __________________________
+
+    def test_original_order_in_ties():
+        from delivery.dpcheck import verify
+        from delivery.io import read,PROTO
+        p=read(PROTO)
+        rows,initial,data=verify(p['model'],p['profiles']['tiny'])
+>       end={r['order']:r for r in rows if r['method']=='ROBUST' and r['t']==2 and r['b']==1 and not r['load']}
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_theory.py:57: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x798ba1b3aa70>
+
+>   end={r['order']:r for r in rows if r['method']=='ROBUST' and r['t']==2 and r['b']==1 and not r['load']}
+         ^^^^^^^^^^
+E   KeyError: 'order'
+
+tests/test_theory.py:57: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_theory.py::test_original_order_in_ties - KeyError: 'order'
+1 failed, 48 passed in 0.15s
