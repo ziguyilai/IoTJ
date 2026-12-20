@@ -1,0 +1,16 @@
+65b15099a138783af0a6543c3d0f466b02212c4c
+configs/experiments.json: OK
+configs/protocol.json: OK
+fixtures/acceptance.json: OK
+templates/run_manifest.json: OK
+templates/审核记录.md: OK
+templates/输出字段.md: OK
+templates/进度回报.md: OK
+IoTJ-delivery-1.0 ['E00', 'E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'E07', 'E08']
+..........                                                               [100%]
+10 passed in 0.01s
+Python 3.11.15
+43f04046a19f028976f1290e04ce820ec365dad1e7b358d179e73fbb5fbd3d10  requirements.lock
+Linux 6.8.0-149-generic
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  457G  264G  171G  61% /

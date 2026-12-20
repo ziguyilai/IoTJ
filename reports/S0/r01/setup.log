@@ -1,0 +1,27 @@
+uv 0.11.18 (x86_64-unknown-linux-gnu)
+Downloading cpython-3.11.15-linux-x86_64-gnu (download) (29.4MiB)
+ Downloaded cpython-3.11.15-linux-x86_64-gnu (download)
+Using CPython 3.11.15
+Creating virtual environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/venv
+Activate with: source /home/stella/R02_Research/01_environment/IoTJ_v1/venv/bin/activate
+Using Python 3.11.15 environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/venv
+Resolved 6 packages in 4.83s
+Downloading pygments (1.2MiB)
+Downloading numpy (16.0MiB)
+ Downloaded pygments
+ Downloaded numpy
+Prepared 6 packages in 10.33s
+Installed 6 packages in 43ms
+ + iniconfig==2.3.1
+ + numpy==2.2.6
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==8.4.2
+Using Python 3.11.15 environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/venv
+iniconfig==2.3.1
+numpy==2.2.6
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0
+pytest==8.4.2
