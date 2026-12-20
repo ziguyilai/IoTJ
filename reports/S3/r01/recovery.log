@@ -1,0 +1,41 @@
+e8fbc92b180dac1bb14bbd813a4d19a49ea4f7c1
+Using CPython 3.11.15
+Creating virtual environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/s3-recovery
+Activate with: source /home/stella/R02_Research/01_environment/IoTJ_v1/s3-recovery/bin/activate
+Using Python 3.11.15 environment at: /home/stella/R02_Research/01_environment/IoTJ_v1/s3-recovery
+Resolved 15 packages in 3ms
+Installed 15 packages in 506ms
+ + filelock==4.7.0
+ + fsspec==2026.9.0
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
+ + mpmath==1.3.0
+ + networkx==3.6.1
+ + numpy==2.2.6
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + sympy==1.14.0
+ + torch==2.8.0+cpu
+ + typing-extensions==4.16.0
+.......................................................                  [100%]
+55 passed in 1.28s
+23/23 passed
+1103 PASS 76.21484375 0 {}
+1103 NOW 59.82421875 0 {}
+1103 STATIC 58.8125 0 {}
+1103 ROLL 52.56640625 0 {}
+1103 TAB 52.234375 0 {}
+1103 PPO 76.21484375 0 {'criterion': 'mean_wait', 'selected': 'checkpoint-02.pt', 'checkpoint_sha256': '93af5c9121ae10b44190c40e39cf4006af3c46d76c0c7a92abc477e070302c09', 'validation': 78.0546875, 'updates': 128, 'interactions': 4096, 'parameters': 47171, 'train_seconds': 1.8208384049939923, 'validation_calls': 8}
+1103 PPO_I 64.91015625 0 {'criterion': 'mean_wait', 'selected': 'checkpoint-08.pt', 'checkpoint_sha256': 'dec3cd6897786d73a26590d9d73ee077c8688ce3430ddd8125df598195158877', 'validation': 66.015625, 'updates': 128, 'interactions': 4096, 'parameters': 47299, 'train_seconds': 0.8623498409870081, 'validation_calls': 8}
+1103 GUIDED 52.33203125 0 {'criterion': 'recursive_mse', 'selected': 'checkpoint-32.pt', 'checkpoint_sha256': '28cfa7f81b784e7d69bb027045b5c12dbc86398b038aaf80a6015f150e769fd9', 'validation': 0.6215128302574158, 'updates': 448, 'interactions': 4096, 'parameters': 31884, 'train_seconds': 1.9783792169764638, 'validation_calls': 8}
+2207 PASS 76.08984375 0 {}
+2207 NOW 60.10546875 0 {}
+2207 STATIC 59.22265625 0 {}
+2207 ROLL 53.5546875 0 {}
+2207 TAB 52.52734375 0 {}
+2207 PPO 62.03515625 0 {'criterion': 'mean_wait', 'selected': 'checkpoint-04.pt', 'checkpoint_sha256': '9495202e228697fb98ab5bab6f67d76b00f7eecaee0519a661a822408f05bf78', 'validation': 58.515625, 'updates': 128, 'interactions': 4096, 'parameters': 47171, 'train_seconds': 0.8605966729810461, 'validation_calls': 8}
+2207 PPO_I 62.9609375 0 {'criterion': 'mean_wait', 'selected': 'checkpoint-16.pt', 'checkpoint_sha256': '9595b42f5d4dbadb2550bfd8273ee3be5879c3d21272a073a1fc832ac60373e9', 'validation': 59.4296875, 'updates': 128, 'interactions': 4096, 'parameters': 47299, 'train_seconds': 0.8694404569687322, 'validation_calls': 8}
+2207 GUIDED 52.93359375 0 {'criterion': 'recursive_mse', 'selected': 'checkpoint-28.pt', 'checkpoint_sha256': 'ded1a28bebbd6343753fcf61fa2e73a325e2641cac833e09d3cb7c65d8030372', 'validation': 0.6157079935073853, 'updates': 448, 'interactions': 4096, 'parameters': 31884, 'train_seconds': 2.0018413410289213, 'validation_calls': 8}

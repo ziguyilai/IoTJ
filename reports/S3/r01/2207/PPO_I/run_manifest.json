@@ -1,0 +1,239 @@
+{
+  "template_only": false,
+  "protocol": "IoTJ-delivery-1.0",
+  "run_id": "IoTJ_E02_20261220_01-r2207-PPO_I",
+  "round": 1,
+  "stage": "S3",
+  "experiment": "E02",
+  "profile": "pilot",
+  "method": "PPO_I",
+  "scenario_overrides": {},
+  "root": 2207,
+  "trial": 1,
+  "information": "paired_all",
+  "mode": "empirical",
+  "acquisition": {
+    "limit": null,
+    "actual": null,
+    "stop_reason": null
+  },
+  "started_at_utc": "2026-12-20T07:25:00.712950+00:00",
+  "finished_at_utc": "2026-12-20T07:25:02.466110+00:00",
+  "status": "completed",
+  "source_commit": "e8fbc92b180dac1bb14bbd813a4d19a49ea4f7c1",
+  "git_branch": "codex/s3-pilot",
+  "clean_before_run": true,
+  "entry_command": "python -m delivery.cli run --id E02 --root 2207 --out /home/stella/R02_Research/04_experiments/IoTJ_E02_20261220_01/IoTJ_E02_20261220_01-r2207",
+  "replay_command": "python -m delivery.cli run --id E02 --root 2207 --out runs/IoTJ_E02_20261220_01-r2207-new",
+  "working_directory_relative": ".",
+  "protocol_sha256": "44a15a1ccc7d75b02a2567b77e6bf18aaec94c849e3083b6a0200fd8b73ebd72",
+  "matrix_sha256": "1987acabe4517226a8a348db12e72694be90f7aee10414e037529ea0e00be32d",
+  "resolved_config_path": "../resolved.json",
+  "resolved_config_sha256": "2178594cd05e270e09798b7d10954e54c1eade1fcf0fa651fb617a05208b8424",
+  "lockfile_sha256": "971d0729481ae49b1d2b2920a636ab176ff8175df68fed65526afdc781413178",
+  "host": {
+    "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "cpu": ": 13th Gen Intel(R) Core(TM) i7-13700KF",
+    "gpu": "unused",
+    "threads": 1,
+    "python": "3.11.15",
+    "libraries_path": "requirements.lock",
+    "deterministic_settings": {
+      "torch": "2.8.0+cpu",
+      "threads": 1,
+      "deterministic": true
+    }
+  },
+  "data": {
+    "source": "synthetic",
+    "authorization": "E02",
+    "observed_fields": [
+      "t",
+      "T",
+      "load",
+      "c",
+      "b",
+      "K",
+      "items",
+      "items.id",
+      "items.cls",
+      "items.a",
+      "mean_d",
+      "mean_b",
+      "missing",
+      "L",
+      "U"
+    ],
+    "feature_fit_split": "train",
+    "split_counts": {
+      "train": 512,
+      "validation": 128,
+      "calibration": 256,
+      "test": 256
+    },
+    "trajectory_sha256": {
+      "train": "d5303b9255fde2003da81282bd8afaf1c4e2092efe36446a456cfe12a6fce6fb",
+      "validation": "daabc08c4a05e50f61645ac9fdcbe6176209331ecc27df8b65b948d8986710d8",
+      "calibration": "491cdf90317b360d8886c0599a250cf37a6ee0a68d6b52f869f0e67315c96ebf",
+      "test": "65af71ec8ac57ba958f2641da7267d5fa6f0e0b1ad812fea8c1483b78573c453"
+    },
+    "seed_streams_path": "streams.json",
+    "split_leakage_check_path": "../data.json"
+  },
+  "learning": {
+    "selected_checkpoint_sha256": "9595b42f5d4dbadb2550bfd8273ee3be5879c3d21272a073a1fc832ac60373e9",
+    "selection_criterion": "mean_wait",
+    "selection_split": "validation",
+    "training_steps": 16,
+    "interactions": 4096,
+    "updates": 128,
+    "tuning_trials": 1
+  },
+  "evaluation": {
+    "timing_mode": "limited and unlimited from initial state",
+    "time_limit_ms": 50,
+    "violations": 0,
+    "timeouts": 0,
+    "failed_shifts": 0,
+    "metrics_path": "metrics.json",
+    "comparison_group": "IoTJ_E02_20261220_01-r2207"
+  },
+  "files": [
+    {
+      "relative_path": "checkpoint-02.pt",
+      "role": "checkpoint-02",
+      "byte_count": 597581,
+      "sha256": "a70a0faa8fa79578cd77b24d4311967c1dde836e2bb5223d681302fcc4377a2d",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checkpoint-04.pt",
+      "role": "checkpoint-04",
+      "byte_count": 597581,
+      "sha256": "407e9d1393cd3514f441a0d5235008c56fcf36048db40f25e16f07a4c768ac6e",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checkpoint-06.pt",
+      "role": "checkpoint-06",
+      "byte_count": 597581,
+      "sha256": "b672a594582d2d1366e150f1fd4deecdf6e6ed4beea823a703ffa7251916a503",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checkpoint-08.pt",
+      "role": "checkpoint-08",
+      "byte_count": 597581,
+      "sha256": "2db8206d1bb88a95b03b0d9dd065e9086110ce4f9473b59deee8b2eddca39475",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checkpoint-10.pt",
+      "role": "checkpoint-10",
+      "byte_count": 597581,
+      "sha256": "ba0b97ccf68526aaae9702d37e8748d0696aa6287ea2d797e01cd60d76414b73",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checkpoint-12.pt",
+      "role": "checkpoint-12",
+      "byte_count": 597581,
+      "sha256": "b9a2e641a3a39b3ba3e2ac973cffdf95ad7a2d05e68fa229ca9ec43947c32284",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checkpoint-14.pt",
+      "role": "checkpoint-14",
+      "byte_count": 597581,
+      "sha256": "f43577b92da653b2452370afc7a6cc8a0d98fb4696bfb942a760383f5d081178",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checkpoint-16.pt",
+      "role": "checkpoint-16",
+      "byte_count": 597581,
+      "sha256": "9595b42f5d4dbadb2550bfd8273ee3be5879c3d21272a073a1fc832ac60373e9",
+      "backup_id": null
+    },
+    {
+      "relative_path": "learning.csv",
+      "role": "learning",
+      "byte_count": 2537,
+      "sha256": "91f67c96466a56bcaacd2fa8543423d6f963bea03965fc5ecad93f900245346d",
+      "backup_id": null
+    },
+    {
+      "relative_path": "limited/requests.csv",
+      "role": "requests",
+      "byte_count": 697609,
+      "sha256": "5441abdd82989c33f09afdefa9e3755703c3792a91c223bb3d03e71c7d6caae2",
+      "backup_id": null
+    },
+    {
+      "relative_path": "limited/shifts.csv",
+      "role": "shifts",
+      "byte_count": 37416,
+      "sha256": "d7dd34ccf15f8f638b76df271d076c60b44f3d4a71ab977c725ed6f5e35b28c8",
+      "backup_id": null
+    },
+    {
+      "relative_path": "limited/slots.csv",
+      "role": "slots",
+      "byte_count": 332832,
+      "sha256": "e09be2dd67105c8c32af2a34a8caf496b241fb5a244513cc5714a5a86c39ceee",
+      "backup_id": null
+    },
+    {
+      "relative_path": "metrics.json",
+      "role": "metrics",
+      "byte_count": 1491,
+      "sha256": "c768f6e0d271062e1ab48b0f262103a9d2b8e818f158f9be9aa969a83ec6fa08",
+      "backup_id": null
+    },
+    {
+      "relative_path": "streams.json",
+      "role": "streams",
+      "byte_count": 388,
+      "sha256": "5d075e0cf9a7e3c2717b456dad2f5532303027387f352a92b72fe0913d272a65",
+      "backup_id": null
+    },
+    {
+      "relative_path": "unlimited/requests.csv",
+      "role": "requests",
+      "byte_count": 713993,
+      "sha256": "729508579e8803aaa18b5ef6eb026d5fbb9ecc3c881dd57099cd7c20dc1c5192",
+      "backup_id": null
+    },
+    {
+      "relative_path": "unlimited/shifts.csv",
+      "role": "shifts",
+      "byte_count": 37928,
+      "sha256": "6fb4dfa0946bb8e6048a15bd268633afaff5038c881c9142a373431c23304b9e",
+      "backup_id": null
+    },
+    {
+      "relative_path": "unlimited/slots.csv",
+      "role": "slots",
+      "byte_count": 336952,
+      "sha256": "b16a1fbeba3fb3d1a7d7ce34f131475e7ea8563ecd98cd0a17235869ce923bac",
+      "backup_id": null
+    },
+    {
+      "relative_path": "../data.json",
+      "role": "data",
+      "byte_count": 3836,
+      "sha256": "cb9f05498d430eb33ebcf72f84aaf2ad73362302e05b2c6807194d95b60ced5e",
+      "backup_id": null
+    },
+    {
+      "relative_path": "../resolved.json",
+      "role": "resolved",
+      "byte_count": 6602,
+      "sha256": "2178594cd05e270e09798b7d10954e54c1eade1fcf0fa651fb617a05208b8424",
+      "backup_id": null
+    }
+  ],
+  "exceptions": [],
+  "retry_of": null,
+  "review_notes": "Pilot only. No refit on validation. Shared full training pool. No main samples."
+}

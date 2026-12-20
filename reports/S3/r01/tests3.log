@@ -1,0 +1,79 @@
+..............................FF......................                   [100%]
+=================================== FAILURES ===================================
+_______________________________ test_s3_fixtures _______________________________
+
+    def test_s3_fixtures():
+>       assert len(checks())==3
+                   ^^^^^^^^
+
+tests/test_pilot.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/delivery/value.py:43: in checks
+    y=model(th.ones(1,2,10),th.tensor([[1.,0,d['t']/d['T'],.5,2]]))[0].tolist()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../01_environment/IoTJ_v1/s3/lib/python3.11/site-packages/torch/nn/modules/module.py:1773: in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../01_environment/IoTJ_v1/s3/lib/python3.11/site-packages/torch/nn/modules/module.py:1784: in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/delivery/value.py:31: in forward
+    y=project(self.head(state).sigmoid().view(-1,2,self.K)*self.H)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+raw = tensor([[[5.0435, 5.2097, 5.1489],
+         [5.1033, 4.8420, 5.1654]]], grad_fn=<MulBackward0>)
+
+    def project(raw):
+>       y=raw.sort(-1,descending=True,stable=True).values
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: sort() received an invalid combination of arguments - got (int, stable=bool, descending=bool), but expected one of:
+E        * (*, bool stable, int dim = -1, bool descending = False)
+E        * (int dim = -1, bool descending = False)
+E        * (*, bool stable, name dim, bool descending = False)
+E        * (name dim, bool descending = False)
+
+src/delivery/value.py:8: TypeError
+_______________________________ test_permutation _______________________________
+
+    def test_permutation():
+        th.manual_seed(68)
+        x=th.randn(3,4,10)
+        c=th.randn(3,5)
+        v=Value(6,10)
+>       y=v(x,c)
+          ^^^^^^
+
+tests/test_pilot.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../01_environment/IoTJ_v1/s3/lib/python3.11/site-packages/torch/nn/modules/module.py:1773: in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../01_environment/IoTJ_v1/s3/lib/python3.11/site-packages/torch/nn/modules/module.py:1784: in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/delivery/value.py:31: in forward
+    y=project(self.head(state).sigmoid().view(-1,2,self.K)*self.H)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+raw = tensor([[[5.4610, 4.9796, 5.2979, 5.0051, 5.0817, 5.1172],
+         [5.4524, 5.0950, 4.6811, 4.9598, 5.7686, 5.0913]],...5, 4.9749, 4.9348, 5.0928],
+         [5.4924, 5.0455, 4.7069, 5.0287, 5.6092, 5.1876]]],
+       grad_fn=<MulBackward0>)
+
+    def project(raw):
+>       y=raw.sort(-1,descending=True,stable=True).values
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: sort() received an invalid combination of arguments - got (int, stable=bool, descending=bool), but expected one of:
+E        * (*, bool stable, int dim = -1, bool descending = False)
+E        * (int dim = -1, bool descending = False)
+E        * (*, bool stable, name dim, bool descending = False)
+E        * (name dim, bool descending = False)
+
+src/delivery/value.py:8: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_pilot.py::test_s3_fixtures - TypeError: sort() received an ...
+FAILED tests/test_pilot.py::test_permutation - TypeError: sort() received an ...
+2 failed, 52 passed in 0.68s
