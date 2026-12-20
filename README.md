@@ -1,5 +1,5 @@
 # IoTJ delivery v1.0
-S0/S1 only. CPU, CPython 3.11.15, NumPy PCG64. Run from repository root.
+S0 to S2. CPU, CPython 3.11.15, NumPy PCG64. Run from repository root.
 Source archive SHA256 3c04172c50f29c21d6ed99d653f48a4eebc9e4e6fe47c784a38a423216a95d8e
 Original 21 members verified locally. Only configuration, acceptance examples and templates copied.
     sha256sum -c subset.sha256
@@ -17,3 +17,25 @@ The 50-slot warmup cycles through validation slots. Timing includes legal action
 Fixture decisions are provided, never inferred by NOW. Positive-part scores use train B only.
 A class absent in training falls back to the pooled positive-part score. Ties use position.
 Truth, seeds and all per-request records are evaluator-only. No online truth feedback.
+
+## S2 / E01
+Run from clean source A after installing the locked environment and setting PYTHONPATH=src.
+    python -m delivery.cli validate
+    python -m pytest -q
+    python -m delivery.cli run --id E01 --root 1103 --out runs/E01-r1103-v01
+    python -m delivery.cli summarize --run runs/E01-r1103-v01
+
+Exact deterministic verification, no trajectory samples or training. Joint tables have one run_id
+given by parent directory, summary and manifest, with relative file lists for each method.
+F17.csv contains all permutations in itertools index order. F18.csv is fixed k=2.
+grid_id joins grid.csv to grid_actions.csv. The two specified fixed costs are augmented by
+the midpoint; other prices are nondecreasing Cartesian low/mid/high combinations for each
+position. For zero price outside the terminal use nonterminal tie order. Terminal tie in F22.
+states.csv uses load 0 calm, 1 busy, class counts A B C D. Requests in canonical class order,
+indices start at zero. For STATIC select at p=0, but evaluate R at BOTH valid continuation
+curves for Eq.17. ROBUST takes the three-candidate decision. Both receive exact single-column
+marginals only for instantaneous bounds; future curves for this theorem check use the true
+transition as an explicit idealized input. 'known' uses true means and continuation as a
+consistency control, not an online competitor. conditional.csv gives one row per initial
+observation and policy with occupancy calculated along its own decisions. Units are ticks of
+expected saving. No empirical network guarantee implied. diagnostics.json is not in the grid.
