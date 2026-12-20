@@ -1,0 +1,161 @@
+{
+  "template_only": false,
+  "protocol": "IoTJ-delivery-1.0",
+  "run_id": "IoTJ_E01_20261220_01",
+  "round": 1,
+  "stage": "S2",
+  "experiment": "E01",
+  "profile": "tiny",
+  "method": "joint verification",
+  "scenario_overrides": {},
+  "root": 1103,
+  "trial": null,
+  "information": "known discrete marginals and evaluation-only truth",
+  "mode": "exact",
+  "acquisition": {
+    "limit": null,
+    "actual": null,
+    "stop_reason": null
+  },
+  "started_at_utc": "2026-12-20T07:14:18.819678+00:00",
+  "finished_at_utc": "2026-12-20T07:14:19.787861+00:00",
+  "status": "completed",
+  "source_commit": "0e2a99684a13d1249cc0d83ef87c3d00ba9f295b",
+  "git_branch": "codex/s2-theory",
+  "clean_before_run": true,
+  "entry_command": "python -m delivery.cli run --id E01 --root 1103 --out /home/stella/R02_Research/04_experiments/IoTJ_E01_20261220_01",
+  "replay_command": "python -m delivery.cli run --id E01 --root 1103 --out runs/IoTJ_E01_20261220_01-new",
+  "working_directory_relative": ".",
+  "protocol_sha256": "44a15a1ccc7d75b02a2567b77e6bf18aaec94c849e3083b6a0200fd8b73ebd72",
+  "matrix_sha256": "1987acabe4517226a8a348db12e72694be90f7aee10414e037529ea0e00be32d",
+  "resolved_config_path": "resolved.json",
+  "resolved_config_sha256": "583053c9de16c4284d5ab03d205f7497f699784d69e7495c2fdc35cb423a20e9",
+  "lockfile_sha256": "43f04046a19f028976f1290e04ce820ec365dad1e7b358d179e73fbb5fbd3d10",
+  "host": {
+    "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "cpu": ": 13th Gen Intel(R) Core(TM) i7-13700KF",
+    "gpu": null,
+    "threads": 1,
+    "python": "3.11.15",
+    "libraries_path": "requirements.lock",
+    "deterministic_settings": {
+      "numpy": "2.2.6",
+      "thread_limit": "1"
+    }
+  },
+  "data": {
+    "source": "synthetic finite support and fixtures",
+    "authorization": "E01",
+    "observed_fields": [
+      "load",
+      "class counts",
+      "t",
+      "b",
+      "a",
+      "known marginals"
+    ],
+    "feature_fit_split": null,
+    "split_counts": {},
+    "trajectory_sha256": {
+      "train": null,
+      "validation": null,
+      "calibration": null,
+      "test": null
+    },
+    "seed_streams_path": null,
+    "split_leakage_check_path": null
+  },
+  "learning": {
+    "selected_checkpoint_sha256": null,
+    "selection_criterion": null,
+    "selection_split": null,
+    "training_steps": null,
+    "interactions": null,
+    "updates": null,
+    "tuning_trials": null
+  },
+  "evaluation": {
+    "timing_mode": "no limit",
+    "time_limit_ms": null,
+    "violations": 0,
+    "timeouts": null,
+    "failed_shifts": null,
+    "metrics_path": "summary.json",
+    "comparison_group": "IoTJ_E01_20261220_01"
+  },
+  "files": [
+    {
+      "relative_path": "F17.csv",
+      "role": "F17",
+      "byte_count": 729960,
+      "sha256": "2bfc315be31dca3b08dbca2e3e94150fe7e9caee27f2414a9d2d7f1d979b8017",
+      "backup_id": null
+    },
+    {
+      "relative_path": "F18.csv",
+      "role": "F18",
+      "byte_count": 489119,
+      "sha256": "d762ef920b1482ead22e9fd3917f5b5f1c2653f6b4cdd03e07f0e1c1a44c16ca",
+      "backup_id": null
+    },
+    {
+      "relative_path": "checks.csv",
+      "role": "checks",
+      "byte_count": 2476,
+      "sha256": "efbb9eb0bce2b972c3aac31299ea9a2a69b2a166bc53a480fa13ff6381f63944",
+      "backup_id": null
+    },
+    {
+      "relative_path": "conditional.csv",
+      "role": "conditional",
+      "byte_count": 4859,
+      "sha256": "1fe77045214816b772b4807b6198ba8c1aad7c91f36c72685989330e00221509",
+      "backup_id": null
+    },
+    {
+      "relative_path": "diagnostics.json",
+      "role": "diagnostics",
+      "byte_count": 1770,
+      "sha256": "20f9e726f8c1062d589f6f8d27efac0420530b619d36b385ffeb2e542dda1ee8",
+      "backup_id": null
+    },
+    {
+      "relative_path": "grid.csv",
+      "role": "grid",
+      "byte_count": 129689,
+      "sha256": "68e668bdca2efdea9ef49ca6948be22bcd1e03f5162151e4ef72862f1b1bd2c2",
+      "backup_id": null
+    },
+    {
+      "relative_path": "grid_actions.csv",
+      "role": "grid_actions",
+      "byte_count": 123155,
+      "sha256": "6d2e01b217cf0555a059e3fd705f2777cd5283a91dadf9baeb05ba51083257ee",
+      "backup_id": null
+    },
+    {
+      "relative_path": "resolved.json",
+      "role": "resolved",
+      "byte_count": 6870,
+      "sha256": "583053c9de16c4284d5ab03d205f7497f699784d69e7495c2fdc35cb423a20e9",
+      "backup_id": null
+    },
+    {
+      "relative_path": "states.csv",
+      "role": "states",
+      "byte_count": 32383,
+      "sha256": "c912ef3a9ad20a418472aada77721313d2b31b2ab1df854091bba39387af3e18",
+      "backup_id": null
+    },
+    {
+      "relative_path": "summary.json",
+      "role": "summary",
+      "byte_count": 1240,
+      "sha256": "2078b385335bb12fa28ec41f99bf61421258ed5a321bf202e97efe7f1cc0eadb",
+      "backup_id": null
+    }
+  ],
+  "exceptions": [],
+  "retry_of": null,
+  "review_notes": "Deterministic joint checks only. No split draws, learning or acquisition. Additional diagnostics separate."
+}

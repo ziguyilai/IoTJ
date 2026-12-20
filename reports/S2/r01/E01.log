@@ -1,0 +1,14 @@
+................................................                         [100%]
+48 passed in 0.12s
+F10 {'lower': 0, 'upper': 2.0, 'independent': 1.0, 'synchronous': 0.0, 'crossed': 2.0}
+F11 {'lower': 2.0, 'upper': 2.0}
+F12 {'top_vector': (4, 3), 'optimal_q': 1, 'value': 7}
+F13 {'selected': ['A'], 'R': 0.20000000000000018, 'R_by_set': {'empty': 1.7, 'A': 0.20000000000000018, 'B': 0.7}}
+F14 {'selected': [], 'R': 0.3999999999999999, 'R_by_set': {'empty': 0.3999999999999999, 'A': 0.7000000000000002, 'B': 1.1}, 'midpoint_optimum': 0, 'halfwidth_bound': 0.4}
+F15 {'selected': ['A'], 'R': 0, 'R_by_set': {'empty': 1, 'A': 0, 'B': 2, 'AB': 3}}
+F16 {'lambda_1': 2.0, 'V1': 2.0, 'optimal_first_q': 0, 'myopic_value': 1, 'myopic_gap': 1.0}
+F17 {'groups': 4900, 'pairings': 117600, 'nontrivial_groups': 1926}
+F18 {'interval_set_combinations': 7776, 'zero_regret': 810}
+F22 {'selected': ['A'], 'R': 0}
+F23 {'selected': [], 'R': 0}
+{'run_id': 'IoTJ_E01_20261220_01', 'source_commit': '0e2a99684a13d1249cc0d83ef87c3d00ba9f295b', 'tolerance': 1e-09, 'F17': {'groups': 4900, 'pairings': 117600, 'nontrivial_groups': 1926}, 'F18': {'interval_set_combinations': 7776, 'zero_regret': 810}, 'passed': 11, 'grid': {'configs': 1452, 'nonempty': 720, 'actions': 5160, 'fixed_checks': 4356, 'max_error': 0, 'misses': 20, 'max_gap': 1, 'min_slack': 0.0}, 'dp': {'states': 80, 'positive_budget': 40, 'initial': 20, 'eq8_error': 4.440892098500626e-16, 'eq9_error': 4.440892098500626e-16, 'eq17_violation': 4.440892098500626e-16, 'policies': {'STATIC': {'optimum': 3.2244984375000003, 'value': 2.920685, 'loss': 0.30381343749999995, 'R_sum': 1.14755875, 'slack': 0.8437453124999997}, 'ROBUST': {'optimum': 3.2244984375000003, 'value': 3.2244984375, 'loss': 0.0, 'R_sum': 0.8098, 'slack': 0.8098}, 'known': {'optimum': 3.2244984375000003, 'value': 3.2244984375, 'loss': 0.0, 'R_sum': 0.0, 'slack': 0.0}}}}
