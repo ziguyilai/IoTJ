@@ -1,0 +1,10 @@
+5f185cc3bda7eea6462532fb076916ec352188bb refs/tags/iotj-s0-r01
+5fa2555996e79fa4e24c25196d07aa8398d4e856 refs/tags/iotj-s0-r01^{}
+8c31f06dc436a8dbbbfbd0970c61dba2001d8aec refs/tags/iotj-s1-r01
+43a858f69d6cde1a9f84f712e3e6a1734a812109 refs/tags/iotj-s1-r01^{}
+4b38d3336be35d46208b07b4cd236e3219e72bf3 refs/tags/iotj-s2-r01
+5ac8e02f3e71c4271dca538401eeb2011cc4d043 refs/tags/iotj-s2-r01^{}
+a5b95204dbff38725106c7dbd2e187083d3103e2 refs/tags/iotj-s2-r02
+c4a36b0a04419a006d67e37620598fa3a23fc005 refs/tags/iotj-s2-r02^{}
+efa1031213947c6eae64b6e218728878fb91f6cf refs/tags/iotj-s3-r01
+703542a329072186d3b5f26e36b9eb36029ded08 refs/tags/iotj-s3-r01^{}

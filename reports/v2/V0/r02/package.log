@@ -1,0 +1,3 @@
+Verified deliverable files: 24
+PASS: 15 jobs, 17 fixtures, 436 historical keys, 784 archived files, 6 selected weights.
+This check does not run tests, train policies or authorize formal evaluation.
