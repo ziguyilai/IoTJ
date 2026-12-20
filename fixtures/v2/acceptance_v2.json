@@ -1,0 +1,641 @@
+{
+  "schema": "IoTJ-algorithm-design-2.0-fixtures",
+  "status": "analytic_expected_values_only",
+  "description": "独立验收数据。不得覆盖 v1.0 的 acceptance.json。未执行被测程序，以下为推导所得预期。",
+  "conventions": {
+    "t_origin": 1,
+    "ID_origin": 1,
+    "r_origin": 1,
+    "ordered": "价格按消耗次序，边际向量按保留额度 1..K，精选 ID 取升序。rows 每行依次为所选 ID、下端后悔、上端后悔、最大后悔。",
+    "tie": "先最小后悔，再非末轮少取或末轮多取，最后按 ID 字典序。",
+    "value_tolerance": 1e-9,
+    "float32_tolerance": 0.00001,
+    "zero_mask_exact": true
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "kind": "group_box",
+      "purpose": "原三候选漏掉取一件",
+      "input": {
+        "groups": [
+          "A",
+          "A"
+        ],
+        "LU": {
+          "A": [
+            1,
+            1
+          ]
+        },
+        "b": 2,
+        "c": 2,
+        "terminal": false,
+        "p_low": [
+          0,
+          0
+        ],
+        "p_high": [
+          2.4,
+          2.4
+        ]
+      },
+      "expect": {
+        "rows": [
+          [
+            [],
+            2,
+            0,
+            2
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1.4,
+            1.4
+          ],
+          [
+            [
+              2
+            ],
+            1,
+            1.4,
+            1.4
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            0,
+            2.8,
+            2.8
+          ]
+        ],
+        "chosen": [
+          1
+        ],
+        "optimal_ID_sets": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "unique_optimal_group_vector": true,
+        "second_group_gap": 0.6,
+        "old_three_chosen": [],
+        "old_three_gap": 0.6
+      }
+    },
+    {
+      "id": "A02",
+      "kind": "group_box",
+      "purpose": "同一组的两个工件互换不产生真实收益差",
+      "input": {
+        "groups": [
+          "A",
+          "A"
+        ],
+        "LU": {
+          "A": [
+            1,
+            3
+          ]
+        },
+        "b": 1,
+        "c": 1,
+        "terminal": true,
+        "p_low": [
+          0
+        ],
+        "p_high": [
+          0
+        ]
+      },
+      "expect": {
+        "rows": [
+          [
+            [],
+            3,
+            3,
+            3
+          ],
+          [
+            [
+              1
+            ],
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              2
+            ],
+            0,
+            0,
+            0
+          ]
+        ],
+        "chosen": [
+          1
+        ],
+        "independent_item_R_for_id1": 2
+      }
+    },
+    {
+      "id": "A03",
+      "kind": "group_box",
+      "purpose": "零余额",
+      "input": {
+        "groups": [
+          "A"
+        ],
+        "LU": {
+          "A": [
+            1,
+            2
+          ]
+        },
+        "b": 0,
+        "c": 2,
+        "terminal": false,
+        "p_low": [],
+        "p_high": []
+      },
+      "expect": {
+        "rows": [
+          [
+            [],
+            0,
+            0,
+            0
+          ]
+        ],
+        "chosen": []
+      }
+    },
+    {
+      "id": "A04",
+      "kind": "group_box",
+      "purpose": "有额度的空列表",
+      "input": {
+        "groups": [],
+        "LU": {},
+        "b": 2,
+        "c": 2,
+        "terminal": false,
+        "p_low": [],
+        "p_high": []
+      },
+      "expect": {
+        "rows": [
+          [
+            [],
+            0,
+            0,
+            0
+          ]
+        ],
+        "chosen": []
+      }
+    },
+    {
+      "id": "A05",
+      "kind": "read_prices",
+      "input": {
+        "K": 6,
+        "b": 5,
+        "c": 2,
+        "n": 4,
+        "low": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "high": [
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "expect": {
+        "read_r": [
+          5,
+          4
+        ],
+        "p_low": [
+          1,
+          2
+        ],
+        "p_high": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "A06",
+      "kind": "project_after_residual",
+      "purpose": "先取有效前缀再排序，尾部不得挤入",
+      "input": {
+        "T": 8,
+        "t": 7,
+        "K": 6,
+        "c": 2,
+        "J": 4,
+        "H": 10,
+        "raw": [
+          [
+            2,
+            4,
+            9,
+            9,
+            9,
+            9
+          ],
+          [
+            5,
+            1,
+            7,
+            8,
+            9,
+            9
+          ]
+        ]
+      },
+      "expect": {
+        "m": 2,
+        "low": [
+          4,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          5,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "A07",
+      "kind": "project_after_residual",
+      "input": {
+        "T": 8,
+        "t": 8,
+        "K": 3,
+        "c": 2,
+        "J": 4,
+        "H": 10,
+        "raw": [
+          [
+            2,
+            4,
+            8
+          ],
+          [
+            5,
+            1,
+            7
+          ]
+        ]
+      },
+      "expect": {
+        "m": 0,
+        "low": [
+          0,
+          0,
+          0
+        ],
+        "high": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "A08",
+      "kind": "bellman_merge_one_head",
+      "input": {
+        "K": 5,
+        "c": 2,
+        "next_g": [
+          1,
+          4,
+          4,
+          2
+        ],
+        "next_lambda": [
+          5,
+          4,
+          1,
+          0,
+          0
+        ],
+        "logged_balance": 1
+      },
+      "expect": {
+        "Y": [
+          5,
+          4,
+          4,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "id": "A09",
+      "kind": "shared_q_support",
+      "input": {
+        "v": [
+          1,
+          -1
+        ],
+        "g_intercept": [
+          0,
+          2
+        ],
+        "g_slope": [
+          2,
+          -2
+        ],
+        "q_range": [
+          0.7,
+          0.8
+        ]
+      },
+      "expect": {
+        "dot_at_endpoints": [
+          0.8,
+          1.2
+        ],
+        "support": 1.2
+      }
+    },
+    {
+      "id": "A10",
+      "kind": "shared_q_support",
+      "purpose": "不能给 A 与 B 分别挑最有利的 q",
+      "input": {
+        "v": [
+          1,
+          1
+        ],
+        "g_intercept": [
+          0,
+          2
+        ],
+        "g_slope": [
+          2,
+          -2
+        ],
+        "q_range": [
+          0.7,
+          0.8
+        ]
+      },
+      "expect": {
+        "dot_at_endpoints": [
+          2,
+          2
+        ],
+        "support": 2,
+        "independent_box_support": 2.2
+      }
+    },
+    {
+      "id": "A11",
+      "kind": "exact_information_value",
+      "source": "模型 v2.0 第12–13页，使用该稿的类别和时长表，按完整生成分布取期望。",
+      "input": {
+        "T": 2,
+        "J": 1,
+        "K": 1,
+        "c": 1,
+        "m": 1,
+        "beta": 0.5,
+        "rho": [
+          0
+        ],
+        "load_stay": 0.85,
+        "initial_load": [
+          0.5,
+          0.5
+        ],
+        "q": [
+          0.25,
+          0.5,
+          0.7,
+          0.75,
+          0.7690625,
+          0.8
+        ]
+      },
+      "expect": {
+        "price_calm": [
+          1.261875,
+          1.814375
+        ],
+        "price_busy": [
+          2.600625,
+          3.398125
+        ],
+        "G_in_q_order": [
+          0.0150859375,
+          0,
+          0.0091484375,
+          0.0150859375,
+          0.017349609375,
+          0.015609375
+        ],
+        "B_F_minus_B_D_if_only_q025_or_q075": 0
+      }
+    },
+    {
+      "id": "A12",
+      "kind": "ppo_prefix",
+      "input": {
+        "c": 2,
+        "b": 2,
+        "n": 4,
+        "first_prob_STOP_then_ID": [
+          0.24,
+          0.19,
+          0.19,
+          0.19,
+          0.19
+        ],
+        "given_first_ID1_STOP_then_ID": [
+          0.4,
+          0,
+          0.3,
+          0.2,
+          0.1
+        ]
+      },
+      "expect": {
+        "ordered_path_count_all_actions": 17,
+        "unordered_set_count_all_actions": 11,
+        "first_greedy": "STOP",
+        "continue_mass": 0.76,
+        "prob_1_then_stop": 0.076,
+        "prob_1_then_2_forced_end": 0.057,
+        "unchanged_policy_ratio": 1
+      }
+    },
+    {
+      "id": "A13",
+      "kind": "stability",
+      "input": {
+        "delta": [
+          0.04,
+          0.06
+        ],
+        "predicted_best": 1.4,
+        "predicted_second": 2
+      },
+      "expect": {
+        "D_b": 0.1,
+        "objective_excess_bound": 0.2,
+        "stable": true
+      }
+    },
+    {
+      "id": "A14",
+      "kind": "stability",
+      "input": {
+        "delta": [
+          0.125,
+          0.125
+        ],
+        "predicted_best": 1,
+        "predicted_second": 1.5
+      },
+      "expect": {
+        "D_b": 0.25,
+        "objective_excess_bound": 0.5,
+        "stable": false,
+        "interpretation": "等号不足以证明唯一最优，不能反推已换动作。"
+      }
+    },
+    {
+      "id": "A15",
+      "kind": "group_box",
+      "purpose": "末轮最大件数平局，保留原 ID",
+      "input": {
+        "groups": [
+          "B",
+          "A",
+          "A"
+        ],
+        "LU": {
+          "A": [
+            0,
+            0
+          ],
+          "B": [
+            0,
+            0
+          ]
+        },
+        "b": 2,
+        "c": 2,
+        "terminal": true,
+        "p_low": [
+          0,
+          0
+        ],
+        "p_high": [
+          0,
+          0
+        ]
+      },
+      "expect": {
+        "chosen": [
+          1,
+          2
+        ],
+        "all_R": 0
+      }
+    },
+    {
+      "id": "A16",
+      "kind": "group_box",
+      "purpose": "非末轮同分少取",
+      "input": {
+        "groups": [
+          "A",
+          "B"
+        ],
+        "LU": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            1,
+            1
+          ]
+        },
+        "b": 2,
+        "c": 2,
+        "terminal": false,
+        "p_low": [
+          1,
+          1
+        ],
+        "p_high": [
+          1,
+          1
+        ]
+      },
+      "expect": {
+        "chosen": [],
+        "all_R": 0
+      }
+    },
+    {
+      "id": "A17",
+      "kind": "calibration_limit",
+      "input": {
+        "T": 8,
+        "K": 6,
+        "c": 2,
+        "J": 4,
+        "m": 1,
+        "full_support": true,
+        "regimes": 2,
+        "heads": 2,
+        "calibration_shifts": 256,
+        "alpha_v": 0.025,
+        "H": 10
+      },
+      "expect": {
+        "contexts_per_regime": 32,
+        "checks": 4608,
+        "upper_bound_on_minimum_count": 8,
+        "lower_bound_on_max_step_radius": 8.950410548212862,
+        "radius_for_l_ge_2": 10
+      }
+    }
+  ]
+}

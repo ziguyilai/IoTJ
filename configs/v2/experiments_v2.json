@@ -1,0 +1,495 @@
+{
+  "protocol": "IoTJ-delivery-v2.0",
+  "release_status": "design_pending_freeze",
+  "method_codes": {
+    "RESTORE": 1,
+    "ITEM": 2,
+    "GROUP": 3,
+    "BRUTE": 4,
+    "ROLL": 5,
+    "TAB": 6,
+    "GUIDED": 7,
+    "PPO": 8,
+    "PPO_I": 9,
+    "DP_TRUE": 10,
+    "BASE": 11,
+    "ROLL4": 12,
+    "TAB_LINE": 13,
+    "PASS": 14,
+    "NOW": 15,
+    "STATIC": 16,
+    "GUIDED_V2": 17,
+    "DIRECT": 18,
+    "SYNC": 19,
+    "LEGACY_X": 20,
+    "ZERO_POST": 21,
+    "ZERO_BOTH": 22,
+    "CTX": 23,
+    "PPO_VALID": 24,
+    "PPO_COUNT": 25,
+    "RIDGE": 26,
+    "TREE": 27,
+    "PRED_DP": 28,
+    "FREEZE": 29,
+    "SAMPLE_DP": 30
+  },
+  "jobs": [
+    {
+      "stage": "V0",
+      "id": "Z00",
+      "name": "恢复与隔离",
+      "profile": "archive",
+      "regimes": [],
+      "methods": [
+        "RESTORE"
+      ],
+      "description": "归档只读",
+      "acceptance": "独立克隆原始 HEAD，校验 5 个旧标签及锁文件，重跑旧回归",
+      "outputs": "版本与测试日志",
+      "status": "planned",
+      "check": "legacy_validation"
+    },
+    {
+      "stage": "V1",
+      "id": "Z01",
+      "name": "精确选择器",
+      "profile": "analytic",
+      "regimes": [],
+      "methods": [
+        "ITEM",
+        "GROUP",
+        "BRUTE"
+      ],
+      "description": "原网格与分组例",
+      "acceptance": "旧目标与分组目标分别通过独立穷举。A01–A04、A09–10、A15–16 全过",
+      "outputs": "逐动作评分与最坏替代",
+      "status": "planned",
+      "grid": {
+        "n": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "c": [
+          0,
+          1,
+          2
+        ],
+        "b": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "interval_options": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "price_low": [
+          0,
+          0
+        ],
+        "price_high": [
+          1,
+          2
+        ]
+      },
+      "fixtures": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A09",
+        "A10",
+        "A15",
+        "A16"
+      ]
+    },
+    {
+      "stage": "V1",
+      "id": "Z02",
+      "name": "旧记录复核",
+      "profile": "archive",
+      "regimes": [],
+      "methods": [
+        "ROLL",
+        "TAB",
+        "GUIDED",
+        "PPO",
+        "PPO_I"
+      ],
+      "description": "原 E02 limited",
+      "acceptance": "核对 436 条漏解键及 6 份冻结权重。两个原始种子仅用于复核",
+      "outputs": "漏解差异和重放日志",
+      "status": "planned",
+      "source": "E02_limited",
+      "misses": {
+        "ROLL": 242,
+        "TAB": 113,
+        "GUIDED": 81
+      },
+      "selected_checkpoints": 6
+    },
+    {
+      "stage": "V2",
+      "id": "Z03",
+      "name": "动态生成与真值",
+      "profile": "analytic",
+      "regimes": [
+        "F",
+        "D"
+      ],
+      "methods": [
+        "DP_TRUE"
+      ],
+      "description": "两轮生成例",
+      "acceptance": "A11 整班信息差与价格一致，β=0 无信息收益，延迟视图不泄漏",
+      "outputs": "两轮全枚举与视图测试",
+      "status": "planned",
+      "fixtures": [
+        "A11"
+      ],
+      "extra_negative_control": "beta_zero"
+    },
+    {
+      "stage": "V2",
+      "id": "Z04",
+      "name": "规划和动作回放",
+      "profile": "dev",
+      "regimes": [
+        "F",
+        "D"
+      ],
+      "methods": [
+        "BASE",
+        "ROLL4",
+        "TAB_LINE",
+        "PASS",
+        "NOW",
+        "STATIC"
+      ],
+      "description": "基础档和 β=0",
+      "acceptance": "先对齐计数与有序枚举，再独立重放三候选、逐件精确、分组精确",
+      "outputs": "规划表与独立余额轨迹",
+      "status": "planned",
+      "beta": [
+        0.5,
+        0
+      ],
+      "selectors": [
+        "legacy_three_item",
+        "exact_item",
+        "exact_group"
+      ]
+    },
+    {
+      "stage": "V2",
+      "id": "Z05",
+      "name": "边际价值学习",
+      "profile": "dev",
+      "regimes": [
+        "F",
+        "D"
+      ],
+      "methods": [
+        "BASE",
+        "TAB_LINE",
+        "GUIDED_V2",
+        "DIRECT",
+        "SYNC",
+        "LEGACY_X",
+        "ZERO_POST",
+        "ZERO_BOTH",
+        "CTX"
+      ],
+      "description": "基础档",
+      "acceptance": "A05–08、A13–14、A17 通过。结构零精确，正值与实际读价分开报告",
+      "outputs": "阶段权重、覆盖与误差",
+      "status": "planned",
+      "fixtures": [
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A13",
+        "A14",
+        "A17"
+      ]
+    },
+    {
+      "stage": "V2",
+      "id": "Z06",
+      "name": "策略退化诊断",
+      "profile": "dev",
+      "regimes": [
+        "F"
+      ],
+      "methods": [
+        "PPO",
+        "PPO_I",
+        "PPO_VALID",
+        "PPO_COUNT"
+      ],
+      "description": "基础档",
+      "acceptance": "A12 概率和与联合比通过。拆开解码、优势掩码、数量头的影响",
+      "outputs": "前缀概率、梯度、余额",
+      "status": "planned",
+      "fixtures": [
+        "A12"
+      ],
+      "decode": [
+        "ordered_greedy",
+        "set_map",
+        "count_map",
+        "sample"
+      ]
+    },
+    {
+      "stage": "V2",
+      "id": "Z07",
+      "name": "强对照与联调",
+      "profile": "dev",
+      "regimes": [
+        "F",
+        "D"
+      ],
+      "methods": [
+        "GUIDED_V2",
+        "TAB_LINE",
+        "RIDGE",
+        "TREE",
+        "PRED_DP",
+        "PPO_I"
+      ],
+      "description": "基础档及缩小预算",
+      "acceptance": "两制度、采样预算与资源记录贯通，完成浅层和预测规划对照",
+      "outputs": "开发结果与资源表",
+      "status": "planned",
+      "pair_budgets": [
+        0,
+        256,
+        "all"
+      ],
+      "restricted_methods": [
+        "TAB_LINE",
+        "GUIDED_V2"
+      ]
+    },
+    {
+      "stage": "V3",
+      "id": "Z08",
+      "name": "预注册与冻结",
+      "profile": "freeze",
+      "regimes": [],
+      "methods": [
+        "FREEZE"
+      ],
+      "description": "不读正式评价集",
+      "acceptance": "配置、信息、预算、选择规则、统计与失败规则齐全，记录负责人审核结论",
+      "outputs": "冻结清单和留出隔离证据",
+      "status": "planned",
+      "reads_evaluation": false
+    },
+    {
+      "stage": "V4",
+      "id": "Z09",
+      "name": "全程主比较",
+      "profile": "main",
+      "regimes": [
+        "F"
+      ],
+      "methods": [
+        "TAB_LINE",
+        "GUIDED_V2",
+        "PASS",
+        "NOW",
+        "STATIC",
+        "ROLL4",
+        "BASE",
+        "PPO",
+        "PPO_I",
+        "PPO_COUNT",
+        "PRED_DP",
+        "RIDGE",
+        "TREE"
+      ],
+      "description": "基础档完整配对",
+      "acceptance": "仅一个主要差值。按根配对，完整保留失败、无时限回放与计时",
+      "outputs": "逐根差与配对区间",
+      "status": "after_freeze",
+      "primary": [
+        "TAB_LINE",
+        "GUIDED_V2"
+      ],
+      "pair_budgets": [
+        "all"
+      ]
+    },
+    {
+      "stage": "V4",
+      "id": "Z10",
+      "name": "提前披露价值",
+      "profile": "secondary",
+      "regimes": [
+        "F",
+        "D"
+      ],
+      "methods": [
+        "TAB_LINE",
+        "GUIDED_V2",
+        "DP_TRUE"
+      ],
+      "description": "β 为 0、0.5、1",
+      "acceptance": "F、D 使用同一外生轨迹，各自更新余额。知情小例与实测差分列",
+      "outputs": "披露效应及分解",
+      "status": "after_freeze",
+      "beta": [
+        0,
+        0.5,
+        1
+      ],
+      "oracle_scope": "A11 and its beta controls, no sampled main use"
+    },
+    {
+      "stage": "V4",
+      "id": "Z11",
+      "name": "配对记录价值",
+      "profile": "secondary",
+      "regimes": [
+        "F",
+        "D"
+      ],
+      "methods": [
+        "TAB_LINE",
+        "GUIDED_V2"
+      ],
+      "description": "q × 配对额度",
+      "acceptance": "同一购买队列和实际支出，禁止回读未买配对；真值只用于评估",
+      "outputs": "按支出与 q 分组的收益",
+      "status": "after_freeze",
+      "q": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "pair_budgets": [
+        0,
+        64,
+        256,
+        1024,
+        4096,
+        "all"
+      ]
+    },
+    {
+      "stage": "V4",
+      "id": "Z12",
+      "name": "算法贡献拆分",
+      "profile": "secondary",
+      "regimes": [
+        "F"
+      ],
+      "methods": [
+        "GUIDED_V2",
+        "BASE",
+        "DIRECT",
+        "SYNC",
+        "LEGACY_X",
+        "ZERO_POST",
+        "ZERO_BOTH",
+        "CTX",
+        "PPO_VALID",
+        "PPO_COUNT",
+        "RIDGE",
+        "TREE",
+        "PRED_DP",
+        "TAB_LINE"
+      ],
+      "description": "结构消融与求解器",
+      "acceptance": "固定信息、求解器、时域与训练池。受控比较按预先列出的变更顺序执行",
+      "outputs": "决策变化及资源开销",
+      "status": "after_freeze",
+      "selector_methods": [
+        "TAB_LINE",
+        "GUIDED_V2"
+      ],
+      "selector_levels": [
+        "legacy_three_item",
+        "exact_item",
+        "exact_group"
+      ],
+      "include_matched_width": true
+    },
+    {
+      "stage": "V4",
+      "id": "Z13",
+      "name": "规模压力",
+      "profile": "secondary",
+      "regimes": [
+        "F"
+      ],
+      "methods": [
+        "GUIDED_V2",
+        "TAB_LINE",
+        "SAMPLE_DP",
+        "PRED_DP"
+      ],
+      "description": "J=6 或 m=3",
+      "acceptance": "一次只提高 J 或 m，保留因子化预测和抽样规划。超限如实报告",
+      "outputs": "时间、内存、等待曲线",
+      "status": "after_freeze",
+      "scenarios": [
+        {},
+        {
+          "J": 6,
+          "rho": [
+            0.2,
+            0.4,
+            0.7,
+            0.9,
+            0.2,
+            0.9
+          ]
+        },
+        {
+          "m": 3
+        }
+      ]
+    },
+    {
+      "stage": "V5",
+      "id": "Z14",
+      "name": "异盘恢复复现",
+      "profile": "replay",
+      "regimes": [
+        "F"
+      ],
+      "methods": [
+        "TAB_LINE",
+        "GUIDED_V2"
+      ],
+      "description": "复用 Z09 首根",
+      "acceptance": "从独立副本重放首根两主方法，再从训练起点重建。定位首个偏差",
+      "outputs": "恢复日志及版本索引",
+      "status": "after_freeze",
+      "rerun": "Z09",
+      "root": 8101,
+      "order": [
+        "frozen",
+        "retrain"
+      ]
+    }
+  ]
+}

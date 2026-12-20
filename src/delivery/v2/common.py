@@ -1,0 +1,125 @@
+"""Small, immutable run directories. Run at the root of the checked-out source."""
+import csv
+import hashlib
+import json
+import os
+import platform
+import shlex
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+NA = 'N/A: offline verification only, no training or new split'
+BASE = Path('configs/v2')
+CFG = BASE/'protocol_v2.json'
+MATRIX = BASE/'experiments_v2.json'
+
+
+def check(condition, why):
+    if not condition:
+        raise ValueError(why)
+
+
+def sha(path):
+    with Path(path).open('rb') as f:
+        return hashlib.file_digest(f, 'sha256').hexdigest()
+
+
+def read(path):
+    return json.loads(Path(path).read_text(encoding='utf-8-sig'))
+
+
+def dump(path, value):
+    Path(path).write_text(json.dumps(value, ensure_ascii=False, allow_nan=False,
+                                   indent=2)+'\n', encoding='utf8')
+
+
+def rows(path):
+    with Path(path).open(encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def table(path, data, columns=None):
+    with Path(path).open('x', encoding='utf8', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=columns or list(data[0]))
+        w.writeheader()
+        for row in data:
+            w.writerow({k: json.dumps(v, separators=(',', ':')) if isinstance(v, (tuple,list,dict)) else v
+                        for k,v in row.items()})
+
+
+def cmd(*args, cwd=None):
+    return subprocess.check_output(args, cwd=cwd, text=True).strip()
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def start(args):
+    out = args.out
+    out.mkdir(parents=True, exist_ok=True)
+    check(not any(out.iterdir()), 'nonempty output directory')
+    check(not cmd('git','status','--porcelain'), 'dirty worktree')
+    cfg = read(args.config)
+    matrix = read(args.matrix)
+    check(cfg['protocol'] == matrix['protocol'] == 'IoTJ-delivery-v2.0', 'protocol')
+    check(not cfg['evaluation']['protocol_frozen'], 'wrong development configuration')
+    job = next(t for t in matrix['jobs'] if t['id']==args.id)
+    dump(out/'resolved.json', dict(job=job, protocol=cfg, matrix_digest=sha(args.matrix)))
+    (out/'dependencies.txt').write_text(cmd(sys.executable,'-c',
+        'import importlib.metadata as m; print("\\n".join(sorted(d.name.lower()+"=="+d.version for d in m.distributions())))')+'\n')
+    check((out/'dependencies.txt').read_text().splitlines()==sorted(Path('requirements.lock').read_text().lower().splitlines()),'lock mismatch')
+    return cfg, job, now()
+
+
+def finish(args, state, summary, extra):
+    cfg, job, started = state
+    out = args.out
+    dump(out/'summary.json', summary)
+    def fill(v):
+        return {k:fill(t) for k,t in v.items()} if isinstance(v,dict) else NA if v is None else v
+    m = fill(read('templates/v2/run_manifest.json'))
+    code = cmd('git','rev-parse','HEAD')
+    check(not cmd('git','status','--porcelain'), 'changes during run')
+    refs = extra.pop('refs',{})
+    command = 'python -m delivery.v2.' + ('restore' if args.id=='Z00' else 'cli')+' '+shlex.join(sys.argv[1:])
+    for key in ('OLD','K','W'):
+        if os.getenv(key):
+            command = command.replace(os.environ[key], '+key+')
+    tag = 'iotj-v2-'+job['stage'].lower()+'-'+out.name.split('-')[-1]
+    m.update(template_only=False, run_id=out.name, round=out.name.split('-')[-1],
+             task_id=args.id, experiment=args.id, stage=job['stage'], profile=job['profile'],
+             method=job['methods'], started_at_utc=started, finished_at_utc=now(),
+             status='passed' if summary['passed'] else 'failed', source_commit=code,
+             clean_before_run=True, git_branch=cmd('git','rev-parse','--abbrev-ref','HEAD'),
+             entry_command=command, replay_command=command, working_directory_relative='.',
+             protocol_sha256=sha(args.config), matrix_sha256=sha(args.matrix),
+             resolved_config_path='resolved.json',resolved_config_sha256=sha(out/'resolved.json'),
+             lockfile_sha256=sha('requirements.lock'), implementation_version=code,
+             regime='legacy' if args.id!='Z01' else 'analytic', scenario_id=job['description'],
+             branch_state='clean', split_role=job['profile'], variant=job['check'] if 'check' in job else job['methods'],
+             reference_hashes=refs, review_notes='Developer checks only. Pending human review.',
+             information='Archived inputs or synthetic analytic examples only', mode='offline', **extra)
+    m['host'].update(os=platform.platform(),cpu=next(x.split(':')[1].strip() for x in
+        Path('/proc/cpuinfo').read_text().splitlines() if 'model name' in x),
+        gpu='disabled',threads=1,python=platform.python_version(),libraries_path='dependencies.txt',
+        deterministic_settings={k:os.getenv(k,'unset') for k in
+         ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','PYTHONHASHSEED')})
+    m['data'].update(source=job['profile'],authorization='project v2 first round',
+                     observed_fields=summary.get('observed_fields',[]))
+    m['evaluation'].update(metrics_path='summary.json', comparison_group=job['methods'],
+                           timing_mode='archived limited' if args.id=='Z02' else 'offline')
+    if args.id=='Z02':
+        m['learning'].update(selected_checkpoint_sha256=summary['hashes'],selection_split='legacy validation',
+                             selection_criterion='frozen archive index')
+        m['data']['trajectory_sha256']['test']=summary['test_hashes']
+        m['data']['split_counts']['test']=summary['test_counts']
+    m['files']=[dict(relative_path=str(p.relative_to(out)), role=p.stem, byte_count=p.stat().st_size,
+                    sha256=sha(p),backup_id=tag) for p in sorted(out.rglob('*')) if p.is_file()]
+    table(out/'files.csv',m['files'])
+    m['evidence_index_sha256']=sha(out/'files.csv')
+    dump(out/'run_manifest.json',m)
+    print(json.dumps(summary, ensure_ascii=False))
+    check(summary['passed'], 'acceptance failure, see summary')

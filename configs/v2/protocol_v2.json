@@ -1,0 +1,405 @@
+{
+  "protocol": "IoTJ-delivery-v2.0",
+  "status": "design_pending_freeze",
+  "entry_point_to_implement": "delivery.v2.cli",
+  "legacy_entry_point": "delivery.cli",
+  "model_reference": "reference/model_v2.pdf",
+  "algorithm_reference": "reference/algorithm_v2.pdf",
+  "units": {
+    "time": "synthetic_tick",
+    "budget": "calls_per_shift",
+    "traffic": "synthetic_extra_bytes_per_call"
+  },
+  "legacy": {
+    "head": "2c082a3e0a0ff969967a9813ed811c6dfb082ecd",
+    "E02": "e8fbc92b180dac1bb14bbd813a4d19a49ea4f7c1",
+    "tag": "iotj-s3-r01",
+    "archive_sha256": "dde3b80bb0246decb30c3955f5f1f65f016fa4b108a17caa2bd985a4e4912606",
+    "roots": [
+      1103,
+      2207
+    ]
+  },
+  "model": {
+    "first_t": 1,
+    "H": 10,
+    "gamma": 1,
+    "one_shot": true,
+    "retain_normal_path": true,
+    "action_affects_only_budget": true,
+    "initial_load": [
+      0.5,
+      0.5
+    ],
+    "load_order": [
+      "calm",
+      "busy"
+    ],
+    "stay_probability": 0.85,
+    "load_transition": "symmetric",
+    "class_order": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "class_weights": [
+      [
+        0.35,
+        0.35,
+        0.1,
+        0.2
+      ],
+      [
+        0.25,
+        0.25,
+        0.4,
+        0.1
+      ]
+    ],
+    "q": 0.75,
+    "classes": {
+      "A": {
+        "D": [
+          1,
+          5
+        ],
+        "B": [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "a": 1,
+        "cross": "q"
+      },
+      "B": {
+        "D": [
+          1,
+          5
+        ],
+        "B": [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "a": 1,
+        "cross": "1-q"
+      },
+      "C": {
+        "D": [
+          0,
+          2
+        ],
+        "B": [
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "a": 2,
+        "cross": 0.5
+      },
+      "D": {
+        "D": [
+          5,
+          9
+        ],
+        "B": [
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "a": 2,
+        "cross": 0.5
+      }
+    },
+    "bytes_per_pull": 1024,
+    "T": 8,
+    "K": 6,
+    "c": 2,
+    "J": 4,
+    "m": 1,
+    "rho": [
+      0.2,
+      0.4,
+      0.7,
+      0.9
+    ],
+    "beta": 0.5,
+    "signal": {
+      "grid": "0,1/m,...,1",
+      "initial": "iid_uniform_grid",
+      "redraw": "iid_uniform_grid",
+      "retention": "per_line_Bernoulli_rho",
+      "mix_d": [
+        0,
+        0,
+        "0.4+0.4*s",
+        "0.6-0.4*s"
+      ],
+      "class_lag": 1,
+      "F": "s_t",
+      "D": "s_(t-1)",
+      "initial_plan_shared": true
+    },
+    "observed_settlement_in_shift": false
+  },
+  "profiles": {
+    "dev": {
+      "code": 21,
+      "roots": [
+        7013,
+        7043
+      ],
+      "train": 512,
+      "validation": 128,
+      "calibration": 256,
+      "evaluation": 256
+    },
+    "main": {
+      "code": 22,
+      "roots": [
+        8101,
+        8111,
+        8117,
+        8123,
+        8147,
+        8161,
+        8171,
+        8179,
+        8191,
+        8209
+      ],
+      "train": 4096,
+      "validation": 512,
+      "calibration": 2048,
+      "evaluation": 1024
+    }
+  },
+  "secondary_reuse_first_main_roots": 5,
+  "random": {
+    "generator": "numpy.random.Generator(PCG64(SeedSequence(key)))",
+    "namespace": 202612202,
+    "order": [
+      "namespace",
+      "profile_code",
+      "root",
+      "J",
+      "m",
+      "split",
+      "stream",
+      "method_code",
+      "trial",
+      "stage",
+      "replicate"
+    ],
+    "split": {
+      "train": 11,
+      "validation": 22,
+      "calibration": 33,
+      "evaluation": 44,
+      "bootstrap": 55
+    },
+    "stream": {
+      "load": 1,
+      "classes": 2,
+      "rank": 3,
+      "cross": 4,
+      "acquisition": 5,
+      "network": 6,
+      "policy": 7,
+      "shuffle": 8,
+      "bootstrap": 9,
+      "planning": 10,
+      "plan_initial": 11,
+      "plan_keep": 12,
+      "plan_redraw": 13,
+      "diagnostic": 14
+    },
+    "exogenous_suffix": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "coupled_fields": [
+      "beta",
+      "q",
+      "regime",
+      "pair_budget",
+      "algorithm"
+    ],
+    "bootstrap_root": 78011
+  },
+  "intervals": {
+    "groups": 8,
+    "alpha_g": 0.025,
+    "alpha_v": 0.025,
+    "checkpoints": [
+      0,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536,
+      131072
+    ],
+    "checkpoint_cap": 16,
+    "default": "paired_all",
+    "restricted": [
+      0,
+      64,
+      256,
+      1024,
+      4096
+    ],
+    "acquisition": "round_robin_prefix",
+    "empirical_primary": true
+  },
+  "training": {
+    "primary_regime": "F",
+    "value": {
+      "hidden": [
+        128,
+        128
+      ],
+      "activation": "ReLU",
+      "zero_last": true,
+      "base": "BASE",
+      "residual": "H*tanh",
+      "batch_size": 256,
+      "optimizer": "Adam",
+      "lr": 0.0003,
+      "clip_norm": 1,
+      "epochs_per_stage": 4,
+      "stage0_candidate": true,
+      "criterion": "earliest_min_val_masked_normalized_mse",
+      "projection": "clip_valid_prefix_sort_then_order_heads_then_zero_tail",
+      "target": "frozen_previous_stage",
+      "time_pool": "homogeneous_within_shift_pairs"
+    },
+    "ppo": {
+      "encoder_widths": [
+        64,
+        64
+      ],
+      "trunk_widths": [
+        128,
+        128
+      ],
+      "activation": "ReLU",
+      "optimizer": "Adam",
+      "lr": 0.0003,
+      "clip": 0.2,
+      "gae_lambda": 0.95,
+      "entropy_coef": 0.01,
+      "value_coef": 0.5,
+      "epochs": 4,
+      "rollout_shifts": 32,
+      "minibatch_slots": 128,
+      "gradient_norm": 0.5,
+      "stop_token": true,
+      "greedy_test": true,
+      "dev_evaluations": 8,
+      "criterion": "earliest_min_validation_greedy_mean_wait",
+      "no_valid_decision": "skip_actor_loss"
+    },
+    "transition_pseudocount": 1,
+    "default_trials": 1,
+    "optional_dev_lr_grid": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "tree": {
+      "max_depth": 5,
+      "min_samples_leaf": 32,
+      "seeded": true
+    },
+    "ridge": {
+      "alpha": 1,
+      "intercept_unpenalized": true
+    },
+    "sample_dp": {
+      "draws": 128,
+      "recursive_calls": false,
+      "continuation": "BASE",
+      "cache": "frozen_per_context"
+    },
+    "prediction": {
+      "hidden": [
+        128,
+        128
+      ],
+      "lr": 0.0003,
+      "epochs": 28,
+      "batch_size": 256,
+      "objective": "sum_conditional_cross_entropy"
+    }
+  },
+  "evaluation": {
+    "roll_horizon": 4,
+    "transition_pseudocount": 1,
+    "lr_trials": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "max_tuning_trials": 3,
+    "validation_frequency_passes": 4,
+    "online_time_limit_ms": 50,
+    "fallback": "empty_set",
+    "bootstrap_draws": 2000,
+    "interval": 0.95,
+    "atol_analytic": 1e-9,
+    "atol_network": 0.00001,
+    "meaningful_gap": null,
+    "warmup_slots": 50,
+    "primary_task": "Z09",
+    "contrast": "TAB_LINE minus GUIDED_V2",
+    "unit": "tick/shift",
+    "paired_key": [
+      "profile",
+      "scenario_id",
+      "root",
+      "split",
+      "shift_id",
+      "trace_hash"
+    ],
+    "resample": "root_then_paired_shifts",
+    "quantile": "linear",
+    "threads": 1,
+    "batch_size": 1,
+    "main_mode": "limited",
+    "also_from_start": "unlimited",
+    "protocol_frozen": false
+  }
+}
