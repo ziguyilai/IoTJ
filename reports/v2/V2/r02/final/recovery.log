@@ -1,0 +1,29 @@
+92f75ebb512e6646910e873e9f180f38857c80acd0e3a58d8936c1ab84652cfb  return-iotj-v2-v2-r02.zip
+evidence files verified
+33c21c765e2d3b6369d0b3389a3d9443ef3d8df0
+c26d003d39220f27b0c7cb2e88de8233b4cfd434
+restored OK
+........................................................................ [ 73%]
+..........................                                               [100%]
+98 passed in 2.15s
+verified count and ordered planning beta05 7013
+verified count and ordered planning beta05 7043
+verified count and ordered planning beta00 7013
+verified count and ordered planning beta00 7043
+completed beta05 7013 F 24
+completed beta05 7013 D 48
+completed beta05 7043 F 72
+completed beta05 7043 D 96
+completed beta00 7013 F 120
+completed beta00 7013 D 144
+completed beta00 7043 F 168
+completed beta00 7043 D 192
+{"passed": true, "roots": [7013, 7043], "split_counts": {"train": 512, "validation": 128, "calibration": 256, "evaluation": 256}, "conditions": 192, "unit": "tick/shift", "profile": "dev", "independent_roots": 2, "shift_replays": 49152, "slot_replays": 393216, "timeouts": 0, "invalid": 0, "ordered_checks": 24, "max_error": 3.375077994860476e-14, "max_rss_KiB": 91912, "wall_seconds": 70.45065372501267, "bootstrap_root": 78011, "primary_effect": "NA: dev only", "contrasts": "contrasts.csv", "timing": "metrics.csv", "failure_rate": 0, "observed_fields": ["t", "load", "plan_version", "plan", "b", "line", "class", "a", "training summaries"]}
+byte-identical 756 slot rows checked 393216 metric/summary JSON checked 193 other checked tables: metrics.csv plans.csv
+Excluded variable timing fields, peak RSS and regenerated hash indexes. No other differences.
+audited beta05 7013
+audited beta05 7043
+audited beta00 7013
+audited beta00 7043
+{'requests': 1572864, 'slots': 393216, 'shifts': 49152, 'mode_discrepancies': 0, 'verified_files': 1143, 'status': 'passed'}
+Recovery rerun complete
