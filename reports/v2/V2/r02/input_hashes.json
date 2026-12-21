@@ -1,0 +1,26 @@
+{
+  "beta05/7013": {
+    "train": "1499a941260e126b4cf6b392b07c993cf10695341674742849edf94c07fd2cc7",
+    "validation": "93e52ec286e85206e66986a23e3bdee804ce33d04d945d526464de1a3bad92da",
+    "calibration": "1ae92ce9acc4e89dfa93fd56a139f7d1608a7c8d17de2dc5376863556b15ddde",
+    "evaluation": "cc6354ef465a8e7cc98b4fdcf2c7c40090f93962161854d2ce5a7b37d568b000"
+  },
+  "beta05/7043": {
+    "train": "dd42cb3e7ffba9d5c7006a53aec78460b796149d0eb94d291fb17a31ffde95d3",
+    "validation": "c48fd056f53c83895f31cfc8230c95185d9d0645a3cce35cfd60cbae70460efe",
+    "calibration": "bf1c27e1cdb460067713ac91d8c8810cb52ac536f01746e12111d674773b78ae",
+    "evaluation": "3190a8949f7ad6217b82ac77a2b706d9e71355748af2a1bc9508b7726f4c130b"
+  },
+  "beta00/7013": {
+    "train": "6256d2e8539c44bc038c18b8e47f8a80ee65454bd282bcf76fed7c7a288a2ccf",
+    "validation": "709cd1ef4023d637695b56f7440701d2d2d7801694b699419090e5229590336d",
+    "calibration": "d2d62ffcfc32a630dfb7719d9a4a4e896ae298f1ca0ec9b17baf123d30804e4a",
+    "evaluation": "8ee81a704250ca7ff5c1fa70f50bb833ee75fb343f2eaefe2c96f27152acd6b4"
+  },
+  "beta00/7043": {
+    "train": "42b4efb4ffb1cb022e99077820e69ecb444cd055310cef153530c6565c295b79",
+    "validation": "a0a4d477f73254b6e3f6ee299580d2e7aeeedfba348da00df5397382fc33fd89",
+    "calibration": "0bee99c3c5bb7d4b595a79adf4cd4e201b3f525f7e545acdf6e42ac288cb5913",
+    "evaluation": "f577099db3280ab8c2cae78d646cc92c15e0dd7897266f4c8a1c2e6819b2b6d4"
+  }
+}

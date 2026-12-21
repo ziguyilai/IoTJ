@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "roots": [
+    7013,
+    7043
+  ],
+  "split_counts": {
+    "train": 512,
+    "validation": 128,
+    "calibration": 256,
+    "evaluation": 256
+  },
+  "conditions": 192,
+  "unit": "tick/shift",
+  "profile": "dev",
+  "independent_roots": 2,
+  "shift_replays": 49152,
+  "slot_replays": 393216,
+  "timeouts": 0,
+  "invalid": 0,
+  "ordered_checks": 24,
+  "max_error": 3.375077994860476e-14,
+  "max_rss_KiB": 91756,
+  "wall_seconds": 71.71958502702182,
+  "bootstrap_root": 78011,
+  "primary_effect": "NA: dev only",
+  "contrasts": "contrasts.csv",
+  "timing": "metrics.csv",
+  "failure_rate": 0,
+  "observed_fields": [
+    "t",
+    "load",
+    "plan_version",
+    "plan",
+    "b",
+    "line",
+    "class",
+    "a",
+    "training summaries"
+  ]
+}

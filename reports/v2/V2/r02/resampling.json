@@ -1,0 +1,25 @@
+{
+  "key": [
+    202612202,
+    22,
+    78011,
+    4,
+    1,
+    55,
+    9,
+    0,
+    0,
+    0,
+    0
+  ],
+  "replicates": 2000,
+  "algorithm": "PCG64: uniform root index (B,R), then shift (B,R,N)",
+  "method": "percentile linear, paired, reuse identical indices across contrasts",
+  "unit": "tick/shift",
+  "role": "exploratory dev only; no primary test",
+  "n": 256,
+  "roots": [
+    7013,
+    7043
+  ]
+}
