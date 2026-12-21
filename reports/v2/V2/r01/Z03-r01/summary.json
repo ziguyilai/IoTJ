@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "fixture": "A11",
+  "q": [
+    0.25,
+    0.5,
+    0.7,
+    0.75,
+    0.7690625,
+    0.8
+  ],
+  "beta": 0.5,
+  "G": [
+    0.0150859375,
+    0.0,
+    0.0091484375,
+    0.0150859375,
+    0.017349609375,
+    0.015609375
+  ],
+  "negative": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reserve_prices": [
+    1.261875,
+    1.814375,
+    2.600625,
+    3.398125
+  ],
+  "guaranteed": {
+    "F": "187983/64000",
+    "D": "187983/64000"
+  },
+  "paths_each": 8192,
+  "panels": 12,
+  "generated_paths": 8192,
+  "generated_q": 0.75,
+  "generated_wait": {
+    "passive": "431/80",
+    "F": "311703/128000",
+    "D": "156817/64000"
+  },
+  "first_events": 384,
+  "view_rows": 12,
+  "convolution_states": 144,
+  "max_target_error": 0.0,
+  "tolerance": 1e-09,
+  "numeric_checks": 37,
+  "failures": [],
+  "observed_fields": [
+    "t",
+    "load",
+    "balance",
+    "visible_plan_version",
+    "visible_plan_grid_indices",
+    "line",
+    "class",
+    "a"
+  ]
+}

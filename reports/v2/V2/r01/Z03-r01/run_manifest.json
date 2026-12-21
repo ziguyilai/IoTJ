@@ -1,0 +1,220 @@
+{
+  "template_only": false,
+  "protocol": "IoTJ-delivery-v2.0",
+  "run_id": "Z03-r01",
+  "round": "r01",
+  "stage": "V2",
+  "experiment": "Z03",
+  "profile": "analytic",
+  "method": [
+    "DP_TRUE"
+  ],
+  "scenario_overrides": {
+    "q": [
+      0.25,
+      0.5,
+      0.7,
+      0.75,
+      0.7690625,
+      0.8
+    ],
+    "beta": [
+      0.5,
+      0
+    ]
+  },
+  "root": "N/A: offline verification only, no training or new split",
+  "trial": "N/A: offline verification only, no training or new split",
+  "information": "Known law only. No future realization or settlement.",
+  "mode": "analytic",
+  "acquisition": {
+    "limit": "N/A: offline verification only, no training or new split",
+    "actual": "N/A: offline verification only, no training or new split",
+    "stop_reason": "N/A: offline verification only, no training or new split"
+  },
+  "started_at_utc": "2026-12-21T07:55:35.607352+00:00",
+  "finished_at_utc": "2026-12-21T07:55:37.064076+00:00",
+  "status": "passed",
+  "source_commit": "a456b39693f1d3aa39a401f5c060224dfc52b465",
+  "git_branch": "codex/v2-z03",
+  "clean_before_run": true,
+  "entry_command": "\"$PY\" -m delivery.v2.cli run --id Z03 --config configs/v2/protocol_v2.json --matrix configs/v2/experiments_v2.json --fixtures fixtures/v2/acceptance_v2.json --out \"$DEST\"/Z03-r01",
+  "replay_command": "\"$PY\" -m delivery.v2.cli run --id Z03 --config configs/v2/protocol_v2.json --matrix configs/v2/experiments_v2.json --fixtures fixtures/v2/acceptance_v2.json --out \"$DEST\"/Z03-r01",
+  "working_directory_relative": ".",
+  "protocol_sha256": "2b339526de379d153d2b43420c73e90951c52fa7f2bbbdb2a7f16ccd400e815d",
+  "matrix_sha256": "827a5b33b71264fbd4297d48e411377a7e7f64ac14a1159b2cb5f9201910ce4f",
+  "resolved_config_path": "resolved.json",
+  "resolved_config_sha256": "5b0b96268284aba3b51d144fc0cf3a5d56829ef4076446102a58b9b3fe68a958",
+  "lockfile_sha256": "971d0729481ae49b1d2b2920a636ab176ff8175df68fed65526afdc781413178",
+  "host": {
+    "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "gpu": "disabled",
+    "threads": 1,
+    "python": "3.11.15",
+    "libraries_path": "dependencies.txt",
+    "deterministic_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    }
+  },
+  "data": {
+    "source": "analytic",
+    "authorization": "Z03 analytic only",
+    "observed_fields": [
+      "t",
+      "load",
+      "balance",
+      "visible_plan_version",
+      "visible_plan_grid_indices",
+      "line",
+      "class",
+      "a"
+    ],
+    "feature_fit_split": "N/A: offline verification only, no training or new split",
+    "split_counts": {},
+    "trajectory_sha256": {
+      "train": "N/A: offline verification only, no training or new split",
+      "validation": "N/A: offline verification only, no training or new split",
+      "calibration": "N/A: offline verification only, no training or new split",
+      "test": "N/A: offline verification only, no training or new split"
+    },
+    "seed_streams_path": "probe_streams.json",
+    "split_leakage_check_path": "views.csv"
+  },
+  "learning": {
+    "selected_checkpoint_sha256": "N/A: offline verification only, no training or new split",
+    "selection_criterion": "N/A: offline verification only, no training or new split",
+    "selection_split": "N/A: offline verification only, no training or new split",
+    "training_steps": "N/A: offline verification only, no training or new split",
+    "interactions": "N/A: offline verification only, no training or new split",
+    "updates": "N/A: offline verification only, no training or new split",
+    "tuning_trials": "N/A: offline verification only, no training or new split"
+  },
+  "evaluation": {
+    "timing_mode": "offline",
+    "time_limit_ms": "N/A: offline verification only, no training or new split",
+    "violations": "N/A: offline verification only, no training or new split",
+    "timeouts": "N/A: offline verification only, no training or new split",
+    "failed_shifts": "N/A: offline verification only, no training or new split",
+    "metrics_path": "summary.json",
+    "comparison_group": [
+      "DP_TRUE"
+    ]
+  },
+  "files": [
+    {
+      "relative_path": "DP_TRUE/first_events.csv",
+      "role": "first_events",
+      "byte_count": 25842,
+      "sha256": "ce4d31f05fc873909b1a7b637a9be9f3a39fb7caf2fa080a4f13e3f71077dfc1",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "DP_TRUE/prices.csv",
+      "role": "prices",
+      "byte_count": 1224,
+      "sha256": "bee3e7ecb961da7a42b0ac1b3dc143dae023cd5e287052949143fffdca48bca8",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "DP_TRUE/whole_shift.csv",
+      "role": "whole_shift",
+      "byte_count": 1873,
+      "sha256": "558141ac8435610c0a2009a0b7ecb3872065a0c2d5983cb3fd1d965a8bb3ab89",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "acceptance.csv",
+      "role": "acceptance",
+      "byte_count": 1789,
+      "sha256": "faa86f14f1b57e213b2653ac610ca1f83d4300dab08aaf33528da27abfb72d74",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "convolution.csv",
+      "role": "convolution",
+      "byte_count": 16064,
+      "sha256": "71305dbe7cb6d298bcfe4f150565671a4879039a141b496ae99b4ebd63570696",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "dependencies.txt",
+      "role": "dependencies",
+      "byte_count": 243,
+      "sha256": "32205fbb2bbca1d0888b3cabadb20b187cad7b9aa8d94a16ffc62c4b20b95710",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "generator.csv",
+      "role": "generator",
+      "byte_count": 1354,
+      "sha256": "309bb31d9a7b8e6214f716b90f1b17357b2da3e52d6018f02be2881f446f306e",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "probe_streams.json",
+      "role": "probe_streams",
+      "byte_count": 5307,
+      "sha256": "815ec678f5d42359fb4def87a1162d0e98f0d1995a13f8a9d7479badd6ff0704",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "resolved.json",
+      "role": "resolved",
+      "byte_count": 9504,
+      "sha256": "5b0b96268284aba3b51d144fc0cf3a5d56829ef4076446102a58b9b3fe68a958",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "summary.json",
+      "role": "summary",
+      "byte_count": 982,
+      "sha256": "3b759f412301e87860815fe6add0a99f82f361184d1ac047e544197f3e423522",
+      "backup_id": "iotj-v2-v2-r01"
+    },
+    {
+      "relative_path": "views.csv",
+      "role": "views",
+      "byte_count": 2232,
+      "sha256": "48fc3f52519a5d4f34ccc38e274dc7c0ba13dacca9c13c4689c00fb91ee5077c",
+      "backup_id": "iotj-v2-v2-r01"
+    }
+  ],
+  "exceptions": [],
+  "retry_of": "N/A: offline verification only, no training or new split",
+  "review_notes": "Developer checks only. Pending human review.",
+  "task_id": "Z03",
+  "regime": [
+    "F",
+    "D"
+  ],
+  "selector": "DP_TRUE",
+  "scenario_id": "A11 + beta_zero",
+  "freeze_sha256": "N/A: offline verification only, no training or new split",
+  "implementation_version": "a456b39693f1d3aa39a401f5c060224dfc52b465",
+  "reused_from_run_id": "N/A: offline verification only, no training or new split",
+  "reference_hashes": {
+    "fixtures": "0051ba1fed72eced5cd975a0903712c81ebd70723aa0ea73c3ffdcbdf4508b64"
+  },
+  "split_role": "analytic",
+  "variant": [
+    "A11",
+    "beta_zero",
+    "multi-line control",
+    "fixed quantile probe"
+  ],
+  "training_pool_hash": "N/A: offline verification only, no training or new split",
+  "purchased_ids_hash": "N/A: offline verification only, no training or new split",
+  "disclosure_cutoff": {
+    "F": "s_t",
+    "D": "s_(t-1)"
+  },
+  "branch_state": "clean",
+  "resource_limits": "N/A: offline verification only, no training or new split",
+  "first_divergence": "none",
+  "evidence_index_sha256": "772a9afe89f4636489e9358730f074985fb94197eaaaa1d4270e9c5c6934d142"
+}

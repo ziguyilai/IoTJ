@@ -1,0 +1,848 @@
+diff --git a/src/delivery/v2/cli.py b/src/delivery/v2/cli.py
+index e5e5821..e20852a 100644
+--- a/src/delivery/v2/cli.py
++++ b/src/delivery/v2/cli.py
+@@ -1,4 +1,4 @@
+-"""V1 only. Refuse tasks outside the approved first round."""
++"""Analytical and archived checks through Z03."""
+ import argparse
+ from .common import Path, start, check
+ 
+@@ -6,13 +6,16 @@ from .common import Path, start, check
+ def main():
+     p=argparse.ArgumentParser()
+     p.add_argument('command',choices=['run'])
+-    p.add_argument('--id',choices=['Z01','Z02'],required=True)
++    p.add_argument('--id',choices=['Z01','Z02','Z03'],required=True)
+     for flag in ('config','matrix','out','fixtures','archive','expected'):
+         p.add_argument('--'+flag,type=Path,required=flag in ('config','matrix','out'))
+     args=p.parse_args()
+     if args.id=='Z01':
+         check(args.fixtures and not args.archive and not args.expected,'Z01 fixtures only')
+         from .analytic import run
++    elif args.id=='Z03':
++        check(args.fixtures and not args.archive and not args.expected,'Z03 fixtures only')
++        from .z03 import run
+     else:
+         check(args.archive and args.expected and not args.fixtures,'Z02 archive and audit paths')
+         from .replay import run
+diff --git a/src/delivery/v2/common.py b/src/delivery/v2/common.py
+index f181955..531e89e 100644
+--- a/src/delivery/v2/common.py
++++ b/src/delivery/v2/common.py
+@@ -110,14 +110,14 @@ def finish(args, state, summary, extra):
+              protocol_sha256=sha(args.config), matrix_sha256=sha(args.matrix),
+              resolved_config_path='resolved.json',resolved_config_sha256=sha(out/'resolved.json'),
+              lockfile_sha256=sha('requirements.lock'), implementation_version=code,
+-             regime='legacy' if args.id!='Z01' else 'analytic', scenario_id=job['description'],
++             regime='legacy' if args.id not in ('Z01','Z03') else 'analytic', scenario_id=job['description'],
+              branch_state='clean', split_role=job['profile'], variant=job['check'] if 'check' in job else job['methods'],
+              reference_hashes=refs, review_notes='Developer checks only. Pending human review.',
+              information='Archived inputs or synthetic analytic examples only', mode='offline', **extra)
+     if args.id=='Z00' and out.name=='Z00-r02':
+         m['retry_of']='Z00-r01'
+         m['exceptions'].append('r01 stopped on distribution spelling. r02 canonicalizes names, exact versions unchanged.')
+-    if (args.id=='Z00' and out.name=='Z00-r03') or (args.id!='Z00' and out.name.endswith('-r02')):
++    if (args.id=='Z00' and out.name=='Z00-r03') or (args.id in ('Z01','Z02') and out.name.endswith('-r02')):
+         m['retry_of']=args.id+('-r02' if args.id=='Z00' else '-r01')
+         m['exceptions'].append('Regenerated portable entry_command. Prior numerical outputs retained unchanged.')
+     m['host'].update(os=platform.platform(),cpu=next(x.split(':')[1].strip() for x in
+@@ -129,6 +129,13 @@ def finish(args, state, summary, extra):
+                      observed_fields=summary.get('observed_fields',[]))
+     m['evaluation'].update(metrics_path='summary.json', comparison_group=job['methods'],
+                            timing_mode='archived limited' if args.id=='Z02' else 'offline')
++    if args.id=='Z03':
++        m.update(regime=job['regimes'],scenario_id='A11 + beta_zero',mode='analytic',
++                 information='Known law only. No future realization or settlement.',
++                 scenario_overrides=dict(q=summary['q'],beta=[summary['beta'],0]),
++                 variant=['A11','beta_zero','multi-line control','fixed quantile probe'])
++        m['data'].update(authorization='Z03 analytic only',seed_streams_path='probe_streams.json',
++                         split_leakage_check_path='views.csv')
+     if args.id=='Z02':
+         m['learning'].update(selected_checkpoint_sha256=summary['hashes'],selection_split='legacy validation',
+                              selection_criterion='frozen archive index')
+diff --git a/src/delivery/v2/dynamic.py b/src/delivery/v2/dynamic.py
+new file mode 100644
+index 0000000..ad746af
+--- /dev/null
++++ b/src/delivery/v2/dynamic.py
+@@ -0,0 +1,142 @@
++"""Dynamic process. Only frozen public records cross the policy boundary."""
++from bisect import bisect_right
++from dataclasses import asdict, dataclass
++from fractions import Fraction
++from hashlib import sha256
++from itertools import accumulate
++import json
++
++import numpy as np
++
++from .common import check
++
++
++def rat(x):
++    return Fraction(str(x))
++
++
++def dist(m, load, signal):
++    beta=rat(m['beta'])
++    c=(2+2*rat(signal))/5
++    p=tuple((1-beta)*rat(w)+beta*mix for w,mix in
++            zip(m['class_weights'][load],(0,0,c,1-c),strict=True))
++    check(sum(p)==1 and min(p)>=0,'invalid class distribution')
++    return p
++
++
++def crossing(m,name):
++    kind=m['classes'][name]['cross']
++    if kind=='q':
++        return rat(m['q'])
++    if kind=='1-q':
++        return 1-rat(m['q'])
++    return rat(kind)
++
++
++@dataclass(frozen=True, slots=True)
++class Request:
++    line: int
++    kind: str
++    a: int
++    ready: int
++    normal: int
++
++
++@dataclass(frozen=True, slots=True)
++class Event:
++    t: int
++    load: int
++    requests: tuple
++    published: tuple  # exact integer grid coordinates, divided by m for probabilities
++    retained: tuple
++
++
++@dataclass(frozen=True, slots=True)
++class Trace:
++    initial: tuple
++    events: tuple
++
++
++@dataclass(frozen=True, slots=True)
++class View:
++    t: int
++    load: int
++    b: int
++    plan_version: int
++    plan: tuple
++    items: tuple  # (line ID, class, active time), no settlement or trace ID
++
++
++def fingerprint(record):
++    raw=json.dumps(asdict(record),sort_keys=True,separators=(',',':'),allow_nan=False)
++    return sha256(raw.encode('utf8')).hexdigest()
++
++
++def observe(trace,t,b,regime):
++    check(regime in ('F','D') and 1<=t<=len(trace.events) and b>=0,'view')
++    version=t if regime=='F' else t-1
++    plan=trace.initial if version==0 else trace.events[version-1].published
++    slot=trace.events[t-1]
++    check(slot.t==t,'time')
++    return View(t,slot.load,b,version,tuple(plan),
++                tuple((x.line,x.kind,x.a) for x in slot.requests))
++
++
++def settle(m,event,b,action):
++    ids={r.line for r in event.requests}
++    selected=set(action)
++    check(0<=b<=m['K'] and len(ids)==len(event.requests) and selected<=ids and
++          len(action)==len(selected)<=min(b,m['c']),'invalid action')
++    def wait(r):
++        arrival=min(r.normal,r.a) if r.line in selected else r.normal
++        return max(min(m['H'],arrival)-min(m['H'],r.ready),0)
++    return b-len(action),sum(map(wait,event.requests))
++
++
++def uniforms(m,random,code,root,split,n):
++    """No method, regime, beta, q, or budget in the exogenous key."""
++    draws,streams={},{}
++    for stream in ('load','classes','rank','cross','plan_initial','plan_keep','plan_redraw'):
++        key=[random['namespace'],code,root,m['J'],m['m'],random['split'][split],
++             random['stream'][stream],*random['exogenous_suffix']]
++        check(len(key)==11 and key[-4:]==[0]*4,'exogenous suffix')
++        generator=np.random.Generator(np.random.PCG64(np.random.SeedSequence(key)))
++        entry={'key':key,'before':generator.bit_generator.state}
++        shape={'load':(n,m['T']),'plan_initial':(n,m['J'])}.get(stream,(n,m['T'],m['J']))
++        draws[stream]=generator.random(shape,dtype=np.float64)
++        streams[stream]={**entry,'after':generator.bit_generator.state,'shape':shape}
++    return draws,streams
++
++
++def synthesize(m,draws):
++    """Consume each stream in shift/time/line order, including unused redraws."""
++    J,T,M=m['J'],m['T'],m['m']
++    check(len(m['rho'])==J and M>=1 and 0<=m['q']<=1 and 0<=m['beta']<=1,'model')
++    check(all(0<=v<=1 for v in m['rho']),'retention')
++    check(m['signal']['class_lag']==1 and m['class_order']==list('ABCD'),'protocol')
++    grid=lambda u:int((M+1)*u)
++    cdf={(l,j):list(accumulate(map(float,dist(m,l,Fraction(j,M)))))[:3]+[1.]
++         for l in (0,1) for j in range(M+1)}
++    for h in range(len(draws['load'])):
++        previous=initial=tuple(map(grid,draws['plan_initial'][h]))
++        events=[]
++        for t in range(T):
++            u=draws['load'][h,t]
++            if t==0:
++                load=int(u>=m['initial_load'][0])
++            elif u>=m['stay_probability']:
++                load=1-load
++            req=[]
++            for j in range(J):
++                k=bisect_right(cdf[load,previous[j]],draws['classes'][h,t,j])
++                name=m['class_order'][k]
++                row=m['classes'][name]
++                rank=int(draws['rank'][h,t,j]>=.5)
++                flip=int(draws['cross'][h,t,j]<float(crossing(m,name)))
++                req.append(Request(j+1,name,row['a'],row['D'][rank],row['B'][load][rank^flip]))
++            flags=tuple(bool(u<rho) for u,rho in zip(draws['plan_keep'][h,t],m['rho'],strict=True))
++            redraw=tuple(map(grid,draws['plan_redraw'][h,t]))
++            published=tuple(previous[j] if flags[j] else redraw[j] for j in range(J))
++            events.append(Event(t+1,load,tuple(req),published,flags))
++            previous=published
++        yield Trace(initial,tuple(events))
+diff --git a/src/delivery/v2/path_reference.py b/src/delivery/v2/path_reference.py
+new file mode 100644
+index 0000000..633809b
+--- /dev/null
++++ b/src/delivery/v2/path_reference.py
+@@ -0,0 +1,52 @@
++"""A11 direct path summation. No DP, simulation, or selector imports."""
++from collections import defaultdict
++from fractions import Fraction as F
++from itertools import product
++
++
++def enumerate_two(m):
++    """Joint probability of every event, then optimize after pooling hidden fields."""
++    assert (m['T'],m['J'],m['K'],m['c'],m['m'],m['rho'])==(2,1,1,1,1,[0])
++    b,q,stay=(F(str(m[k])) for k in ('beta','q','stay_probability'))
++    initial=list(map(lambda x:F(str(x)),m['initial_load']))
++
++    def batch(load,s):
++        mix=[0,0,F(2+2*s,5),F(3-2*s,5)]
++        for i,name in enumerate('ABCD'):
++            freq=(1-b)*F(str(m['class_weights'][load][i]))+b*mix[i]
++            row=m['classes'][name]
++            mismatch={'A':q,'B':1-q,'C':F(1,2),'D':F(1,2)}[name]
++            for d,r in product((0,1),repeat=2):
++                prob=freq*(mismatch if d!=r else 1-mismatch)/2
++                ready=min(m['H'],row['D'][d])
++                normal=min(m['H'],row['B'][load][r])
++                passive=max(normal-ready,0)
++                active=max(min(normal,row['a'])-ready,0)
++                if prob:
++                    yield name,prob,passive,passive-active
++
++    # The terminal plan is independent, not used by an action. Include both values.
++    pool={(l,s):list(batch(l,s)) for l,s in product((0,1),repeat=2)}
++    states=defaultdict(lambda:[F(0)]*4)
++    paths=0
++    for l,s0,s1,n,s2 in product((0,1),repeat=5):
++        base=initial[l]*(stay if l==n else 1-stay)/8
++        for (k,p,w,g),(_,r,z,h) in product(pool[l,s0],pool[n,s1]):
++            weight=base*p*r
++            a=states[l,s0,k,s1]
++            a[0]+=weight
++            a[1]+=weight*g
++            a[2]+=weight*h
++            a[3]+=weight*(w+z)
++            paths+=1
++    delayed=defaultdict(lambda:[F(0)]*4)
++    for key,totals in states.items():
++        for i,x in enumerate(totals):
++            delayed[key[:3]][i]+=x
++    result={}
++    for name,data in [('F',states),('D',delayed)]:
++        assert sum(x[0] for x in data.values())==1
++        result[name]=sum(max(x[1],x[2]) for x in data.values())
++    result['passive']=sum(x[3] for x in states.values())
++    result['rule_C']=sum(x[1] if key[2]=='C' else x[2] for key,x in states.items())
++    return paths,states,delayed,result
+diff --git a/src/delivery/v2/replay_z03.sh b/src/delivery/v2/replay_z03.sh
+new file mode 100644
+index 0000000..e618da7
+--- /dev/null
++++ b/src/delivery/v2/replay_z03.sh
+@@ -0,0 +1,6 @@
++#!/bin/bash
++set -euo pipefail
++: "${PY:?locked Python 3.11.15}" "${DEST:?new absolute destination}"
++export PYTHONPATH="$PWD/src" PYTHONHASHSEED=0 PYTHONNOUSERSITE=1 CUDA_VISIBLE_DEVICES=""
++export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
++"$PY" -m delivery.v2.cli run --id Z03 --config configs/v2/protocol_v2.json --matrix configs/v2/experiments_v2.json --fixtures fixtures/v2/acceptance_v2.json --out "$DEST/Z03-r01"
+diff --git a/src/delivery/v2/truth.py b/src/delivery/v2/truth.py
+new file mode 100644
+index 0000000..dc356d2
+--- /dev/null
++++ b/src/delivery/v2/truth.py
+@@ -0,0 +1,121 @@
++"""Finite-grid DP_TRUE reference. Intended for small analytical instances only."""
++from collections import defaultdict
++from fractions import Fraction as Q
++from itertools import combinations, product
++from math import prod
++
++from .common import check
++from .dynamic import crossing, dist, rat
++
++
++def expected_gain(model,l,k):
++    r=model['classes'][k]
++    cross=crossing(model,k)
++    H=model['H']
++    total=Q(0)
++    for i,flip in product(range(2),repeat=2):
++        p=(cross if flip else 1-cross)/2
++        ready=min(r['D'][i],H)
++        normal=min(r['B'][l][i^flip],H)
++        total+=p*max(0,normal-max(ready,min(H,r['a'])))
++    return total
++
++
++def plans(m,prior):
++    """Combine retention and uniform redraw, including redraw to the old point."""
++    n=m['m']+1
++    for new in product(range(n),repeat=m['J']):
++        weight=prod((1-rat(p))/n+rat(p)*(j==i)
++                    for i,j,p in zip(prior,new,m['rho'],strict=True))
++        if weight:
++            yield new,weight
++
++
++def prices(curve,b,u):
++    check(0<=u<=b<=len(curve),'capacity')
++    return tuple(reversed(curve[b-u:b]))
++
++
++class Truth:
++    """Marginal recursion via convolution or direct Bellman via ordered lists."""
++    def __init__(self,m,regime,ordered=False):
++        check(regime in ('F','D'),'regime')
++        self.model=m
++        self.regime=regime
++        self.ordered=ordered
++        self.gain={(l,k):expected_gain(m,l,k) for l in (0,1) for k in m['class_order']}
++        self.cache={}
++        self.batches={}
++
++    def batches_for(self,l,lag):
++        key=l,lag
++        if key in self.batches:
++            return self.batches[key]
++        m=self.model
++        lines=[[(self.gain[l,k],p) for k,p in zip(m['class_order'],dist(m,l,Q(s,m['m']))) if p]
++               for s in lag]
++        if self.ordered:
++            result=[(tuple(g for g,_ in r),prod(p for _,p in r)) for r in product(*lines)]
++        else:
++            # Truncate only after sorting. Ties consume separate capacity.
++            top={():Q(1)}
++            for options in lines:
++                nxt=defaultdict(Q)
++                for seq,w in top.items():
++                    for g,p in options:
++                        nxt[tuple(sorted((*seq,g),reverse=True)[:m['c']])]+=w*p
++                top=nxt
++            result=list(top.items())
++        check(sum(p for _,p in result)==1,'request mass')
++        self.batches[key]=result
++        return result
++
++    def transition(self,l,visible):
++        stay=rat(self.model['stay_probability'])
++        for n in (0,1):
++            for drawn,weight in plans(self.model,visible):
++                # F conditions the next requests on the signal already visible.
++                # D integrates one latent signal shared by requests and successor.
++                lag=visible if self.regime=='F' else drawn
++                yield n,lag,drawn,weight*(stay if n==l else 1-stay)
++
++    def future(self,t,l,visible):
++        key=t,l,visible
++        if key in self.cache:
++            return self.cache[key]
++        m=self.model
++        K=m['K']
++        acc=[Q(0)]*K
++        mass=Q(0)
++        if t<m['T']:
++            for n,lag,new,w in self.transition(l,visible):
++                successor=self.future(t+1,n,new)
++                for gains,p in self.batches_for(n,lag):
++                    mass+=w*p
++                    if self.ordered:
++                        # Enumerate all feasible subsets at each balance: equations 11-12.
++                        for b in range(1,K+1):
++                            v=max(sum(chosen)+sum(successor[:b-size])
++                                  for size in range(min(len(gains),m['c'],b)+1)
++                                  for chosen in combinations(gains,size))
++                            acc[b-1]+=w*p*v
++                    else:
++                        merged=sorted((*gains,*successor),reverse=True)
++                        for i,g in enumerate(merged[:K]):
++                            acc[i]+=w*p*g
++            check(mass==1,'transition mass')
++        if self.ordered:
++            acc=[a-b for a,b in zip(acc,[0]+acc)]
++        check(acc==sorted(acc,reverse=True) and all(0<=v<=m['H'] for v in acc),'marginal')
++        check(not any(acc[m['c']*(m['T']-t):]),'tail')
++        self.cache[key]=tuple(acc)
++        return self.cache[key]
++
++    def choose(self,v):
++        m=self.model
++        check(v.plan_version==v.t-int(self.regime=='D'),'disclosure')
++        curve=self.future(v.t,v.load,v.plan)
++        candidates=sorted(((-self.gain[v.load,k],i) for i,k,_ in v.items))
++        cost=prices(curve,v.b,min(v.b,m['c'],len(candidates)))
++        return tuple(sorted(i for (ng,i),p in zip(candidates,cost)
++                            if -ng>p or (v.t==m['T'] and -ng==p)))
+diff --git a/src/delivery/v2/z03.py b/src/delivery/v2/z03.py
+new file mode 100644
+index 0000000..58d973b
+--- /dev/null
++++ b/src/delivery/v2/z03.py
+@@ -0,0 +1,146 @@
++"""Z03. Two independent implementations, compared before checking A11 targets."""
++from collections import defaultdict
++from fractions import Fraction as Q
++from itertools import product
++
++from .common import check, dump, finish, read, sha, table
++from .dynamic import View, dist, rat
++from .path_reference import enumerate_two
++from .truth import Truth, plans
++from .z03_controls import view_probe, cross_tables, bridge
++
++
++def instance(cfg,inputs,q,beta):
++    m=dict(cfg['model'])
++    for name in ('J','T','K','c','rho','initial_load','m'):
++        m[name]=inputs[name]
++    m.update(stay_probability=inputs['load_stay'],q=q,beta=beta)
++    return m
++
++
++def panel(m):
++    paths,states,delayed,ref=enumerate_two(m)
++    laws={r:Truth(m,r) for r in 'FD'}
++    direct={r:Truth(m,r,ordered=True) for r in 'FD'}
++    first=[]
++    sums=defaultdict(Q)
++    spend=defaultdict(Q)
++    for l,s0 in product((0,1),repeat=2):
++        prior=rat(m['initial_load'][l])/2
++        for (s1,),p in plans(m,(s0,)):
++            for k,freq in zip(m['class_order'],dist(m,l,s0)):
++                if not freq:
++                    continue
++                mass=prior*p*freq
++                raw=states[l,s0,k,s1]
++                pooled=delayed[l,s0,k]
++                check(raw[0]==mass and pooled[0]==prior*freq,'mass')
++                gain=raw[1]/mass
++                check(gain==pooled[1]/pooled[0],'signal changes current gain')
++                row=dict(q=m['q'],beta=m['beta'],load=m['load_order'][l],s0=s0,
++                         kind=k,s1=s1,mass=str(mass),gain=str(gain))
++                for r,obs,version,group in [('F',s1,1,raw),('D',s0,0,pooled)]:
++                    law=laws[r]
++                    signal=(obs,)
++                    curve=law.future(1,l,signal)
++                    price=group[2]/group[0]
++                    check(curve==(price,)==direct[r].future(1,l,signal),'reserve price')
++                    check(gain==law.gain[l,k],'mean gain')
++                    view=View(1,l,1,version,signal,((1,k,m['classes'][k]['a']),))
++                    ids=law.choose(view)
++                    check(ids==((1,) if group[1]>group[2] else ()),'decision')
++                    sums[r]+=mass*max(gain,price)
++                    spend[r]+=raw[1] if ids else raw[2]
++                    row.update({r+'_price':str(price),r+'_action':ids,
++                                r+'_value':str(max(gain,price))})
++                first.append(row)
++    check(len(first)==len(states)==32 and paths==8192,'event count')
++    check(all(sums[r]==ref[r]==spend[r] for r in 'FD'),'whole shift optimal value')
++    gap=sums['F']-sums['D']
++    check(gap>=0 and (m['beta']!=0 or gap==0),'information monotonicity')
++    prices=[laws['F'].future(1,l,(s,))[0] for l,s in product(range(2),repeat=2)]
++    return dict(q=m['q'],beta=m['beta'],paths=paths,first_states=len(first),
++                passive=float(ref['passive']),J_F=float(sums['F']),J_D=float(sums['D']),
++                wait_F=float(ref['passive']-sums['F']),wait_D=float(ref['passive']-sums['D']),
++                G=float(gap),G_fraction=str(gap),rule_C=str(ref['rule_C']),
++                J_F_exact=str(sums['F']),J_D_exact=str(sums['D']),
++                reference_F=str(ref['F']),reference_D=str(ref['D'])),first,prices
++
++
++def run(args,state):
++    cfg,job,_=state
++    check(job['profile']=='analytic' and job['methods']==['DP_TRUE'] and
++          job['fixtures']==['A11'] and job['extra_negative_control']=='beta_zero','job')
++    fixture=next(s for s in read(args.fixtures)['cases'] if s['id']=='A11')
++    d=fixture['input']
++    out=args.out
++    folder=out/'DP_TRUE'
++    folder.mkdir()
++    tol=cfg['evaluation']['atol_analytic']
++    scenarios=[]
++    events=[]
++    prices=[]
++    keys={}
++    for beta in (d['beta'],0):
++        for q in d['q']:
++            m=instance(cfg,d,q,beta)
++            result,states,p=panel(m)
++            keys[beta,q]=(result,p)
++            scenarios.append(result)
++            events.extend(states)
++            prices.append(dict(q=q,beta=beta,calm_low=float(p[0]),calm_high=float(p[1]),
++                         busy_low=float(p[2]),busy_high=float(p[3]),all_exact=list(map(str,p))))
++    table(folder/'first_events.csv',events)
++    table(folder/'whole_shift.csv',scenarios)
++    table(folder/'prices.csv',prices)
++    controls=cross_tables(cfg['model'])
++    table(out/'convolution.csv',controls)
++    probes,streams=view_probe(instance(cfg,d,.75,d['beta']),cfg['random'])
++    table(out/'views.csv',probes)
++    replay,groups=bridge(instance(cfg,d,.75,d['beta']))
++    table(out/'generator.csv',groups)
++    reference=keys[d['beta'],.75][0]
++    for r in 'FD':
++        check(replay['passive']-replay[r]==Q(reference['J_'+r+'_exact']), 'generated savings')
++    check(float(replay['passive'])==reference['passive'],'generated passive wait')
++    dump(out/'probe_streams.json',dict(purpose='shape and seed smoke only; fixed quantiles replace draws',
++                                     profile_code=0,root=0,streams=streams))
++    # Only now take the numerical targets from the handoff.
++    target=fixture['expect']
++    checks=[]
++    def compare(name,val,expected):
++        error=abs(val-rat(expected))
++        checks.append(dict(test=name,computed=float(val),exact=str(val),expected=expected,
++                           abs_error=float(error),passed=error<=rat(tol)))
++    beta=d['beta']
++    for q,expected in zip(d['q'],target['G_in_q_order'],strict=True):
++        r,p=keys[beta,q]
++        compare(f'G_{q}',Q(r['G_fraction']),expected)
++        compare(f'beta0_{q}',Q(keys[0,q][0]['G_fraction']),0)
++        for i,expected_p in enumerate(target['price_calm']+target['price_busy']):
++            compare(f'price_{q}_{i}',p[i],expected_p)
++    # For a fixed policy the endpoint average equals its value at q=.5 (A11).
++    # The policy "take C only, then spend remaining credit" attains this upper bound.
++    upper={}
++    guarantee={}
++    for r in 'FD':
++        upper[r]=Q(keys[beta,.5][0]['J_'+r+'_exact'])
++        guarantee[r]=min(Q(keys[beta,q][0]['rule_C']) for q in (.25,.75))
++        check(guarantee[r]==upper[r],'robust policy certificate')
++    compare('B_F_minus_B_D',guarantee['F']-guarantee['D'],target['B_F_minus_B_D_if_only_q025_or_q075'])
++    table(out/'acceptance.csv',checks)
++    dump(out/'resolved.json',dict(job=job,protocol=cfg,fixture_input=d,negative_beta=0,
++         analytic_only=True,control=dict(J=2,m=1,T=3,K=4,c=1,rho=[.2,.9],q=.75,beta=[0,.5,1]),
++         fixed_probe='profile 0, root 0, no training or dev draws; see z03_controls.py'))
++    failures=[x for x in checks if not x['passed']]
++    summary=dict(passed=not failures,fixture='A11',q=d['q'],beta=beta,
++        G=[keys[beta,q][0]['G'] for q in d['q']],negative=[keys[0,q][0]['G'] for q in d['q']],
++        reserve_prices=list(map(float,keys[beta,d['q'][0]][1])),
++        guaranteed={r:str(v) for r,v in guarantee.items()},paths_each=8192,panels=len(scenarios),
++        generated_paths=8192,generated_q=.75,generated_wait={k:str(v) for k,v in replay.items()},
++        first_events=len(events),view_rows=len(probes),convolution_states=len(controls),
++        max_target_error=max(x['abs_error'] for x in checks),tolerance=tol,
++        numeric_checks=len(checks),failures=failures,observed_fields=['t','load','balance',
++        'visible_plan_version','visible_plan_grid_indices','line','class','a'])
++    finish(args,state,summary,dict(selector='DP_TRUE',refs={'fixtures':sha(args.fixtures)},
++           disclosure_cutoff={'F':'s_t','D':'s_(t-1)'},first_divergence=failures[0] if failures else 'none'))
+diff --git a/src/delivery/v2/z03_controls.py b/src/delivery/v2/z03_controls.py
+new file mode 100644
+index 0000000..68a23ff
+--- /dev/null
++++ b/src/delivery/v2/z03_controls.py
+@@ -0,0 +1,148 @@
++"""Analytical controls. No development or formal root is accessed."""
++from dataclasses import replace
++from fractions import Fraction as Q
++from itertools import product
++
++import numpy as np
++
++from .common import check
++from .dynamic import fingerprint, observe, settle, synthesize, uniforms
++from .truth import Truth
++
++
++def view_probe(m,random):
++    # Fixed quantiles, not a sampled test set. Two versions differ in hidden fields.
++    check(m['q']==.75 and m['beta']==.5,'A11 disclosure probe')
++    draws,streams=uniforms(m,random,0,0,'train',1)
++    for a in draws.values():
++        a.fill(.01)
++    draws['classes'][0,1,0]=.55
++    first=next(synthesize(m,draws))
++    draws['plan_redraw'][0,0,0]=.99
++    draws['rank'].fill(.99)
++    draws['cross'].fill(.99)
++    hidden=next(synthesize(dict(m,q=.25),draws))
++    check(first.events[0].published!=hidden.events[0].published,'plan mutation')
++    check(first.events[1].requests!=hidden.events[1].requests,'future mutation')
++    d=Truth(m,'D')
++    f=Truth(m,'F')
++    old=observe(first,1,1,'D')
++    new=observe(hidden,1,1,'D')
++    check(old==new and d.choose(old)==d.choose(new),'hidden fields leaked')
++    # Isolate the plan change and verify a visible signal really can change the action.
++    swap=replace(first,events=(replace(first.events[0],published=(1,)),first.events[1]))
++    check(observe(swap,1,1,'D')==old,'current plan reached D')
++    check(observe(swap,2,1,'D').plan==(1,) and observe(first,2,1,'D').plan==(0,),'lag')
++    check(f.choose(observe(first,1,1,'F'))==(1,) and f.choose(observe(swap,1,1,'F'))==(),
++          'positive control')
++    # Keep the true-law table fixed. Only the unobserved paired durations vary.
++    draws['plan_redraw'][0,0,0]=.01
++    for stream in ('rank','cross'):
++        draws[stream].fill(.01)
++    qswap=next(synthesize(dict(m,q=.25),dict(draws,cross=np.full((1,2,1),.5))))
++    qbase=next(synthesize(m,dict(draws,cross=np.full((1,2,1),.5))))
++    check(qswap.events[0].requests!=qbase.events[0].requests,'pair mutation')
++    events=[]
++    for regime,model in [('F',f),('D',d)]:
++        for t in (1,2):
++            a=observe(qswap,t,1,regime)
++            b=observe(qbase,t,1,regime)
++            check(a==b and model.choose(a)==model.choose(b),'hidden q leak')
++        for name,trace in [('baseline',first),('mutated',hidden),('plan_only',swap)]:
++            balance=m['K']
++            for t,e in enumerate(trace.events,1):
++                v=observe(trace,t,balance,regime)
++                chosen=model.choose(v)
++                balance,wait=settle(m,e,balance,chosen)
++                events.append(dict(case=name,regime=regime,t=t,trace_hash=fingerprint(trace),
++                      view_hash=fingerprint(v),load=v.load,items=v.items,visible_plan_version=v.plan_version,
++                      plan=v.plan,b_before=v.b,action=chosen,b_after=balance,wait=wait))
++    for a,b in zip(events[:6],events[6:],strict=True):
++        check(a['trace_hash']==b['trace_hash'],'paired trace')
++    check(events[1]['b_before']==0 and events[7]['b_before']==1,'shared budget')
++    return events,streams
++
++
++def cross_tables(base):
++    # Extra small non-degenerate case: two lines, heterogeneous retention,
++    # a binding decision, and a deliberately over-capacity fourth unit.
++    rows=[]
++    for beta in (0,.5,1):
++        m=dict(base,T=3,J=2,m=1,c=1,K=4,rho=[.2,.9],beta=beta,q=.75)
++        for r in 'FD':
++            conv,ordered=Truth(m,r),Truth(m,r,ordered=True)
++            for t,l,v in product((1,2,3),(0,1),product((0,1),repeat=2)):
++                a=conv.future(t,l,v)
++                b=ordered.future(t,l,v)
++                check(a==b,'ordered Bellman mismatch')
++                rows.append(dict(beta=beta,regime=r,t=t,load=l,plan=v,
++                    convolution=list(map(str,a)),ordered=list(map(str,b)),passed=a==b))
++    return rows
++
++def bridge(m):
++    """Drive every positive A11 event through the generator with interior quantiles.
++    Products are exact integration weights, never empirical frequencies.
++    """
++    from collections import defaultdict
++    from .dynamic import dist, crossing, rat
++
++    def marks(l,s):
++        lo=Q(0)
++        for k,p in zip('ABCD',dist(m,l,s)):
++            r=crossing(m,k)
++            for rank,flip in product((0,1),repeat=2):
++                weight=p*(r if flip else 1-r)/2
++                if weight:
++                    yield k,rank,flip,float(lo+p/2),float(r/2 if flip else (1+r)/2),weight
++            lo+=p
++
++    options={(l,s):tuple(marks(l,s)) for l,s in product(range(2),repeat=2)}
++    drivers=[]
++    labels=[]
++    weights=[]
++    def mid(x):
++        return .75 if x else .25
++    for l,n,s0,s1,s2 in product(range(2),repeat=5):
++        change=n!=l
++        for a,b in product(options[l,s0],options[n,s1]):
++            drivers.append(([mid(l),.95 if change else .1],[mid(s0)],[mid(s1),mid(s2)],
++                            [a[3],b[3]],[mid(a[1]),mid(b[1])],[a[4],b[4]]))
++            labels.append(((l,n),(s0,s1,s2),[a,b]))
++            weights.append((Q(3,20) if change else Q(17,20))*a[5]*b[5]/16)
++    check(sum(weights)==1 and len(weights)==8192,'driver mass')
++    draws={k:np.array(x) for k,x in zip(('load','plan_initial','plan_redraw','classes','rank','cross'),
++                                       zip(*drivers))}
++    for k in ('plan_redraw','classes','rank','cross'):
++        draws[k]=draws[k][:,:,None]
++    draws['plan_keep']=np.zeros((len(weights),2,1))
++    laws={r:Truth(m,r) for r in 'FD'}
++    totals=defaultdict(Q)
++    grouped=defaultdict(lambda:[Q(0)]*4)
++    for trace,weight,(loads,signals,pair) in zip(synthesize(m,draws),weights,labels,strict=True):
++        check(trace.initial==(signals[0],),'initial')
++        passive=0
++        for t,e in enumerate(trace.events):
++            k,rank,flip=pair[t][:3]
++            x=e.requests[0]
++            spec=m['classes'][k]
++            check(e.load==loads[t] and e.published==(signals[t+1],) and not e.retained[0],
++                  'plan timing')
++            check((x.kind,x.ready,x.normal)==(k,spec['D'][rank],spec['B'][e.load][rank^flip]),
++                  'generated request')
++            passive+=settle(m,e,0,())[1]
++        key=loads[0],signals[0],pair[0][0],signals[1]
++        group=grouped[key]
++        group[0]+=weight
++        group[1]+=weight*passive
++        totals['passive']+=weight*passive
++        for j,(r,law) in enumerate(laws.items(),2):
++            b=m['K']
++            for t,e in enumerate(trace.events,1):
++                v=observe(trace,t,b,r)
++                b,elapsed=settle(m,e,b,law.choose(v))
++                totals[r]+=weight*elapsed
++                group[j]+=weight*elapsed
++            check(b==0,'terminal balance')
++    rows=[dict(load=l,s0=s,kind=k,s1=v,mass=str(a),passive=str(p/a),wait_F=str(f/a),
++               wait_D=str(d/a)) for (l,s,k,v),(a,p,f,d) in sorted(grouped.items())]
++    return totals,rows
+diff --git a/tests/v2/test_z03.py b/tests/v2/test_z03.py
+new file mode 100644
+index 0000000..c4ae5f2
+--- /dev/null
++++ b/tests/v2/test_z03.py
+@@ -0,0 +1,128 @@
++from fractions import Fraction as Q
++from itertools import product
++from dataclasses import fields
++import numpy as np
++import pytest
++
++from delivery.v2.common import read,CFG
++from delivery.v2.dynamic import (dist, uniforms, synthesize, observe, settle, View,
++                                 fingerprint, Event, Trace, Request)
++from delivery.v2.truth import Truth, prices, expected_gain, plans
++from delivery.v2.z03 import panel, instance
++from delivery.v2.z03_controls import view_probe, cross_tables, bridge
++
++CFG0=read(CFG)
++A11=next(x for x in read('fixtures/v2/acceptance_v2.json')['cases'] if x['id']=='A11')
++M=instance(CFG0,A11['input'],.75,.5)
++
++
++@pytest.mark.parametrize('i,q',enumerate(A11['input']['q']))
++def test_joint_law(i,q):
++    r,events,p=panel(dict(M,q=q))
++    e=A11['expect']
++    assert [float(x) for x in p]==e['price_calm']+e['price_busy']
++    assert r['G']==e['G_in_q_order'][i]
++    assert len(events)==32 and sum(Q(x['mass']) for x in events)==1
++    assert r['reference_D']==r['J_D_exact'] and r['reference_F']==r['J_F_exact']
++
++
++def test_support_and_beta_zero():
++    for l,s in product(range(2),repeat=2):
++        p=dist(dict(M,beta=1),l,s)
++        assert p[:2]==(0,0) and p[2]==Q(2+2*s,5) and sum(p)==1
++        assert dist(dict(M,beta=0),l,s)==dist(dict(M,beta=0),l,1-s)
++    assert panel(dict(M,beta=0))[0]['G']==0
++
++
++def test_budget_edges_and_order():
++    assert prices((5,4,4,1),3,3)==(4,4,5)
++    assert prices((3,2,1),0,0)==()
++    with pytest.raises(ValueError):
++        prices((2,),0,1)
++    law=Truth(dict(M,T=2,c=2,J=2,K=4,rho=[0,0]),'F')
++    assert law.future(2,0,(0,0))==(0,)*4
++    assert law.future(1,0,(0,0))[2:]==(0,0)
++    for b in (0,1,2,4):
++        assert law.choose(View(2,0,b,2,(0,0),((2,'D',2),(1,'D',2))))==(1,2)[:b]
++
++
++def test_chain_and_joint_d_lag():
++    # D's new signal both creates the successor request and indexes the
++    # successor continuation value. Independence here would give a different result.
++    model=dict(M,T=3,rho=[.4])
++    law=Truth(model,'D')
++    expected=Q(0)
++    wrong=Q(0)
++    for n,signal,new,w in law.transition(0,(0,)):
++        assert signal==new
++        for k,p in zip('ABCD',dist(model,n,new[0])):
++            immediate=expected_gain(model,n,k)
++            expected+=w*p*max(immediate,law.future(2,n,new)[0])
++            for other,prob in plans(model,(0,)):
++                wrong+=w*p*prob*max(immediate,law.future(2,n,other)[0])
++    assert expected==law.future(1,0,(0,))[0] and expected!=wrong
++    assert all(lag==(0,) for _,lag,_,_ in Truth(model,'F').transition(0,(0,)))
++
++
++def test_two_line_transition_and_convolution():
++    model=dict(M,J=2,m=1,rho=[.8,.2])
++    assert sum(sum(v)*p for v,p in plans(model,(1,0)))==Q(13,10)
++    assert sum(sum(v)*p for v,p in plans(model,(0,1)))==Q(7,10)
++    assert len(cross_tables(model))==144
++
++
++def test_generator_8192():
++    w,rows=bridge(M)
++    assert len(rows)==32 and w['D']-w['F']==Q(1931,128000)
++
++
++def test_only_visible():
++    assert [f.name for f in fields(View)]==['t','load','b','plan_version','plan','items']
++    probes,_=view_probe(M,CFG0['random'])
++    assert len(probes)==12
++    assert probes[0]['action']!=probes[6]['action']
++    assert probes[6]['view_hash']==probes[8]['view_hash']
++    assert probes[6]['trace_hash']!=probes[8]['trace_hash']
++
++
++def test_uniform_coupling():
++    model=dict(M,J=2,rho=[1,0],m=2)
++    u,meta=uniforms(model,CFG0['random'],0,0,'train',2)
++    again,other=uniforms(dict(model,q=.25,beta=1,K=0),CFG0['random'],0,0,'train',2)
++    assert meta==other and len({tuple(s['key']) for s in meta.values()})==7
++    assert meta['rank']['key']==[202612202,0,0,2,2,11,3,0,0,0,0]
++    for k,x in u.items():
++        assert np.array_equal(x,again[k]) and x.dtype==np.float64
++    assert np.array_equal(u['plan_redraw'],np.random.default_rng(meta['plan_redraw']['key']).random((2,2,2)))
++    a,b=list(synthesize(model,u))
++    assert a.events[0].retained==(True,False)
++    assert a.initial[0]==a.events[-1].published[0]
++    assert fingerprint(a)!=fingerprint(b)
++
++
++def test_boundaries():
++    u,_=uniforms(M,CFG0['random'],0,0,'train',1)
++    for x in u.values():
++        x.fill(0)
++    u['classes'][0,0,0]=.175
++    u['rank'][0,0,0]=.5
++    u['cross'][0,0,0]=.25
++    u['load'][0,1]=.85
++    tr=next(synthesize(M,u))
++    assert tr.events[0].requests==(Request(1,'B',1,5,5),)
++    assert tr.events[1].load==1
++    assert tr.initial==tr.events[0].published and tr.events[0].retained==(False,)
++    assert all(r.kind in 'CD' for e in next(synthesize(dict(M,beta=1),u)).events for r in e.requests)
++
++
++def test_settlement_is_not_feedback():
++    e=Event(1,0,(Request(1,'C',2,0,11),),(1,),(False,))
++    assert settle(M,e,1,())==(1,10)
++    assert settle(M,e,1,(1,))==(0,2)
++    for ids in ((2,),(1,1)):
++        with pytest.raises(ValueError):
++            settle(M,e,1,ids)
++    with pytest.raises(ValueError):
++        settle(M,e,0,(1,))
++    with pytest.raises(ValueError):
++        observe(Trace((0,),(e,)),1,1,'other')
