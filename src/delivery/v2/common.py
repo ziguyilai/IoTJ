@@ -129,6 +129,18 @@ def finish(args, state, summary, extra):
                      observed_fields=summary.get('observed_fields',[]))
     m['evaluation'].update(metrics_path='summary.json', comparison_group=job['methods'],
                            timing_mode='archived limited' if args.id=='Z02' else 'offline')
+    if args.id=='Z04':
+        m.update(regime=job['regimes'],scenario_id=['beta05','beta00'],mode='dev',
+                 information='train summaries and regime-limited views',scenario_overrides=dict(beta=job['beta']),
+                 variant='paired_all, empirical prices',trial=1,resource_limits='CPU 1 thread, batch 1')
+        m['data'].update(authorization='Z04 development only',seed_streams_path='beta*/<root>/streams.json',
+                         split_leakage_check_path='beta*/<root>/isolation.json',feature_fit_split='train',
+                         split_counts=summary['split_counts'],trajectory_sha256=refs)
+        m['evaluation'].update(timing_mode=['limited','unlimited'],time_limit_ms=50,
+             violations=summary['invalid'],timeouts=summary['timeouts'],metrics_path='metrics.csv',
+             failed_shifts=0 if not summary['invalid'] else 'see shifts')
+        m['acquisition'].update(limit='all',actual=16384,stop_reason='all paired records per training pool')
+        m['learning'].update(training_steps=0,interactions=0,updates=0,tuning_trials=0)
     if args.id=='Z03':
         m.update(regime=job['regimes'],scenario_id='A11 + beta_zero',mode='analytic',
                  information='Known law only. No future realization or settlement.',
