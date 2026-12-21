@@ -110,14 +110,14 @@ def finish(args, state, summary, extra):
              protocol_sha256=sha(args.config), matrix_sha256=sha(args.matrix),
              resolved_config_path='resolved.json',resolved_config_sha256=sha(out/'resolved.json'),
              lockfile_sha256=sha('requirements.lock'), implementation_version=code,
-             regime='legacy' if args.id!='Z01' else 'analytic', scenario_id=job['description'],
+             regime='legacy' if args.id not in ('Z01','Z03') else 'analytic', scenario_id=job['description'],
              branch_state='clean', split_role=job['profile'], variant=job['check'] if 'check' in job else job['methods'],
              reference_hashes=refs, review_notes='Developer checks only. Pending human review.',
              information='Archived inputs or synthetic analytic examples only', mode='offline', **extra)
     if args.id=='Z00' and out.name=='Z00-r02':
         m['retry_of']='Z00-r01'
         m['exceptions'].append('r01 stopped on distribution spelling. r02 canonicalizes names, exact versions unchanged.')
-    if (args.id=='Z00' and out.name=='Z00-r03') or (args.id!='Z00' and out.name.endswith('-r02')):
+    if (args.id=='Z00' and out.name=='Z00-r03') or (args.id in ('Z01','Z02') and out.name.endswith('-r02')):
         m['retry_of']=args.id+('-r02' if args.id=='Z00' else '-r01')
         m['exceptions'].append('Regenerated portable entry_command. Prior numerical outputs retained unchanged.')
     m['host'].update(os=platform.platform(),cpu=next(x.split(':')[1].strip() for x in
@@ -129,6 +129,13 @@ def finish(args, state, summary, extra):
                      observed_fields=summary.get('observed_fields',[]))
     m['evaluation'].update(metrics_path='summary.json', comparison_group=job['methods'],
                            timing_mode='archived limited' if args.id=='Z02' else 'offline')
+    if args.id=='Z03':
+        m.update(regime=job['regimes'],scenario_id='A11 + beta_zero',mode='analytic',
+                 information='Known law only. No future realization or settlement.',
+                 scenario_overrides=dict(q=summary['q'],beta=[summary['beta'],0]),
+                 variant=['A11','beta_zero','multi-line control','fixed quantile probe'])
+        m['data'].update(authorization='Z03 analytic only',seed_streams_path='probe_streams.json',
+                         split_leakage_check_path='views.csv')
     if args.id=='Z02':
         m['learning'].update(selected_checkpoint_sha256=summary['hashes'],selection_split='legacy validation',
                              selection_criterion='frozen archive index')
