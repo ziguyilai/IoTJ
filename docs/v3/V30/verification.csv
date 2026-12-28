@@ -1,0 +1,8 @@
+file,rows,max_abs_error,discrete_differences,byte_equal
+plans.csv,8,0,0,1
+minimum.csv,11,0,0,1
+pilot/trials.csv,15600,1.8E-15,0,0
+pilot/summary.csv,156,5E-16,0,0
+pilot/paired.csv,672,3E-16,0,0
+pilot/stop_trials.csv,4800,4.5E-16,0,0
+pilot/stop_summary.csv,48,6E-17,0,0

@@ -1,0 +1,15 @@
+{
+  "stage": "V30",
+  "run_id": "IoTJ_V3_V30_20261228_01",
+  "branch": "research/v3-selective-pairing",
+  "base": "eca2083abecc968ed5edd8044304c785c6c5765e",
+  "execution_commit": "c64dae23d34ec791fa159b9e534c97e1a73b5f2d",
+  "reference_seed": 28122026,
+  "handoff_sha256": "5a65221332a4309a6a824cef5a7f9532589b0d59a1d75126ec375170b8d7c87b",
+  "configuration_sha256": "45bef78e3dcb5e1bf12b0591a8d846712a4085f05989083519aec7edc10e30de",
+  "dependency_sha256": "4ba2171c81e833bafb3bde72c36a5004850fcadfe771fb4bc21588509fb3a9b3",
+  "interpreter_sha256": "1bc9a94ab2425fb6ae58e45f69cab61647759b57895649701390822d976fa923",
+  "command": "bash tools/v30/replay.sh ABS_HANDOFF ABS_NEW_OUTPUT",
+  "continuous_tolerance": "1e-9",
+  "discrete_tolerance": "exact"
+}

@@ -1,0 +1,135 @@
+{
+  "passed": true,
+  "files": {
+    "plans.csv": {
+      "rows": 8,
+      "max_abs_error": "0",
+      "max_error_at": null,
+      "differing_numeric_cells": 0,
+      "discrete_differences": 0,
+      "reference_sha256": "c0c905ad72bd8019d8372daed9906bac36f260edda670d907a71ee3a4c225a9d",
+      "replay_sha256": "c0c905ad72bd8019d8372daed9906bac36f260edda670d907a71ee3a4c225a9d",
+      "byte_equal": true
+    },
+    "minimum.csv": {
+      "rows": 11,
+      "max_abs_error": "0",
+      "max_error_at": null,
+      "differing_numeric_cells": 0,
+      "discrete_differences": 0,
+      "reference_sha256": "8d784ef8fa77e8764ada74ed8341a33121463521dd89bbcb0873ce7ed564701d",
+      "replay_sha256": "8d784ef8fa77e8764ada74ed8341a33121463521dd89bbcb0873ce7ed564701d",
+      "byte_equal": true
+    },
+    "pilot/trials.csv": {
+      "rows": 15600,
+      "max_abs_error": "1.8E-15",
+      "max_error_at": {
+        "line": 4142,
+        "key": [
+          "delay",
+          "6",
+          "5",
+          "random_cv"
+        ],
+        "column": "wait",
+        "expected": "3.3017095898163147",
+        "actual": "3.3017095898163165"
+      },
+      "differing_numeric_cells": 2001,
+      "discrete_differences": 0,
+      "reference_sha256": "0aab2d3a6059d8d95018cd9edd5dadb472c72690992e01c85dbae2a517515d48",
+      "replay_sha256": "cb2ca37bee1b62b618475bf79f19ffe3dadc9ed918ef0dd391b14c57c6bf1002",
+      "byte_equal": false
+    },
+    "pilot/summary.csv": {
+      "rows": 156,
+      "max_abs_error": "5E-16",
+      "max_error_at": {
+        "line": 2,
+        "key": [
+          "smooth",
+          "0",
+          "midpoint"
+        ],
+        "column": "oracle_wait",
+        "expected": "1.7969777697775218",
+        "actual": "1.7969777697775213"
+      },
+      "differing_numeric_cells": 104,
+      "discrete_differences": 0,
+      "reference_sha256": "e432157b97c4593c454a59ee2a41689e0a9e390b97b6abe8abcef2e8f2bc9de5",
+      "replay_sha256": "2b9e09340c20715ade9508a879ece9acc9fbdfb0fb60d6a6b966041d97017b0e",
+      "byte_equal": false
+    },
+    "pilot/paired.csv": {
+      "rows": 672,
+      "max_abs_error": "3E-16",
+      "max_error_at": {
+        "line": 103,
+        "key": [
+          "smooth",
+          "40",
+          "independent",
+          "bound"
+        ],
+        "column": "difference",
+        "expected": "-1.4289511242849693",
+        "actual": "-1.428951124284969"
+      },
+      "differing_numeric_cells": 339,
+      "discrete_differences": 0,
+      "reference_sha256": "d178d789770f46e0ed6f317167d52db0bca688527f5ae49a67e79e53c75ae7d0",
+      "replay_sha256": "95b7b31793c6cc2d58757398ebaee81b098dc78e2a71f016cc75c9c246ab4905",
+      "byte_equal": false
+    },
+    "pilot/stop_trials.csv": {
+      "rows": 4800,
+      "max_abs_error": "4.5E-16",
+      "max_error_at": {
+        "line": 1502,
+        "key": [
+          "delay",
+          "25",
+          "random",
+          "0.2"
+        ],
+        "column": "bound",
+        "expected": "0.18760978823743812",
+        "actual": "0.18760978823743857"
+      },
+      "differing_numeric_cells": 146,
+      "discrete_differences": 0,
+      "reference_sha256": "f7a37b46d4c1315466d2afb28a65db1f90efa2e6510d73d8b34c67da84b5ea86",
+      "replay_sha256": "4dd4940219d6af8ae5248af6071c14020090a98f1feda8c7f4205698e27e65cd",
+      "byte_equal": false
+    },
+    "pilot/stop_summary.csv": {
+      "rows": 48,
+      "max_abs_error": "6E-17",
+      "max_error_at": {
+        "line": 22,
+        "key": [
+          "delay",
+          "0.2",
+          "nested"
+        ],
+        "column": "bound",
+        "expected": "0.16558033113316134",
+        "actual": "0.1655803311331614"
+      },
+      "differing_numeric_cells": 29,
+      "discrete_differences": 0,
+      "reference_sha256": "1b8b5b1e4f318b866fcf51efac13c2f2ed0ddcb643f0ecf6a0234a67a8f1bf86",
+      "replay_sha256": "fc24d620492069c9f04fc63307d92cf75313922c2e8cc188b7ffae14f5ef646a",
+      "byte_equal": false
+    }
+  },
+  "late_at_point_one": {
+    "smooth": "281.1",
+    "delay": "302.7",
+    "separated": "9.9",
+    "reversal": "281.1"
+  },
+  "tolerance": "1E-9"
+}
