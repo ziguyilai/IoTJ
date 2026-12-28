@@ -1,0 +1,118 @@
+{
+  "id": "V3.0-dev-01",
+  "base_commit": "eca2083abecc968ed5edd8044304c785c6c5765e",
+  "stages": {
+    "V30": {
+      "seed": 28122026,
+      "reps": 100,
+      "check": "reference"
+    },
+    "V31": {
+      "seed": 28122026,
+      "reps": 5,
+      "check": "smoke"
+    },
+    "V32": {
+      "seed": 28122027,
+      "reps": 100,
+      "check": "development_only"
+    }
+  },
+  "generator": {
+    "classes": 6,
+    "priority_slots": 2,
+    "history_per_class": 100,
+    "future_rounds": 10000,
+    "active_seconds": 2,
+    "log_sd_D": 0.38,
+    "log_sd_B": 0.42,
+    "median_D": 3,
+    "median_B": 3,
+    "rho": [
+      0.9,
+      0.75,
+      0.6,
+      0.45,
+      0.3,
+      0.15
+    ],
+    "scenarios": [
+      "smooth",
+      "delay",
+      "separated",
+      "reversal"
+    ],
+    "delay_probability": 0.1,
+    "delay_multiplier": 2.2,
+    "separated_medians_B": [
+      2.1,
+      2.5,
+      2.8,
+      3.2,
+      4.1,
+      4.7
+    ],
+    "reversal": "only reverse rho in future; reuse smooth history",
+    "stream": "numpy.random.SeedSequence([seed,index,rep]).spawn(3)",
+    "index": {
+      "smooth": 0,
+      "delay": 1,
+      "separated": 2,
+      "reversal": 0
+    }
+  },
+  "V31_V32": {
+    "methods": [
+      "E_RANDOM",
+      "E_LATE",
+      "E_SYM",
+      "E_END",
+      "A_LATE",
+      "A_END",
+      "W_LATE"
+    ],
+    "fixed_only_extra": [
+      "R_CV",
+      "NONE",
+      "FULL"
+    ],
+    "batch": 5,
+    "check_every": 30,
+    "max_queries": 600,
+    "fixed_budgets": [
+      0,
+      30,
+      60,
+      120,
+      240,
+      360,
+      480,
+      600
+    ],
+    "epsilon_seconds": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "unit_cost": 1,
+    "compare_tol": 1e-10,
+    "primary": {
+      "methods": [
+        "A_END",
+        "E_LATE"
+      ],
+      "scenarios": [
+        "smooth",
+        "delay"
+      ],
+      "epsilon_seconds": 0.1,
+      "fixed_queries": 120,
+      "outcomes": [
+        "queries_at_stop",
+        "future_wait_at_budget"
+      ]
+    },
+    "ci": "paired_t_95",
+    "formal_evaluation": false
+  }
+}
