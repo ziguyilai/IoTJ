@@ -1,0 +1,39 @@
+test_batch_ties_and_alternation (test_v31.PolicyTests.test_batch_ties_and_alternation) ... ok
+test_full_trace_and_method_order (test_v31.PolicyTests.test_full_trace_and_method_order) ... ok
+test_view_and_unchanged_first_batch_under_hidden_permutation (test_v31.PolicyTests.test_view_and_unchanged_first_batch_under_hidden_permutation) ... ok
+test_approximate_tie_does_not_issue_false_certificate (test_v31.RiskTests.test_approximate_tie_does_not_issue_false_certificate) ... ok
+test_batch_end_width_exhaustive (test_v31.RiskTests.test_batch_end_width_exhaustive) ... ok
+test_exact_marginals_and_collective_risks (test_v31.RiskTests.test_exact_marginals_and_collective_risks) ... ok
+test_wait (test_v31.RiskTests.test_wait) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.110s
+
+OK
+VALIDATE OK V31
+smooth 0 complete
+smooth 1 complete
+smooth 2 complete
+smooth 3 complete
+smooth 4 complete
+delay 0 complete
+delay 1 complete
+delay 2 complete
+delay 3 complete
+delay 4 complete
+separated 0 complete
+separated 1 complete
+separated 2 complete
+separated 3 complete
+separated 4 complete
+reversal 0 complete
+reversal 1 complete
+reversal 2 complete
+reversal 3 complete
+reversal 4 complete
+V31 OK 1740 rows, trace lines 16940
+real 3.71
+user 3.66
+sys 0.04
+SUMMARY OK 348
+INDEPENDENT AUDIT OK: 20 exact generator matches, 16,940 history checks, 1,740 rows, zero exceptions
