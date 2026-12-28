@@ -186,7 +186,7 @@ def table(path,rows):
         w.writeheader();w.writerows(rows)
 
 
-def summarize_rows(rows):
+def summarize_rows(rows,reps=REPS):
     metrics=('queries','future_wait_s','future_loss_s','historical_loss_s','bound_s')
     groups={}
     for r in rows:
@@ -194,14 +194,14 @@ def summarize_rows(rows):
         groups.setdefault(k,[]).append(r)
     output=[]
     for k,values in sorted(groups.items()):
-        assert len(values)==REPS
-        assert sorted(int(z['rep']) for z in values)==list(range(REPS))
+        assert len(values)==reps
+        assert sorted(int(z['rep']) for z in values)==list(range(reps))
         output.append(dict(zip(('scenario','method','mode','epsilon_s','budget'),k)) |
                       dict(n=len(values),**{q:float(np.mean([float(x[q]) for x in values])) for q in metrics}))
     return output
 
 
-def contrasts(rows):
+def contrasts(rows,reps=REPS,interpretation='V31 smoke diagnostic'):
     bykey={(x['scenario'],int(x['rep']),x['method'],x['mode'],str(x['epsilon_s']),str(x['budget'])):x for x in rows}
     output=[]
     for sc in SCENARIOS:
@@ -209,12 +209,12 @@ def contrasts(rows):
                            ('A_END','A_LATE'),('A_END','E_END'),('R_CV','E_LATE')):
             for mode,e,b,metric in [('stop','0.1','','queries'),('fixed','','120','future_wait_s')]:
                 if method=='R_CV' and mode=='stop': continue
-                differences=[float(bykey[sc,i,method,mode,e,b][metric])-float(bykey[sc,i,ref,mode,e,b][metric]) for i in range(REPS)]
+                differences=[float(bykey[sc,i,method,mode,e,b][metric])-float(bykey[sc,i,ref,mode,e,b][metric]) for i in range(reps)]
                 m=float(np.mean(differences))
-                margin=float(t.ppf(.975,REPS-1)*np.std(differences,ddof=1)/np.sqrt(REPS))
+                margin=float(t.ppf(.975,reps-1)*np.std(differences,ddof=1)/np.sqrt(reps))
                 output.append(dict(scenario=sc,method=method,reference=ref,mode=mode,metric=metric,
-                    n=REPS,differences=json.dumps(differences),difference=m,lo=m-margin,hi=m+margin,
-                    interpretation='V31 smoke diagnostic'))
+                    n=reps,differences=json.dumps(differences),difference=m,lo=m-margin,hi=m+margin,
+                    interpretation=interpretation))
     return output
 
 
