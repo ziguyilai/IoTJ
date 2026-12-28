@@ -1,4 +1,6 @@
 # IoTJ delivery v1.0
+
+[IoTJ V3 开发记录与 V30–V32 成果](docs/v3/README.md)
 S0 to S2. CPU, CPython 3.11.15, NumPy PCG64. Run from repository root.
 Source archive SHA256 3c04172c50f29c21d6ed99d653f48a4eebc9e4e6fe47c784a38a423216a95d8e
 Original 21 members verified locally. Only configuration, acceptance examples and templates copied.
