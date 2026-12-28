@@ -1,0 +1,6 @@
+recovered-from-github.zip: OK
+17 SHA256SUMS.txt
+Restored evidence commit 3b37c3948c93 and execution commit 0187bf68aa80
+VALIDATE OK V32
+V32 SUMMARY OK
+V32 GITHUB RESTORE OK: release ZIP, 17 indexed files, original trace checksums, Git tag, regenerated summary and contrasts
