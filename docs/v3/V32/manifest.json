@@ -1,0 +1,5225 @@
+{
+  "stage": "V32",
+  "source": "0187bf68aa80d5e44b667f210957487c362390fb",
+  "freeze_base": "707a38e2ef85f5b5fa49f7e74d75ac55a39bc880",
+  "scenarios": [
+    "smooth",
+    "delay",
+    "separated",
+    "reversal"
+  ],
+  "reps": 100,
+  "generator_seed": 28122027,
+  "formal_evaluation": false,
+  "rows": 34800,
+  "trace_rows": 338800,
+  "config_sha256": "45bef78e3dcb5e1bf12b0591a8d846712a4085f05989083519aec7edc10e30de",
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "same_history_trace_smooth_reversal": true,
+  "history_inputs": [
+    {
+      "scenario": "smooth",
+      "rep": 0,
+      "seed": 28122027,
+      "history": {
+        "D": "196df9a76728d2c7898427f41d5bcfc013b8a1bcc924e678a93970cb5d30c588",
+        "B": "a9781f5b1730023acd043c60d6ed59c0783e0c7240e6ded7911688fa9e4c7fae"
+      },
+      "future": {
+        "D": "ebe200a6e6d1184ae56520385b25023955f34152ad20ecad98f8f5d1664bedf7",
+        "B": "bac6f96c2640f768f77d0ce6cc01642efaeb4600a6c5ff739cb242f85880137e"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 1,
+      "seed": 28122027,
+      "history": {
+        "D": "66120b8812b595a372690ab4163e4d5e886780ea0001cbc5dbf78d4f201bb2c1",
+        "B": "8949e69d7372dfd58fa3b9b14cad471c6aae4d5cda16470f440ddab295970e7c"
+      },
+      "future": {
+        "D": "973b64982a4285b650271cb1223dbc3f324f20307490d842df38db462e7e64e2",
+        "B": "227c71e345142a6738fa8e15d7531af2f6242f9204ce37b7e6279c4b0f707f7d"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 2,
+      "seed": 28122027,
+      "history": {
+        "D": "c61a58a316447a934b11aef2791a1efc741a46d4acc1d94851b503686f126649",
+        "B": "044a292f6d155f9bde584821cba6b0b1a906fb68a0e3c4189edf2a75f488f9b9"
+      },
+      "future": {
+        "D": "83f947ed117be0d1f495724bdfcf289d22488ea2a60c0f3e8cc25047521350a7",
+        "B": "1bca403f7ffb0853b022984e2b2f86a4ad64bb8ee73243f073428d8a17021318"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 3,
+      "seed": 28122027,
+      "history": {
+        "D": "a8949b8e77f23b513091e5e6a8af833d5b6870ab13f257b476ec399b30323f6c",
+        "B": "053e67cd5882a88241247ff74732842e140938aa0c4c1462700b64a08d31d3fe"
+      },
+      "future": {
+        "D": "6747bbf5f72b62d737e7bcaeda67ec0ffbad17ae8afb1046b6c6655c54d621e5",
+        "B": "9b0a7da79ef1213c4c20bf7465d7e8b0c1b636fc7d97fdc024dd187148aaa3bb"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 4,
+      "seed": 28122027,
+      "history": {
+        "D": "eaba306e8108878a0ee535b590539b1f0fd1eb39f342ec025f9f25f62c05cf6f",
+        "B": "355385cf439966447aff39922215bb2d344db664c6686ed4f4e114af834dc237"
+      },
+      "future": {
+        "D": "d2dc13a06976ea4cc4615bd8fc7c44de3f195ab25ee391e99288b1995243f69b",
+        "B": "2b8c7a67bce90d617e983da0104461483798be65200b3f3d08057dddfe37f5f9"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 5,
+      "seed": 28122027,
+      "history": {
+        "D": "d783e52a244c7293772bc54f846be890dd88a0f585f4e1c81b77b9aea1882f2a",
+        "B": "df1e5cf7be66cf27867c6c8032baa5fc973337f7433ed067b5b3c2b6e2904ea6"
+      },
+      "future": {
+        "D": "54ec5045e8b61a543d6f5db2421d77515d70a5c7724f427e2caa58ffdf3dcfbb",
+        "B": "13d8e1d625ef33cd2cae3f3f41fe75ad3315c8718f82ec6ab89ef523652574aa"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 6,
+      "seed": 28122027,
+      "history": {
+        "D": "eeb9b018774d30dd4c5781a150100d482234538194de3f567ca285cd23d41c79",
+        "B": "04da61608e7f4e6963f48913c284f3d339f704c7198be5ac09a8c5d76997eaf6"
+      },
+      "future": {
+        "D": "54d0eb2cb5f25d95def78cfffae7f129f5ea002876faec961f0f99145c56a4ca",
+        "B": "5a9363a6a01ea848368f361029a390262cc5f0a3425ad6a5b61da87f8df9bd4b"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 7,
+      "seed": 28122027,
+      "history": {
+        "D": "e6563793974ae64708f9dcc344dc7f82f5c6c49e571b9bf39642f3cd9b047ea1",
+        "B": "5472e1fc397e25558bb5915caec63f2c7e26e7047c89e6e49e72d7dca6b10650"
+      },
+      "future": {
+        "D": "b9b4f5a9ff31405349ee27de3296ae366af28ac49447e5418cbfd04398c30d69",
+        "B": "2fae4455ac96b097db53f799c5cfac2c2d1d0d07a15b152da6d6374f79994922"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 8,
+      "seed": 28122027,
+      "history": {
+        "D": "6f91b550848e32687d4bc5dedede75ee1fb7ee50f883430af592e0d9eff567ff",
+        "B": "ece872b3cd172558bacda2374858636f7bd08d78b685a110fc9388f108462491"
+      },
+      "future": {
+        "D": "dd4601c1123ce2c059737ed7e0fc62d24f9ee9ab4cb4c6576e5b5df533f3771b",
+        "B": "6a4191c8cd5dbc216875e20afb5bd7c30b3015eeaac9ce628a6e29bae25f4081"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 9,
+      "seed": 28122027,
+      "history": {
+        "D": "2e908f0f6dde7331d18c4ef6f60c20196eb51064be946e97bd46f8cae50b1879",
+        "B": "d9e474df19b22e1f27c8c427cc2c141f0d95fabbb5a2d058e10fafac17dd8618"
+      },
+      "future": {
+        "D": "b4964c9474a978082efc25bd736b06d8ec6536cc600842f5538463147c05d177",
+        "B": "ebba6ce2f36f5fbe546c0e48b9e6e83efedfd09b48ebb079e543cbc051b74bc2"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 10,
+      "seed": 28122027,
+      "history": {
+        "D": "4c16cf8cfd01e258fc94867b6601a3205cdad0c6e9686b36a0c2634e5ac64da9",
+        "B": "8a24b4c9fe20a24b6305a0858eabf0a47584a692ab6c6275ae94416e2cd004a7"
+      },
+      "future": {
+        "D": "4268c94aa5eab88109c54a12fbe65a261a11d0e382afe69d24d2431947d97038",
+        "B": "558e8d765f765e54dded3b1fe5fe52b695fde5fd88e77c704c3e199d5c917d8e"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 11,
+      "seed": 28122027,
+      "history": {
+        "D": "b3992c72e25433cecabfe4aa926008f883d33735597ea575b0a944bb4ed1cb3e",
+        "B": "c4c7cbae3031225bf8831c9173fdbaebdf4960fdb5a49619ee4e83b76ecca7b9"
+      },
+      "future": {
+        "D": "cee3faadf28b2e0883527c838af4b24c8e40f503982711302bb4b3c2f79239a4",
+        "B": "508749d5c66777f0935923c67f83658b98b31167a532d6f3dd7612e5feb18d33"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 12,
+      "seed": 28122027,
+      "history": {
+        "D": "e36f72e6f5a20c91b006eeaca0a68e8e3fad2b09fe71618ae006840021f9e513",
+        "B": "8e986f7bfc8216ce46dd7bd1681e9a4d69d599bf504ee5457a7cbfb9f98b26d8"
+      },
+      "future": {
+        "D": "c7b75e38603efc66b374ce4b628e323b1a10cada31af6988a0ea6089a4fc2e79",
+        "B": "6fb56c045d52d68c59021e962685d9e619221ca8184534dafee155ce07f33ff6"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 13,
+      "seed": 28122027,
+      "history": {
+        "D": "d3599c7f63101bc75a8636065cae3e7a9d74046f387f644e7d48ef26b9b4d120",
+        "B": "96a4b378c25d610805256a41936756d4aafa858fef19970a39f9cfdafc3fa489"
+      },
+      "future": {
+        "D": "ff95e264868fc3823b6e8c3a4162ec6b418320c8da313154558fb65324d9e1d7",
+        "B": "9eb35e5ac33ec5d772dc04c21ccd849503797b9efee7bbbeb6b23c0605788375"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 14,
+      "seed": 28122027,
+      "history": {
+        "D": "6d0117a8a90c25c5977e07c35cd7123205c691cf51f4dfa5a442f19e67ea0416",
+        "B": "c81af0be8ec873f44695250289123aed34518c2e6905ae934669c3372d93698c"
+      },
+      "future": {
+        "D": "5fd228a8c32364498008a6af42ec117ba50b90d22498f4632d3c0ed00b2924e3",
+        "B": "6c636da7b6bf91ea87796859532119115ed1229f38dbd9f95f1cf017d372b0fe"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 15,
+      "seed": 28122027,
+      "history": {
+        "D": "38df90c70a46424cfa86c9e9d58fa62638fb0c6813e66cb80a1879517ceab7e5",
+        "B": "7d235f748800eb30458d8b0dfb617ce0488c970bd534fd7728f7cc50fe7f2f1b"
+      },
+      "future": {
+        "D": "fa453d2a122047214a650cf9475ae1dd280a22d8dc7e23f3d0f6219715df4aee",
+        "B": "911feb5833d6296a9e8900057d5eba87b9a4cf1de79727954b43a5b2894566be"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 16,
+      "seed": 28122027,
+      "history": {
+        "D": "a71a4f394d49d6339236471bc72026eed058925373c92a1e9635517204c5f6ac",
+        "B": "6cb8b161cb2e730957138962d84faeceb81760894da23fbc0d7ce74dca8334dd"
+      },
+      "future": {
+        "D": "1c17031f8e2febc8f9a7b86978943bb2d3ce370a241981eb55875f99164db78b",
+        "B": "d198b9df21639b79dd9e9d8ed31f9756a6688ae933f27d02212622b4a3b04ab6"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 17,
+      "seed": 28122027,
+      "history": {
+        "D": "4e99ec26aedc5f8bb354fe5552457720639de2a4ecb57041f23f541ad56623f0",
+        "B": "71d830cef63c63404733c7be9f92937420bd15686fbc2335276e6153d6f0cef1"
+      },
+      "future": {
+        "D": "2a9696afa68fd7ee92db8feb3b37c6ea4f9e4548fb3dc44e2b0399378246407a",
+        "B": "abcd3f40d6c849aeab5024372a67eb12f7d5d02a32e7ba2221aaa93f9d13bdbb"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 18,
+      "seed": 28122027,
+      "history": {
+        "D": "bd6cff61514156efc1908a0d6bc6256ae85410362359c2ce7d0c2250d61c1770",
+        "B": "a489c38eb67381ec493a86f771fc387e5222a316c1a4d17d33538dbb9885d4c5"
+      },
+      "future": {
+        "D": "01dfb090e5947913408f9ad729b793bde5f689dbfc78173a79b69d52c1320498",
+        "B": "47efeb3e5d773984c5774984cad939a77524a98de2ebd6f2947deb34d99c20cd"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 19,
+      "seed": 28122027,
+      "history": {
+        "D": "ae56c620cce6dd6c8efc830b1d7e1a8b2ba371e70a7198bf8d897285f9b1a93e",
+        "B": "9bc4ee55d29c15c1ce139506bd6dd84158a39d4fcd1d3c714ed739b06141551f"
+      },
+      "future": {
+        "D": "ccee97249233b21f595a5859744f32892abd6436c2229d913a2fbcfd0027b7ca",
+        "B": "b757ad8bafe165ede6d32a907f052266e7ef41d605ddfb41bc61e4aedaaf0fc0"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 20,
+      "seed": 28122027,
+      "history": {
+        "D": "72127ceb7f992d6061567709da382c6b71e55488fcdfd4bcd27bc33838955121",
+        "B": "ed35118e8f053b5b8e4071e9777d2d34bee17b3e6291c58cf84c2992e54a6aa4"
+      },
+      "future": {
+        "D": "4d7c25de4a0b966200785d182ed8c3637bd1c9736cad72b79cfee5cb06b8d929",
+        "B": "a123cfd1d115ebc77e71b82dc81bf1966c2a937c4840f1294031ee5fd69ff228"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 21,
+      "seed": 28122027,
+      "history": {
+        "D": "e0c1f871352b5f0a708ea1cde1831ffa44e3e181207b245ec6b58cf61c62f612",
+        "B": "e440f7e65fadc4480b0509ee9fb738e5d98299a910b30a4345a3bdfa800e9bc3"
+      },
+      "future": {
+        "D": "5d0db2a58c548826829ce1e786ac4248882cb72a138d0322e06bc59c22d182bc",
+        "B": "c0ca0f26aa3cfe2b08dafab18e7372ea5e14b87a5feb876c65175bf71aeea6b4"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 22,
+      "seed": 28122027,
+      "history": {
+        "D": "ded868f5b39c74337fd1c0008e31146d4a74896559634e41e91a2ddb843b9aa8",
+        "B": "3fbf5767f28013137f4412d95255e1e5ba09e5fbc30c097e677b9b1dd095ed89"
+      },
+      "future": {
+        "D": "381bf2988f761d0fbcbd2aa65e189ba1d46d018582bf9d2555ffa863fce2f03f",
+        "B": "f7be99b0c53fc3b5ab9554f1bd830da11c8cda46ba6313b4b517c6e88ab577c3"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 23,
+      "seed": 28122027,
+      "history": {
+        "D": "39d29199d44edb6129b583c29ef0d6c4d77dfa4e4af319bb2ca233ebad9680d9",
+        "B": "dc49863ddd8d00a60956a7df5d48b147760901853dd317810642367911f13c02"
+      },
+      "future": {
+        "D": "a5f28fbbeff45ad7a86371789894127bb8db314eee93bd640eda45fd151399e4",
+        "B": "744599998bc7dfd768da4bdc8f533ea8720dfce2abbfbde2abbd929507d42b0e"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 24,
+      "seed": 28122027,
+      "history": {
+        "D": "63297a6b7115445565708e6e124097ba68e2272886ce6ca4f8051f0217e0626e",
+        "B": "678be475853167e070f55ff970a17ade9b531afb02d0273bbc193d97f1dace6f"
+      },
+      "future": {
+        "D": "b11e8c0557e6c081ba45622acdf297a136e0dcb617d21f48976584044acea3af",
+        "B": "f112c342a52ab02f0fd7a24848e206c48a1c75075ee96dacffe78c4d51187f0b"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 25,
+      "seed": 28122027,
+      "history": {
+        "D": "c3897316e950d818ba2afdd8865816e17d8aaaf0e74264e19ebb2f0351251c71",
+        "B": "a8fcd5b0fe5d8f3f6812160be878bbf232c5b704e53504973a22c49bd4fda863"
+      },
+      "future": {
+        "D": "f8b61d89c97397f2786c761ad97fb0fc7676501e76aebe2949b21e8d9363fe36",
+        "B": "fc5b5ddf72856970636e91bed5eb507813b92cbe1002ed484f095af4bbdc0c7e"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 26,
+      "seed": 28122027,
+      "history": {
+        "D": "a233d8be3cb83abddfccd73505a5131daf2425a756c44c8f618017bf8c7fff28",
+        "B": "9f1f81ff59efefcec23aa8ff08197d4afdbc5474f01268dcd359564443082a4a"
+      },
+      "future": {
+        "D": "4fe7b821540e4e2cee565bbde26421db78c502d1f5fbb3ce7848e5e582c97531",
+        "B": "863cb0aefc15405b6565eada30bf877748e6f4dacc5c02494e20c35cc93d7b9e"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 27,
+      "seed": 28122027,
+      "history": {
+        "D": "1bf46b4a2a721909ef3643e151631416379a3064abcd8b0808dfc8ec947f8117",
+        "B": "4d8a2d68b31d528d859eda852c57cb30b8e181fa3c55da72df624a8d6356cfe5"
+      },
+      "future": {
+        "D": "67c22cd892c394e0957d51407f5ee5ed431368989c40fe88053b538cf81f0241",
+        "B": "33906020982c71067b2ab08a8bcc412b7f3985476c42d1bb02af94d68ea75de4"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 28,
+      "seed": 28122027,
+      "history": {
+        "D": "810f9504ce51e28576cb3c786ab39aa5c7d47751226fc0a0323ef0cb8a7dc35e",
+        "B": "eb1dd39b3c2c936950edd00b6d23a8e411d85a18eb80e21384627c3f3a7010d7"
+      },
+      "future": {
+        "D": "605c6e0c59d4b59868a5fa9f807b9456119086dd68c32ae55c6018cc8ee020d0",
+        "B": "3c9ca197bfbeae308c7d1b1eb55451e3f3f7224a795e1abf9fd9c51da4470e92"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 29,
+      "seed": 28122027,
+      "history": {
+        "D": "040f83994a4e53b39e070a30cb8f2af9135740ade0097d1136129c0e0d6953ab",
+        "B": "6728f3f2aafba49bbcdc70ed09faf0d0ad84a9d3db889761e9490944b0fcce59"
+      },
+      "future": {
+        "D": "41e6dbc85aea96e484c30eb4ae1fd39e00f95d5ecd8a1c04aa3f672ddb455329",
+        "B": "5242cae02ac9cd2d8a50f3da25d97cfc7307102d2f97302b01dc238864be48e8"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 30,
+      "seed": 28122027,
+      "history": {
+        "D": "fdd70db713ff7776f249b473fc36c300dc331a7a7e58656f4c60b2ed70b806d1",
+        "B": "1f493ec7b8986c08fab84e232529d608036447dd05fbb2a3d13a0b3a92a8fc42"
+      },
+      "future": {
+        "D": "686af833d80160ebd3099c7a3683b02b2237a8b006915e1dc0408c046aa9cb1d",
+        "B": "786576986820aac1869f00e345403777437f57dd2689b01cc82f38069049db16"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 31,
+      "seed": 28122027,
+      "history": {
+        "D": "5b43bcbea10d7736a5763e89deb34685e9a648a818118799df0ec5e5609ef85d",
+        "B": "540b8098c80a72a41d05bbc9be82b8ad91f640dacb7498a8d3203ddc2664d783"
+      },
+      "future": {
+        "D": "fed034cf3f01062a687252a629254838a39944859ce08049ebe7c6454a9f7a28",
+        "B": "1473eed00bfa3457de103df9d3be901f70417323a7da5246c59d8ac11a480b48"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 32,
+      "seed": 28122027,
+      "history": {
+        "D": "840d8b199a16cfa3d6c698ad3f9a8f65d62af6a38f4cfdd57574dd8aaff4881d",
+        "B": "5561a1867e5765acd87bba513b591d860b9de00455249dcdae448e4adeee783c"
+      },
+      "future": {
+        "D": "92210648384914bdde8cf4a803da1d1813ccafb38bd57388755e0602bbdcc561",
+        "B": "4bea39642b11750b6bd98d98299b76a36cd4d3f44985dec1086c816e0aea95be"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 33,
+      "seed": 28122027,
+      "history": {
+        "D": "5bd82308bc7dd2e57c6c97e71b2fbc80776c79ef637aa46096a5e38bb822f46e",
+        "B": "ced1d544135fca6776f8111a42dc21d5b2cd2a802fef9d1d985fc1f7c02c49c3"
+      },
+      "future": {
+        "D": "dc9531a224d5a82eccbfa6923fad68ddaec936c2418353ffd308191d4125d66d",
+        "B": "f4f474b5fe7dcff864014b52fa7b8a0919f4e77e029f427d9495fedfe85af239"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 34,
+      "seed": 28122027,
+      "history": {
+        "D": "53aee9cbb5c056c50366e43fc2b303f713a89db75f1e932f8bc13d96f71a32b1",
+        "B": "e52e5aa69aa8162e5b7657ce6b6d50a10535644fd51aadcbc1dc629a21d79a38"
+      },
+      "future": {
+        "D": "f5a3f096353c6bae33f3ec4f107ac8c30e787c7fdbba3949c60bd641448ae1a5",
+        "B": "67bdd534dea2012ff390a11e98122c2467d3eec2df2416c08df7a0a48ca1f7b1"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 35,
+      "seed": 28122027,
+      "history": {
+        "D": "428c0bc2d74d5fbde02ec118c7f136bfad6c4c6efe128feced18604dfa10fea8",
+        "B": "bbe6da1494e86433faa74064e99de1be2cbe122b5d1bd3076e6685b5c0f79d77"
+      },
+      "future": {
+        "D": "ea1836debaedbcb38353f4a6898c9c9e1dce82fea3aa8cefe565a9d89a557711",
+        "B": "1b4f6ee344423e52d1c9d2018ed1f9cfb75aa9bad26f02b005adb2dc39df6ca5"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 36,
+      "seed": 28122027,
+      "history": {
+        "D": "1da863a2241859645144d3c1f02a594a357b16f5ffe464917b8e277bf6c57d9d",
+        "B": "ee7be94edf0a05d759ab89ec11f5d9833e188d3842d4f7f1df18b32501951a35"
+      },
+      "future": {
+        "D": "4c970fdb6c47bf8a3b97792dd72868904f9162b8a13454f604ca0cf9583c396b",
+        "B": "27b80f0fd45d0f8c287ebcbc0db0050bb0655698244bf6d2bfa1e936ae54d84b"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 37,
+      "seed": 28122027,
+      "history": {
+        "D": "9d979d948e5818969021b0535a09127a9b1c2dd13db1b38d1a459b76e7bca0a6",
+        "B": "5361c2ab1c44edb8e21098c8be32a400c41b284fb3b4ff26efe9f6d01a6feaa4"
+      },
+      "future": {
+        "D": "2172e6d5ecc641cbfd9b786bcadec47624555730b6dd84e4c7df000a5e77cc3d",
+        "B": "00b7c0c6de84f6d3e51e976c6f6277885156ae76784235d55bbd3793aff445ac"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 38,
+      "seed": 28122027,
+      "history": {
+        "D": "6aef771a16700131b3d7754e76b9ec24c68af4a5edf9bc0b24ea3ebfcfb2af1a",
+        "B": "4962d6068a21cdc25e718724cda0c01ea7532c08ac4b133135f17e1fac4d7606"
+      },
+      "future": {
+        "D": "f0406f91edc5c04d804b5a08ea06683b41101f30b7ea60a9c8691e0e74efa85a",
+        "B": "b27e34d92ad090669765d14f212a80084e12706b3433953c0df7753c1b97b980"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 39,
+      "seed": 28122027,
+      "history": {
+        "D": "bf6a4a33d5686e99cbfd83e9df879dfc1db3b905ffc7fd643facb5a7720f23ee",
+        "B": "fe05738e1b48bf0592ccc5f57708f6f0ddca1204e77944adc9a68ac7e57f6942"
+      },
+      "future": {
+        "D": "723c065461cd6dbca838d9ac351033c11817d4c240fb8b3c9493cf9456d5c84c",
+        "B": "3530fc3fd367c60565295bd4d4ff622f37dee86959498b45debcdf02a41276b5"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 40,
+      "seed": 28122027,
+      "history": {
+        "D": "8c9c1ea77929e764c923af5e97659ac47a4f413c301bad7a4e0f02abc98ab5e2",
+        "B": "d3193bd2fe1042e4f1c218182d55691f375b1afbbf977ad750c6c2b64b9e8a87"
+      },
+      "future": {
+        "D": "fbed7fbd8a1db91eae85ff9aa0f6849635d79579ff5dfed8acd0f6b7c0c2eb6e",
+        "B": "de212173736a98ea00e0fb79ec8397a3d4e01a8f4741d60ca1a5517574f0eaec"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 41,
+      "seed": 28122027,
+      "history": {
+        "D": "07774817c45d0022fd3ebdd8845f721b0d220012f3b0e2edab0d1bffd70232de",
+        "B": "e60cf6a31b71bd4fd0d34021a285e2e5987528495f77c80aa4fbc96756b67e6a"
+      },
+      "future": {
+        "D": "ff4feb7e3ac00dfb2c6c7cdc991e940c4700376683de2eff5d0e796b22c7c1fb",
+        "B": "78fb61a00d108aacfffa5f7f882fe52db94cd353be35d16904a6856bae5d514d"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 42,
+      "seed": 28122027,
+      "history": {
+        "D": "448f788996256ef7415208c70494c9c803396459d10a7d149870261b197d692c",
+        "B": "32ca1325dee115588963bad31d6c528746c5e33c015506e6df3d9639e85b8c29"
+      },
+      "future": {
+        "D": "747d0959ef89b99f3b8e00b618a0ac1aded71370712a95ff0bba853897861c7a",
+        "B": "b2e4e0a9fc7ebb16f26ea6ff39b0c22fb6f087101354f926bf5f2c624eac0c84"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 43,
+      "seed": 28122027,
+      "history": {
+        "D": "5d9d6d98276f6f3e9fa172898303801cff33109e228fdf8747f0e069372d8c5c",
+        "B": "5a0d3643cd22b2ee3f52f8bcf197cd920e7cdeb4b8565a17b6f8663afab596af"
+      },
+      "future": {
+        "D": "d6e121f913f0bd8feb4128d42f9f3ef98119ba226875721cc1250c9dd2884b9e",
+        "B": "0b975cf59d6d8f94ed854510317d68c7300c8b373c292fbb9143fbfd938be87e"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 44,
+      "seed": 28122027,
+      "history": {
+        "D": "f2a3c4a900f679a9e24b02733c2d016ec1c01b975e4338b87689716e069135b2",
+        "B": "bb8114d4fc4bf2383afbc07fa8e5f12f9290073e41b63372840e6099f06158b1"
+      },
+      "future": {
+        "D": "85f038f164c5e7c10d88eeb9e9b4dcfc56d19354bc2cdfc9ddb03746f3a5a8c6",
+        "B": "4ab71f5f9a3ac2ee458b32e94dd82c9b8175f2ace8f537a078c6be165ac86725"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 45,
+      "seed": 28122027,
+      "history": {
+        "D": "e64dd0586d793bb65b5893970c1e2babe70abd0c95df77c851513f65fc96979c",
+        "B": "29f60c8fb0634ea3efd49a73c7c8c722930fc50c33ecbd5eb2cda86c513c726a"
+      },
+      "future": {
+        "D": "f0c6338db1b5bbced146c52fc6a62baa84e39818c283e93d0ea76570e23e0ad0",
+        "B": "70fa3991e05ef6e53dab48763fbf2981cd5e836c5d4f63cd7c2e33bf6d52a63c"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 46,
+      "seed": 28122027,
+      "history": {
+        "D": "49c7c1a901d2d4b49cb030084227e7eee30602e4e9b221fec8e51cc6a702371e",
+        "B": "bdddc423f244dabe6b0d37aeac487b44f8eb769dcc9b6d5ae4da0689f22f64c0"
+      },
+      "future": {
+        "D": "bd4abbaeaaf7374432b4065c5d6d5cd9d5bf1b298c20b14ce1612ae06af29313",
+        "B": "b2568ccd1419df97e247cc5584af84d7e63957581150032c9222a255c9d04662"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 47,
+      "seed": 28122027,
+      "history": {
+        "D": "5aa74a197cf5f561bb23ecdc418ebf3809015e9ed5cf4ab205cb5369295ac468",
+        "B": "b0cba68df6ad3be76fcd45516b6c580bfa719f467fbdea5df5f6aaa78f412b6f"
+      },
+      "future": {
+        "D": "91c1cc1c75400ba1cc408f37dd1c14e2abf5eeac05bcd1374f502215688ca74a",
+        "B": "4dfe4ef55fa979316ec6d2598ac7e29d319c747b494363d7cd0f181d69ab1ba5"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 48,
+      "seed": 28122027,
+      "history": {
+        "D": "fd9e0ca1151a655def8d8fb100b2d80b36195fa319053034d67cfe5f967cd06b",
+        "B": "00fe6e33bfd3ae5806604bd16e351cbe259370a9a1cb030b95368538fc4dfb95"
+      },
+      "future": {
+        "D": "c5efaa83b0968ac046e0413e9e71373eab4de502ec1b1595c5fb1b6d3b0d9580",
+        "B": "dc8537ea7626f10eed857a08a24d89673d85b6e5f19d194242d8695df3e0973d"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 49,
+      "seed": 28122027,
+      "history": {
+        "D": "7837dc30f97aa21fc531bf1013575f2313e6d28ea73a176b3a7ecff5818d63d2",
+        "B": "1a5afb2e5b7eaa8f9f36014e72c65197aa8293e8cc10e0f189fe818cf850ba57"
+      },
+      "future": {
+        "D": "17e709d7cb4d1bb619cc6da516f3624466bcd71b4378d1869a0abbecd2c530d0",
+        "B": "ac034fcad9c9884dd620fc7a881d79bf6755bef9363f51580f70f4b06c7c826f"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 50,
+      "seed": 28122027,
+      "history": {
+        "D": "2faaf07020f71ef40f2afd8f3b072db609473d1a97b4694e7e0b4d5c106dddbb",
+        "B": "914c65833bd181dca858c5f2090470677447b4e9a84f118375f3882cd47e4345"
+      },
+      "future": {
+        "D": "a0971aa75e4db0373201fec9a81a7e3b99efa92bd880d4e207832ea7592e582e",
+        "B": "d210f0136f3511780bc56ea5404bba76a9a402abec662bf5aee4e79e9b9f000a"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 51,
+      "seed": 28122027,
+      "history": {
+        "D": "a3a8424de4500f178d4da070b92ada4c95668e521317e1a82acc5fe4289aa3a9",
+        "B": "3d1ab22d5b0c82c3c4b8d24ba163c91718b2719a75c9042cae105a9392f453e1"
+      },
+      "future": {
+        "D": "53095ddc632c1d867092a96c5b38f32bbde67dfffad07d6133365a822b667d51",
+        "B": "b5ea0c3659ec997f0474e8c7b10dc47097c92827d463023d901c7b0ca5e92e45"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 52,
+      "seed": 28122027,
+      "history": {
+        "D": "d4ec6948f156c19d56dd1c9b49fc5fecf0c4603fc2cb1ecdd44ae87aea2dcb88",
+        "B": "b7b0364ae0e560c16dce1d81fe342687bbd74e898747820a95e3833f1325ab75"
+      },
+      "future": {
+        "D": "2f69125a1515d50ce1980ab9a3302aad64733948b8c95a6278ee116a6af6a8d9",
+        "B": "4ad25d5ffd76d9911da3819b72e501553661ada1e282aef09eb20c9c8a4ac125"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 53,
+      "seed": 28122027,
+      "history": {
+        "D": "514b359e19a659f0fb76cb2fed4e3431d51d05235cec63a366e0d3a8b2a00444",
+        "B": "a1119a2a36e87cb854a865779c9b1bf051d8f71e0121f9028172cc9a89de4d97"
+      },
+      "future": {
+        "D": "eaeef1411fc4754757a1939f192629d8ac1cfee936c45664c892926ec1eac01b",
+        "B": "cdc35369188ed6774a04df442d86aff0ca3eb488ad5347ce41eea64bbd57aecb"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 54,
+      "seed": 28122027,
+      "history": {
+        "D": "0a63c95223bdba69d4e8c741e48736cf308ef0c55f6671a7aab37824af7b7f22",
+        "B": "54e392c6df556cc8bd787ea145a4ebcb50bc1cb5ed2147ba714130c64ec1c8cb"
+      },
+      "future": {
+        "D": "62ad2e4963b0f30d204af4cd2561220546df2e42bf12b0685345eff8c1136d55",
+        "B": "b96ca26bd34f07f405cfb873f05be971a4acd3a3df1ed1c56fb245daa356d83b"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 55,
+      "seed": 28122027,
+      "history": {
+        "D": "83aad9b42ea8ae86da2306c2c4c21a748bbe534f83067bc95a1a961ec2f55a89",
+        "B": "b85fd1e4b921c3c1bf2ef7f367f26951bcb562db46ae95479a50652d8a461bd7"
+      },
+      "future": {
+        "D": "3e383297998052ea6a31bc60d5a0f8fe0ad14a31e9365e8fafaf28abc517bd77",
+        "B": "58ce40688bf78bc94460408e153034660d376664938f06db233edde364cb78b5"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 56,
+      "seed": 28122027,
+      "history": {
+        "D": "68de5d81fa22f0c51f340c9b594c24cb1f42e3f78d5b7bf4b4c8c05f7da5cf42",
+        "B": "0b9710a482fad5e1e2faf6554caa600ecfa6d823a2d42f51e6984acbb42ff3f9"
+      },
+      "future": {
+        "D": "5aa63f41667f258d54d47f50d6effc90c9da3eaafdd7335c4a4380da05c044a2",
+        "B": "63f62aacc92993d19436698aaaf299f9d1747a4700a4e6df768c4e2e3fc5e99a"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 57,
+      "seed": 28122027,
+      "history": {
+        "D": "db34fcca49ee71ebdef1a13f38abffecd5252c590a5f9a0a1c94e14d629b28d8",
+        "B": "8ccc21afccd259141ba70a3d3ce7f358f7d8d418b1d35741b1a724bf4ea45b50"
+      },
+      "future": {
+        "D": "6480ffe7ee0c584157e6e443ee517274d8cfb1ca07b99bc99ace2d306e35e01b",
+        "B": "c652fb4a2a5e3588a89495923b44211677e38bea812fe956b8e9a3056884870e"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 58,
+      "seed": 28122027,
+      "history": {
+        "D": "8748b3147669480971697ede0545cbed3282c45632d6be122b49ece0dacfa3b7",
+        "B": "ac654c3cf3b0dc99d34f4fb1fdeba71956d024d144c9048397b28ba39bde4bf0"
+      },
+      "future": {
+        "D": "ad0014913fa1d07cc6048560f5516dce88de034b46e5b545c041055a19569f81",
+        "B": "b2526a6b2266392fa53505cbea930b624063746b4b8f8aaa2e1605215f6c3592"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 59,
+      "seed": 28122027,
+      "history": {
+        "D": "03d18e31ce4096bebb22ed7292785fa54cc4261c8f0f823b1c22a4814ddb4b81",
+        "B": "5e40f4cea8f7c54be6a34d05224f2043a5ab9cddfad2ad7225e4aa735118bd83"
+      },
+      "future": {
+        "D": "32ccd5728170e21a0e4867f02330c9959b38c462261bfa96bf54b7a9e11666ca",
+        "B": "f70976aa13934baeaee34217806bb2ae15a78721a3eecc69f967e25412afcaa6"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 60,
+      "seed": 28122027,
+      "history": {
+        "D": "a7d6bcfedaebaa344444c50af48954746062c2206ddefd459e61c29ebea3515e",
+        "B": "a1f420e7a29820b724e0d3b23f701b94b6624f8fb3418e0ccead980b3aa819dd"
+      },
+      "future": {
+        "D": "cb9309791a36701623a0fa2dfcd69ba23debce05025f9c1d1af8436c2dc28916",
+        "B": "19eb29c75cae2ffb07256eaa2dea9fb0ae3d1b50778179c2f1c8b551b58e58e4"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 61,
+      "seed": 28122027,
+      "history": {
+        "D": "cb5faedc65acf65dd6ffd260acfca2277d78932dc791286601749c1c288f5b59",
+        "B": "3ce9ed11e56573f6106de448fc580dbaf9269f6da1ddee4247410ad146928c21"
+      },
+      "future": {
+        "D": "f6abd36bbf948e4ee53c46be5277e6e96ef944f688dff80c7b8f62bdcf8d442b",
+        "B": "1c736f90e6472d124f3f134cd5344e14e0f0e987d28c310f5dbe401f0121e173"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 62,
+      "seed": 28122027,
+      "history": {
+        "D": "3ee598c6011cf5e82ae4097c860189cd080ae960f42f5ce4feb2ea6c47b98af5",
+        "B": "a2eb86b400cf3a97ee63678dc8dee1bc301e74b5a35ae6c580e171bf5bec1ada"
+      },
+      "future": {
+        "D": "526669a0fbea4bf72c67f77e4e5bd301856d530e699fa142ec235e1e33faa239",
+        "B": "ce679df5b8073af9482155a829c010eabd9b2181dc1d8ce218f82fdee1201352"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 63,
+      "seed": 28122027,
+      "history": {
+        "D": "6134b8df950e0a69f3f2b17756ec3dbb86b56c11a2bc504b22f68e469240bc02",
+        "B": "6a5b9e20ebab1b92d2ff78dc7b34233d58e7259db9d3d000c02e5f94eb447ff4"
+      },
+      "future": {
+        "D": "e658067e07ab15526d2ea771c99e99789703825fda645fae2e792c1414811312",
+        "B": "10de32b4a462a44680cf8cc2123cc6bd43f83c98d3b657492b01705e13e2af30"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 64,
+      "seed": 28122027,
+      "history": {
+        "D": "e56f38391eb0a078a6d9c57fe2df46336c9714eab2a97f3e0ceec625dc4738b2",
+        "B": "421b3e8ee4aaca7314dc9da8f443c10ab06817c6de4ffc3edd81160d7fc7391f"
+      },
+      "future": {
+        "D": "1ba195a888e80b185ff07d15d9a2a8f03a075ad3abb036fa7be4f4e140a32e8f",
+        "B": "43dcb0bb040fc9cfa568ac1152290300b0073ea919c52e3894467ed42bf92ecc"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 65,
+      "seed": 28122027,
+      "history": {
+        "D": "0a65347acf17e62000756d933b9e918a48efcf851738e13e2f450d98f32eb471",
+        "B": "de86282f8c18a5c9bc0f3c0dd87eccf4c076dc86dabd416523f39725fd56b834"
+      },
+      "future": {
+        "D": "78c89bfc2b83b05c199b1cbc339f5a9129c5d9d549985c2c03ab1ab1e10d7ab3",
+        "B": "e7d85c15fbbc5851ea3efc9079a8d53679c718338b3efa20bf3ef75f209608ef"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 66,
+      "seed": 28122027,
+      "history": {
+        "D": "547d70f2a92c18ad52d4f394164c446a82c1f8bded7775985faca6fedb8c1741",
+        "B": "13c76d069f7553f441177c40b34530fb423967fdb5adb0bab51dd0d69c3af208"
+      },
+      "future": {
+        "D": "4c4951dade27f5ad11c9159873f5297b1f9f73c54785c998054f0cd16265ec67",
+        "B": "492d8aefe2d1a2c7dc96a528212e3d6b7d1ee339314beea5833a9652f29429da"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 67,
+      "seed": 28122027,
+      "history": {
+        "D": "9891637b4f081529105a9fed9a16bf5574dcbcb13348ad3c866d2fd6133fe111",
+        "B": "aded922aa7bd32b1d7b667ff44c1eb9be09b6eda8f4a431af81a363e27816b80"
+      },
+      "future": {
+        "D": "55cac8552c8d2a111ac9c629bdbb070150780f1c35ae497aa1580caf1eb73e43",
+        "B": "8b573a01024e90f903d784b9c1731950a1ca9950eebc9558230bcb1b7315c307"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 68,
+      "seed": 28122027,
+      "history": {
+        "D": "e7f605d290f92fd2361d96d5e259f87fa0689b80ca42520bb574cdf9d2779a2c",
+        "B": "fee10ac622d8176075d03d32cd06ea81473c819aa840d87f6258c9a811da242e"
+      },
+      "future": {
+        "D": "3f20e729eb12acd680f63c5a711b64aaa1c89fc4ddc09fe9403e186350dca7da",
+        "B": "fb29e070f0f27762c1ec7cf65b9318e82b167c3686274fcff4fbb5ec43269bfb"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 69,
+      "seed": 28122027,
+      "history": {
+        "D": "faac4d60f397528e2450b9100238b2b8ad0533c17017a94c06808e890506ac15",
+        "B": "e75f0119c8f6f0ca686e9bc5a4e9a4aa641857076decc83d0f4a179e41a0e4f0"
+      },
+      "future": {
+        "D": "d8e0975941fe84747b30a5307edde94013c717b2234fe5536b73f03abea5bebd",
+        "B": "5b175a578ff77c7d49be5cae2091a388de023463fc02b420557e91bf8dbbc4bb"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 70,
+      "seed": 28122027,
+      "history": {
+        "D": "1586a4bf6fd4d556231603ccde8bec3784864897f83695c40077253e09c91c3b",
+        "B": "b49486dc7e07667a67a2cc207e7dd0726b4e7391f1c5a4c6ff0c67defd984761"
+      },
+      "future": {
+        "D": "f2b50ce4cd813750ff987a507a43fb70da27338e4be5887daad44eaaf61f1bbf",
+        "B": "9af2212e2a5466c4a8b5b12db2978631afe7b544f56fb162b3c6c721b4cfaf7b"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 71,
+      "seed": 28122027,
+      "history": {
+        "D": "d90660943777afae19f7b7326fa514bef5ad38e7833e13424b2f7d2f794a4530",
+        "B": "0cadd252be7df12b70a1d7bddb7040b676459c7e7a4f9a2c72336b7c650d8d77"
+      },
+      "future": {
+        "D": "84bf20d99860d54c1c6ef4d0aafce22cdd74808cc2b5e92df0049f687db898f0",
+        "B": "ded638fe840cb2940faafd131915645c512f45af13952e8ab2571317f11c5ec3"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 72,
+      "seed": 28122027,
+      "history": {
+        "D": "cdad3230c764f9fd7fe9da183c213a52244739fdc54e74693e897c81a004898e",
+        "B": "5e015112841573978dee8c5662334369ef956fc9c5d8ec861465bfd898974e85"
+      },
+      "future": {
+        "D": "8ea5ce76052839019c07a8d71ce2afda105aa64d791603ea21276070f616f9a2",
+        "B": "e70cb39af1c06ed56fd16deddf33711b55683085382d7644a09cd3270a72fff1"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 73,
+      "seed": 28122027,
+      "history": {
+        "D": "bc9885a41aa58f1d09c5085fbee14c1199ff017aa4dada9aacdb47a58826bc91",
+        "B": "cfdb74d990a7d46b4acbe695c314f5a7b714b23d5786f5b90021b4883702413e"
+      },
+      "future": {
+        "D": "a5195efece584c0911140c06120603550308b0fe39d265b9e3691924bc0359a3",
+        "B": "34e4e046e5b39f120a5bd78e3a81d8bcbf63af850457c79a25f832f7ec27e72a"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 74,
+      "seed": 28122027,
+      "history": {
+        "D": "33fd69d1ff56f276ca6fdd231fc57568d44c1dedd9cc116797f5245c2e101c37",
+        "B": "3050a750193b4de76af43592be58a6631a4c2a5c3accd0ec31f5f352cbc4ac8d"
+      },
+      "future": {
+        "D": "6ef85b4f57476b8712d682d5f6d1a9bddb7493e009f369f849d6572be8bbb28e",
+        "B": "7c21488ac15db2421d8b1cc1d3e76207bc7cc2687261528f565d8c7bad23a605"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 75,
+      "seed": 28122027,
+      "history": {
+        "D": "2d3ded4756e8f0fc28062da8a56f8d6db5afc34380d8b40d0806f55a5e80f9d1",
+        "B": "ccfde3a29fd7819e0aa71075d95905ffb083d3b7899d3e64838a178d5633077f"
+      },
+      "future": {
+        "D": "da13aaf4341889b3030b976ee7574fa474892c36f5220010687742f4dd56a10d",
+        "B": "04b1e6c6e6b738ebc1c12e77836ec02874883adaf1d53d047a2b1f95af1ec1de"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 76,
+      "seed": 28122027,
+      "history": {
+        "D": "b521a625b5f22eb5955db1ce417f18a983bfc8f6b43d49bb172cf548297d6cfe",
+        "B": "5e1f5dae94d4601aed3fb89e10fd5eda8c65235f7926e53c28bbd90a71b75963"
+      },
+      "future": {
+        "D": "3137f450a2f6ebee922e54cf82a851b80089b8695ae68759c01335930f24599d",
+        "B": "905d96f1394872177cf80bac83b6e2dd7a78b2a83a7b54c7f985fe5ab7e785c6"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 77,
+      "seed": 28122027,
+      "history": {
+        "D": "a93f1103b9fb71e298cb2ecf075741fa8360a29e711eae72a535175007860356",
+        "B": "3b06545303a1bc223840000cbf700316f4967e723ac5fa292949707c680f0127"
+      },
+      "future": {
+        "D": "e0d23c360a97bf0fedf3f5958d8f9b6a8acf2cbc523c73943d727f82f29ea86b",
+        "B": "478430705fc66f7c84630618f1882e18eff9e627630757fd67203b1760017396"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 78,
+      "seed": 28122027,
+      "history": {
+        "D": "177049765868fd1a8648be0b596618a4509b922c81e73bc0b79bbf3912eb4f1c",
+        "B": "1f660d728dc790025f1fc5a71b23832ceda5fc975f393394a946770cc6bcb8c1"
+      },
+      "future": {
+        "D": "dd022de548aa2f2c02c25364d2db01f5105876634fd7b808f7d9685b58086e0c",
+        "B": "ff03c8327d70cea834d534430b5c3e3d7b6ab34ece5cb4a88c213835f99ef108"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 79,
+      "seed": 28122027,
+      "history": {
+        "D": "b3f0e21b23f62991f160c8a4be1f54b727ccedfca22c02772da407ce3a18e30b",
+        "B": "b9d3667463dff41f847be32fcb4c6f9e8bbeb0bebc91d69bb8ecc7f697bbda78"
+      },
+      "future": {
+        "D": "d74caa90b8d59ebfba4986753ea968320fd328b0b2f85e87b0578b584cd03e5d",
+        "B": "dc75f082fabe16867d8bf754083fa5d95ea992e9251153f701d3bd9c4713f404"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 80,
+      "seed": 28122027,
+      "history": {
+        "D": "68455168132e5e895faeea002f94c9458ac23fdba3ae87efd61d08b5c82e7068",
+        "B": "a9c3dfc202c72069e9d78a829516764d6c42e985718a6418db8cb24b50c66a60"
+      },
+      "future": {
+        "D": "3a66dfbd9285f83684cd0f33a00e0aa64db2c95ea02239234f1bf2b08310cddf",
+        "B": "3f1d102e1f5e5c7ff906ccf62f75918c06827f28deb6836580d0c537c353812d"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 81,
+      "seed": 28122027,
+      "history": {
+        "D": "ae6e65fdb9afaa22da24cecfabbaee194a3ebdc8ffe4abf7db35f663012c484f",
+        "B": "e73c68d0ad4d078b1b882db4618a59651dc9bd1415d19bdd6d28155dba763e28"
+      },
+      "future": {
+        "D": "03418e42d6cc4b6d8865ea6bdec19be0cef94a43ba069deb8373308ff5db2950",
+        "B": "eb97e0d093b6276561492575fbea644018090ee2ab3b00852898c80d4885d3a5"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 82,
+      "seed": 28122027,
+      "history": {
+        "D": "dc999d5d948077d7c960e256b5ac4defd92e4eb8df21ffc774240d9f74f7e3e1",
+        "B": "c0cbf72ddfe7fc2003fbb6a620a7efa3b68640d24ae1961810c294a15a52610e"
+      },
+      "future": {
+        "D": "5ec7ee3377626dc1e8d66551e225f7ed87218fc3bb0d915b6aeea6ee825a9dc4",
+        "B": "4bde9284b4166f49d1313c0fe6461ab68b66be748ec7160a43344a8329bd130f"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 83,
+      "seed": 28122027,
+      "history": {
+        "D": "2350cd342473d1dd1d872a13b0e683afb345dab4bc55fac6b9f9590131bb8ec3",
+        "B": "64cd390148ef63050632188ee48f810395f83f8520347a28aa41fca157f0e167"
+      },
+      "future": {
+        "D": "bd52652f4976b955fc88bc9fe54088f2ab4124eb0764e3a7a76ea7eeb8405cdb",
+        "B": "5117b4e1c4ccaa13ccf4014d80d345fc75b4037c167d3b77599a0addd905df71"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 84,
+      "seed": 28122027,
+      "history": {
+        "D": "c225be95295dd52cb3a8ce9507e76d35395d9acb703b9b0e7ba3180b878ba40b",
+        "B": "d45d62cec2cd5454287b890429d70caba141db8a29d305701dd1a9361ab4da5a"
+      },
+      "future": {
+        "D": "3f3d53e5552d2176c7ab84e89d82c9dd66697ee481afe8df1ecc3f7ac133a588",
+        "B": "4aa2745842ed259bdcf5573f436a3f2b88d4294e4acbc3a1f7fbc8befbe14c23"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 85,
+      "seed": 28122027,
+      "history": {
+        "D": "7bb5d754a25d0ce7d1aeecded3592cb7cd151a8502eeab6f618d1468e9be32a4",
+        "B": "96ce5204f9df535d6c42b04553ae3607827178f0b4b9713b660cc22ab2dec2b1"
+      },
+      "future": {
+        "D": "4795a0a9e4b093177a4f2d8aae43af402ed4aa1973282a56487eb567e6c3c198",
+        "B": "150bbfc181e082ac5f5a8b3c419a6a4f6329f931268b9cd71e532754b446a746"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 86,
+      "seed": 28122027,
+      "history": {
+        "D": "61e05e7084d291b01d5ccbef0fd7890ee1a47ff3c20a9ba0dd39bf4ba1262da2",
+        "B": "ac6aade9cf17155fd16c3e61e5550ea64c74ec231641401d840486f61d27b735"
+      },
+      "future": {
+        "D": "69e89ce970612b2da9ab7089ac10001d1fbd0583412090776759ceca3175e0ab",
+        "B": "43d9513710d167f452d4e34e0aab5d6f7c43f7831109034f21cea70e96290908"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 87,
+      "seed": 28122027,
+      "history": {
+        "D": "ba2a2598f0bcc57efb3d2516ff20540b786194bf66fe739c9f7f018381a06f4f",
+        "B": "b6b34ced571a5b020bef472e62e6096cef2fc47b4ba07a2f4ab808f52368531d"
+      },
+      "future": {
+        "D": "4c60013cb27d3bc702bf25f31cde9c7a173e4324b684daf5b67b9be1962e2d03",
+        "B": "49784d84d66960288857d7a87c53dccf56a98af8e59a29aa672eea3d8190fe2d"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 88,
+      "seed": 28122027,
+      "history": {
+        "D": "17f7ac51e0454901ef89d27f04495423622662d5fbae31b2b302cda5b2c24220",
+        "B": "7f5591c50550228d738c12a8866140a23fdc2f9d8b91a324801cd4d8cf53e2f2"
+      },
+      "future": {
+        "D": "f79ac15b053eb1d312bd64861aab080ca770e75c8dbbf7a1f8a5b06a66770d18",
+        "B": "394cec132bfcc54bd5bff9c21d5bedda8a09001fb3066cca0cd189b88dd2b6be"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 89,
+      "seed": 28122027,
+      "history": {
+        "D": "aecce0b4ab096df8f406a4a8672884391c28ad656d5c8b0451ddd6ff5f07f23e",
+        "B": "98e861a2d43838fca36cebdad843c0679dfd806623ed1d791816cfb80142e68b"
+      },
+      "future": {
+        "D": "d4ae26fd201dfe0a83b0f0e7f5b3020d4f7509a8a304392fdcbb1b69b610bd21",
+        "B": "41a4b94248aef9eca5584250a8c26091a60444738a01e6d2e79fcf3a434abe81"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 90,
+      "seed": 28122027,
+      "history": {
+        "D": "50136333a1070090d8cd9e30a443aaea5cdabc98f1cbd301e62e0b1ebc3a7c1d",
+        "B": "b5c4bb0624992c50b72ab551aea1f2dcde1da6ed8d73f739a3289cf804c07363"
+      },
+      "future": {
+        "D": "e7087e54e1459457e65386693d23bbe10615f8c14f8cf2039c7a686b0e541ee5",
+        "B": "14eaec08dfadd03bcae14e9f646d30464ae4b1579b32e1eb3394d598fc7e2ca9"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 91,
+      "seed": 28122027,
+      "history": {
+        "D": "b43f27c74b6f269125f4905f488b690626dcff06d16fdb26cb285526af589005",
+        "B": "db4bddd47c53d69d1bbb6f453690c8c46b238200f56aed440e263231e5dab124"
+      },
+      "future": {
+        "D": "24b5f2a79d7250d6e3d8f2b89c50ab991ce20e6a5403fce9f8f906df35265e01",
+        "B": "7abfe5ff45deee9ef3f46e9211f8f7400e934e735f307db6faf09082c3627e12"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 92,
+      "seed": 28122027,
+      "history": {
+        "D": "3537707ac136012c7fefc1aaa81a7d35262108c391db74d2b123f97a99d2810d",
+        "B": "d0d5c9bfe9c0f186357614cbbbc267b6cb688ab51279360ba6a46f48ce842346"
+      },
+      "future": {
+        "D": "a6fb083c2a1e9928e31d8022febe001079f00605811c1feee898bb95dac31693",
+        "B": "bda758ca4d552c55d5f0d606617b94b2ff7e381d40e99078465dfd448b516460"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 93,
+      "seed": 28122027,
+      "history": {
+        "D": "f37f19d9d4e4433fdeee61737b0c853a5de23de3e646d70e136d98617cb7d18c",
+        "B": "3af06bc4a34557b18ce092293fc04da5e20919c9fbeb0f60646727c0029c920a"
+      },
+      "future": {
+        "D": "a94634aac23b23a58f3767584ddc69edcdf2bf022e49f837063118d6017ced56",
+        "B": "bf2832400f3a728b47f0f60b8ddf377f501b1259c8a56b5e5381c08a8243fade"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 94,
+      "seed": 28122027,
+      "history": {
+        "D": "e651a90166681106e12bd2c53488931183dcd3ba6c56e992144bf9b9675dd7d3",
+        "B": "cc25f2762ee2a8f44940178d0dab52bd905fc629f69cf2ebbd3f2e9d975e9529"
+      },
+      "future": {
+        "D": "058117e534d68420cf8ab44a6f6fe46bb0dd1ecfef5c76469867eae09f08d452",
+        "B": "6ca8a5966e85abbee71505a8a7f4b9f3d022fb985822dec7614d3b8759ac8a0a"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 95,
+      "seed": 28122027,
+      "history": {
+        "D": "7991b33f11a040cc1b2e96d05121432286052066fc10418932b5e2e65c4468cc",
+        "B": "7d677383aef174daebc06b07211b409325fd4aa0f98320f8052c113e0cb3fb1f"
+      },
+      "future": {
+        "D": "6a5989538fd308d7388ae2de5e5a2bb0a5ee956d1d2e03ecc76400982ef8e9f4",
+        "B": "f3b2335e35740c545fe4556af70828fc32086d44938e8562fd2979958c8e79b5"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 96,
+      "seed": 28122027,
+      "history": {
+        "D": "5443add0f2246783cf1af5b5453917db6ffdd1ef279e528389793bc3014efc00",
+        "B": "d9a25cd209ef695c463329783c0d6cd5a6bf67cd99a6026a51113cbb5b015672"
+      },
+      "future": {
+        "D": "42469949cb76c36c3880c51d6c4d02b048653cc460540eae5cd31c3f6ff53b05",
+        "B": "6eb15a2a3f9150cdca0dd21a70580b6582fc66092a92806662152bbf013adabf"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 97,
+      "seed": 28122027,
+      "history": {
+        "D": "66348098845c902ba72aaeb59bcf640bf85cd39e867c14a8e8a5719a79951eb2",
+        "B": "a1fef7f48ac42ab287143abd972b708cad95aa0610c9a9c32b76e652d7af7fe3"
+      },
+      "future": {
+        "D": "bb43fb07cdf2ca668441d44629916d550b69d09e3fc57681af818950c6d61a59",
+        "B": "bf1ff42a9116a1d56643dcacc214c021f161fb31537ca1fff878f5670a079eb4"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 98,
+      "seed": 28122027,
+      "history": {
+        "D": "a6178531e590205681c074772f76e2776a2c6f3c053a42207f7de1f170c36fc9",
+        "B": "11e4381366637f15fdd71dedc7fac6c571774c92fd51f7da7331d1b1df04c766"
+      },
+      "future": {
+        "D": "4099328f5c453669a0330f87776e0cce5ad22c382c92bd40a6452bc08d966338",
+        "B": "b35df7a021020b7b63ab36c97e3419fa4ba56fb2ce91a6767cee056db3d428bc"
+      }
+    },
+    {
+      "scenario": "smooth",
+      "rep": 99,
+      "seed": 28122027,
+      "history": {
+        "D": "3db3c9e23c323e79235962887755a018434c030d2c0d89a2687f0cf39da0f468",
+        "B": "60b446152fe93efbac9440c284dd779494fe9a3133459550f291ab83078fe67d"
+      },
+      "future": {
+        "D": "23cf9731a080d9238cad3be4bc3efbd23299ef9f7bd69f0a1a59e8ed7aad6cb6",
+        "B": "3e28b310f5038d282248585ace52c25bbe36f776ec59ab106a25860a4d24b09b"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 0,
+      "seed": 28122027,
+      "history": {
+        "D": "28c199f6fa5dd60f38b8b17f94416ddd2ba1eedeb88e2279ec3fd1755052ffec",
+        "B": "a7104f39b6bd8b8583295d9e97b540b182cab048aaa4019613fd4d4b561a2255"
+      },
+      "future": {
+        "D": "87c9454f1dc922a77ed5c74999ecb843c690a7b674cbd504c46770d30e999e65",
+        "B": "1c33bb32f2b04df9e7a1099c8f6c62b5ad7f6e2ec4d8f1e49d1c1e032aad5b87"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 1,
+      "seed": 28122027,
+      "history": {
+        "D": "2542dbe93cf21e98b8329efafeacc432ed99e2e19d641a68b6061108619b1f0e",
+        "B": "c365bfc3a0781c6b9708d68f7bde051239bdcb2edda7e8b1aa5775b5de185571"
+      },
+      "future": {
+        "D": "9256a6103987243ef3bdaf7db672c3cd5d37d7160b5f1a9c5f34516bb2936b3f",
+        "B": "aa484ab44e453dc6fb099b1866d56f662ca988240b88bb84b2c195b034d01f87"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 2,
+      "seed": 28122027,
+      "history": {
+        "D": "fdc50143c9fc06331352e23c615d4cdeb092f58634a7821c71e3ea0bcd9163c4",
+        "B": "8231ed5b24c881b65ca0bed44aa7839e0dcbe5059909190fb2a5233c148e5688"
+      },
+      "future": {
+        "D": "0be037027fae75247c1fecd3785aa1d3fa0171619fa5a2dae1f2281868f720c9",
+        "B": "7dac099276fae82431aef226ec971909339d418cfe1fc374c5728f20ba86ebf6"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 3,
+      "seed": 28122027,
+      "history": {
+        "D": "b4b6e17ab6bfcf4713925bd45259a777c04fc43220cfccacdb926e3bb11f9a65",
+        "B": "87d448d962a763d8b4a2fc7740a5756127ee235550fea776313eb749a0459d02"
+      },
+      "future": {
+        "D": "36d010311782ab3c6ee2da5163bc77256fd1f68dc699a27e93db1c66d1b76024",
+        "B": "f552fe5f10c0fe2729cbc6462928fa821b36883dda349a076065667c18aeb671"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 4,
+      "seed": 28122027,
+      "history": {
+        "D": "135f6cc3d1a0737c53dba2e82ff64f1c0a1d5e1f9595461013413724367f7210",
+        "B": "49fded06738651cb64575386a475ed3eed7de43c24af17820485c200502216ab"
+      },
+      "future": {
+        "D": "17c728f37a7f31d72df89afd02911fd103a2487347e4f9b6572ca81040910923",
+        "B": "1c451be821baa0c60b8e3b5c8733474c5e85697a95a7474dfb9e93bf9403e41c"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 5,
+      "seed": 28122027,
+      "history": {
+        "D": "5d5603906069b92fe34cfce761c20fd6fdbbcd85afc192f3542f21754edb1883",
+        "B": "869a41fffe10ef36e769595408327785b6c102c9992587a4050c13d15ec08f79"
+      },
+      "future": {
+        "D": "31ba32ed84a41015ec255ecd15f28530cf18b5cdc787eae92e7abe88ea44ebd4",
+        "B": "e04db756f52bb0f3e6fbd9b905b3de78811e2153dc8f6c3d9e8d5c70cc77c791"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 6,
+      "seed": 28122027,
+      "history": {
+        "D": "7d2deed72983053829e97b1195ff2f6b1e84a2bce9b46eead98650c0ccde0edc",
+        "B": "6ca84dedf3f98ebee593e54f270f9d87e610306d54b773f8b6f59f0c9a0785bb"
+      },
+      "future": {
+        "D": "0ea7c8ea3f7ef088cede1ae3aba964df16c724ff69bb8e66eeac8011e0849ace",
+        "B": "a9a294b0779ca4faf0d2adee6a719b377ef88077a9db432ddebd80a1001f980c"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 7,
+      "seed": 28122027,
+      "history": {
+        "D": "bce2f0b6eaf9c4c4aa6f7e6aebe1609d9a179b90fdb2aecc5058a26afc8e745f",
+        "B": "239eeb4d308c86ddd2b87df92af901fd5f7b2f17b4bf58a5960314aa262e3633"
+      },
+      "future": {
+        "D": "96902302442220d8b8647b1f493b5e1b701c55baae7fbabafd1c02c2a3a55605",
+        "B": "7f46b6e5f4650d0d6864cb60b5b3ce10a2b995379f335acc3d47dee9c669e642"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 8,
+      "seed": 28122027,
+      "history": {
+        "D": "c5e59efacdc69943b9189724c5b9ddf809cb74372811733084f92fa1c99d1215",
+        "B": "7b18b81fd766e9f0034fb9964a5237c79f30717b9a99cce54d85732266e0f2a4"
+      },
+      "future": {
+        "D": "a5f805c6b9b7724df45f4c3926e1f955d36a096e603a3823be2d32a8a983028c",
+        "B": "3dd7c8a5377af1d2d8403e16b81a891ad0fd67d659c8e6581db3cec65111c21f"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 9,
+      "seed": 28122027,
+      "history": {
+        "D": "2b3cdaa848a917a0743094eb32f0875123080808b5ce8197e181c95f516333e0",
+        "B": "abff903ac40cdc3d90494c3ed8e39f982267f2b53e7e3d0b940a245eaafe6fc3"
+      },
+      "future": {
+        "D": "c416c75d9641c20f805841a375e016ef777932a0246c9f0ce6f9a5c0c024ffec",
+        "B": "335e97d0667a77372d8d59037aa6309a08b1542b28e624b007446ff844dc3dae"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 10,
+      "seed": 28122027,
+      "history": {
+        "D": "93c86dc635b11033300a0c81ac3ba65cd2253e7483e203798ddaf50bdf17fbb8",
+        "B": "4ef062af1c67d579284467a55c9e612ce4dfd9da7a6f54a34e2205432f0c6834"
+      },
+      "future": {
+        "D": "f9d4df4414d53a70d973b2bdcfa2dedaa04fbbc7edc7a5b0e3499ecf8776fe22",
+        "B": "b40388bdbe21e751cc8afd58af1b172cbc7fb8d174cc80eb20a6da97499cacaa"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 11,
+      "seed": 28122027,
+      "history": {
+        "D": "0cf5fd6083bb63885dec3a76b40300e9202604ca60f619cab9f09ec41b635a82",
+        "B": "a6cd6e4d7aa54b3c20817c1a99db42c6799a2af6f1a35e9f90cf88b59d872f9e"
+      },
+      "future": {
+        "D": "4e3b7fe0fe174ab1e57c1e3a97489dbf31c77fbeb17623d366bfff71dd3d0cca",
+        "B": "4b27c0aa55fa614b6c5f9207f06ae9c752644693ad178d89e55cc1b9293c66aa"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 12,
+      "seed": 28122027,
+      "history": {
+        "D": "e04826c58c0b6eb0d027cab6089f9ea1fc474502baaddf2e98f113e573afbe2d",
+        "B": "5317a54762788b1d27d04a231d144871d062768c5347aa31e146f8a210056d38"
+      },
+      "future": {
+        "D": "d52795e9b377e4bfa047d8bb4c7d653b52fb4b2997756c0b4a35ccd880d2b15b",
+        "B": "1621ab4d1c9df44da5ba6b11c01b4774b96ba56cbcab6e04bac51026f052ab58"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 13,
+      "seed": 28122027,
+      "history": {
+        "D": "0cd1aa20e8b0fcd33c839bd1b7035a839caafbc782251d554b446688a6e6ad35",
+        "B": "fefd4a5329b208849ca9dcb8c6e4d3a02f5df7a7419a4d4b40c166e5cc05b72e"
+      },
+      "future": {
+        "D": "f0d205beb7dfca0cf11a6bc4ba22463d5705e04c44786e4332a9b2927506bb6f",
+        "B": "ae0179ea70e2f2247223664e776306fde1630b2944606997e2b64274f57460dd"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 14,
+      "seed": 28122027,
+      "history": {
+        "D": "7a06a9d97e49c5140a88409d96d80ff3124920fcaffe90ab48cce7e910da650f",
+        "B": "caf730fcd6efc066cc781d112481a436062c88b03e8172de55ff21266d9bf473"
+      },
+      "future": {
+        "D": "a485e159e0ffac99cd155dcb52862427c35c2aef2ae30cc2c7d72cac5b97b2dc",
+        "B": "b530f1a479a1c2bc3b8790babb7b57e16649eee60a95b1c031dc310a8083a879"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 15,
+      "seed": 28122027,
+      "history": {
+        "D": "5a1a29c3731fbcc9e864dc68a764fa8505c4a7a1a22f91d526222d6e7b84133b",
+        "B": "522b7fe509e8bd367cef957b520c0d03fa8f9a042b5624c32f1e88bd3cdc2839"
+      },
+      "future": {
+        "D": "7bd6f88c306a57c084c2c77f460748512c17275ec0cba02b94e48a59186a23e9",
+        "B": "0a8c0ebe6da8ae0419f8de50d0c70747fa793b819766fef1e1fbd330d85a6855"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 16,
+      "seed": 28122027,
+      "history": {
+        "D": "bfd5a090bd6c5eba8eb5ec0cb26878f94a70fc908e8c8e88059ef12c1c49318d",
+        "B": "a5a171961c4758b58abef1713546b3fd8c8b324a3b91dab529e1fb410a91c43f"
+      },
+      "future": {
+        "D": "583b538cbad66d5c50b374f4f264b700a10db86fa251ebba12c12eedd5047ea9",
+        "B": "97c12ff28fae68626b8a277554d006ea90b21401f4d87d1c062043bec282b6d3"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 17,
+      "seed": 28122027,
+      "history": {
+        "D": "2ad181a79a9005d9ca22ca6ba3a81933d7c3b09b9a53e42665d1007ff567a5c3",
+        "B": "9312d82b047f3a632a8baee4b4070d850628a5c868513070c78c1e3b5acad50a"
+      },
+      "future": {
+        "D": "1b5a5e872468a41b5588ac542d4c7636782c1f21f866e5d9b81d4ad558f652f0",
+        "B": "94c35f93c6c05097f18ffca19ebf3a6da2a1b2252b8c503d8b4dcb9cf4c18fbc"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 18,
+      "seed": 28122027,
+      "history": {
+        "D": "8498c32e60c732932739c1e2955f4deb90dc23c8e1906e278ed96e9a3f7e20d1",
+        "B": "d70d2792e4887e31596da1c0633580234ca1dc6a17ce7f9ec2153d6ee8539053"
+      },
+      "future": {
+        "D": "c42d663d1464c04e69a39227c57b130386329f6048fcd24f5081d9e680265b0a",
+        "B": "51fcf07f1e531fb7c87b787b84d4fb10a1780008194a618585a76361e510ec74"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 19,
+      "seed": 28122027,
+      "history": {
+        "D": "594459dfeed24017ee50255ceb4889a9f1ca2c9025f8acf2ccc1e94703f91ce1",
+        "B": "f22d8e4a535d0ded8e0c511432d4b20280ceb062c629262fbbf447b7cf0b31c2"
+      },
+      "future": {
+        "D": "48f8658972528e6298688d39e28d42683309fa402d8c9f799e9ea2d7bc7347b3",
+        "B": "75b240bc7478ed140e77fc9f18e720b83e4bc068ffd729328b5e2ea50f2cb9a6"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 20,
+      "seed": 28122027,
+      "history": {
+        "D": "b0966fb560f3c1722c16b26b14cee3c889b0530d80ef5d0794225845ef5d78a9",
+        "B": "154935086c328e74f0077565669ece99b111a8b068c64d5a3f4e5f40d1acd2ad"
+      },
+      "future": {
+        "D": "15978107b10157ba17ec3d786a3f47662f9291c929cd1f2195f3ff3baf949352",
+        "B": "62b366bac1c93a6f833da27e94c57df51792852de5087d163edad87b67e79162"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 21,
+      "seed": 28122027,
+      "history": {
+        "D": "d666f87671f15a45a8819142aa53c954efce40166a00b7e567ceb66e354e65d4",
+        "B": "8ae4f97416b2fd7bd5cea4f7b9d562549056a56ba1f467334550f4b6b88a7a94"
+      },
+      "future": {
+        "D": "1b2d2ec0d6f1f96049c53b531a7c2e2ba3a478f136869cea7c2b98587ad56f54",
+        "B": "2783f2bc91a45d7dea2670d63267ef7498946e3122db601c1442dced036b450f"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 22,
+      "seed": 28122027,
+      "history": {
+        "D": "876891f20c8a83a354912b4199783ed78e35404722d7420f38495b52ba3ffbe9",
+        "B": "940c9be2e7891f1070e111d0fb59970274a80a18d1335946b9ccf34e908146e0"
+      },
+      "future": {
+        "D": "cc77f6c8ec3ecdd1abb93929a7c744a8707e91c0dcfb8ca90084a212e181f2f5",
+        "B": "936b8e6caed066ba941a174739443e40f44a7cdc4bbfa63bcc9b43f650e4d2b2"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 23,
+      "seed": 28122027,
+      "history": {
+        "D": "e340e1884783cf46204e1c9a7b592cac6e8496e886fd4b10dc3b9b26907cae76",
+        "B": "dadf1a24d2123a3622cf8559588087f6b0d714b787e0df0c0c99917faaffc6d8"
+      },
+      "future": {
+        "D": "821f87ce9860a12c04a79551f9e4e21e81136888dd52de1849b163e880128c82",
+        "B": "27fd207732ceea58e49c518869702eeb4776e9b0e767a4486dad8d304e655f95"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 24,
+      "seed": 28122027,
+      "history": {
+        "D": "bc68bf938cac83a2b6cba0da5a8d6080e5302458707be8c4bbbb3e49e1116f2f",
+        "B": "444454c0e9597ae7a4388f1a6ff123f2027fddcb90408d621a27f3aea2879939"
+      },
+      "future": {
+        "D": "a40bc86418949e41c895ad24303bb8da46ca48854a3525569d093ef899e5f4a6",
+        "B": "26cb3e85de630f84d7c5eb31ea133367976bb636f5a43fc5016df3c591820cff"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 25,
+      "seed": 28122027,
+      "history": {
+        "D": "6cd40cdc574faa097d5c4fbe881695da359b88de282d9444c3666e5f0e931460",
+        "B": "9c431af66179ce954f5cf57d531c67329c322653f39b4d3e8317dae92f3d633f"
+      },
+      "future": {
+        "D": "fb26eea59847eb0721689fba3452b7312194a6fa6d28780436407f87c3868a13",
+        "B": "e1ac6e0e9e316a08a25ea9fd4e87746723c2c19ba69a0e63cc1b3c813a16badf"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 26,
+      "seed": 28122027,
+      "history": {
+        "D": "8ab6c5339d96ad282184fcf90f2f62245a092c38ac0bf940417881dc90b5ce00",
+        "B": "05055100bb3c58437f0c83da06fdf0f4c64911f45721684c3963b848476a601a"
+      },
+      "future": {
+        "D": "dff3fa7b7038dcb52c639ec9f28aff84e6ec8c96bbefbdba8649e18665277677",
+        "B": "e64ebfd2465193b82191a8f1541d595916d989b40a48632b9bd27f81b622cc9e"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 27,
+      "seed": 28122027,
+      "history": {
+        "D": "559c842c219e972227c5b62b471807fdeadbc7a66ea4f9c98b8663665983e2c9",
+        "B": "1b8ca2ecc67186d9b04030b86cec405c22fbbd38832a4371bb098881420867ed"
+      },
+      "future": {
+        "D": "9c8057a5a01a0a98a5c0fafc7ec41bafcc3aa186da0c3d29ff07755427bc4ed6",
+        "B": "34a360af51f7ef928279ccdd5e009b0065d1f87e8e2b27626b520ea63280ac1c"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 28,
+      "seed": 28122027,
+      "history": {
+        "D": "244835c57b7de3f9a48ac85575ed1d194a47a2b1f3780a1aae4c4524d10af809",
+        "B": "0cb8598e22961e7eee4216ca1bc48c1276c87f0c3bbc3ae96e64e94090a3f4b0"
+      },
+      "future": {
+        "D": "107ca2ca0724e2a61e6d00f516b33b05e643df101c3434274b98da60d1ccfb0e",
+        "B": "42fc4a69ac6b528ee3911d5b4ce49f0e34129bb6667993ca9b4a62e2bdc1edbe"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 29,
+      "seed": 28122027,
+      "history": {
+        "D": "01a7e186c5e8c7a5846d64c8ee0e5adb6dd9ef04d1f3cd30c39ac3215a43ec79",
+        "B": "ea60c040d98f05d92f01125d6bb2691feec7bf03aa082e3691f1319d6bf8d4a9"
+      },
+      "future": {
+        "D": "876e508f33168a0be09bc44839badb0ec943050b983112300892ff8d3f2b9df1",
+        "B": "7a96166a7b1e54cb6d231fdb2cd06db59144b667b63a5f074ae4a5f1fa67e8f8"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 30,
+      "seed": 28122027,
+      "history": {
+        "D": "3971612baf7e53d29b775ec940380bffa195cf709db514630a15bfd67a308cb4",
+        "B": "935bf7fe2d7259835dc2a304a028530a236cedc5ee1397a33dd6789d95e26443"
+      },
+      "future": {
+        "D": "a281d12d24946f1d1b9555f7beeddd8b285bcb22ae1519ed68f5677236470735",
+        "B": "c69b31ee1ed4c09b4638c49f91efd2fea765b864ca81da6c52b401611bd00847"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 31,
+      "seed": 28122027,
+      "history": {
+        "D": "ff06a00651cba57c763b37770775133dafe7877c90e4229f5cee0b585c57e639",
+        "B": "844d4ffa7222d5bfc91197d6eb2eefdeadbc7e313171a76ce416ebe7576895f4"
+      },
+      "future": {
+        "D": "8ebe93a9d7b9b57f489aaea05e20d41820d9abd7e58a250cce590217a3ccc910",
+        "B": "5985e765f8e559d4ee39d53353390c47059506b0327fc019c85a84636ca5e83f"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 32,
+      "seed": 28122027,
+      "history": {
+        "D": "25803500d1738cee34f36da6ba847bce42df66c2dcebaa431050a3324034b0d7",
+        "B": "b558c83da6ace0149aa3cdb900caf8cc8e198faf04eff1531daf9a05979dd1dc"
+      },
+      "future": {
+        "D": "b35e3653e3696b1f4f73d5f796642ec4f537c69674a5e1abfc13d88767d2d4f2",
+        "B": "c28f471f154508b8cdd6570a03e0bc05c8725bab2c628bad93fe25668aaecb68"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 33,
+      "seed": 28122027,
+      "history": {
+        "D": "ad9ac906f77a826aa42f0380d5d4b5e4edc17deccb965870ed7acc1e51bde708",
+        "B": "fc779e87632ded361526c6c5e1274cf3df6046580afdd1eb3072e4a1dcf6421a"
+      },
+      "future": {
+        "D": "aa245e9b304f82d19e78a9bd99f72d77d11638fdeca64fec757d64385a48c7b2",
+        "B": "a8208ecb833897c22efadc585145971d9657a4805a118820b99980ee85ca2b3e"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 34,
+      "seed": 28122027,
+      "history": {
+        "D": "2bbeafa2b503086d89b7a4771b5e58e2cc2b21e239e66cc1563f1a78fc002489",
+        "B": "f19417ae73fe938d5774a7ea7e5a8bb1860df2038f03ed332934d7884d6415bb"
+      },
+      "future": {
+        "D": "a7208fc5496c17662c6045bbdd3d26c992352fd792e541619356eb1950147f46",
+        "B": "d44d83b2203cf8cd11d81eeabf992af56af9c65f3c32ce5c40db3d643dd1423e"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 35,
+      "seed": 28122027,
+      "history": {
+        "D": "25668d1bc40705ed6082bbd9c9bfcca53c871bc3d7b66cc574580403eb67978e",
+        "B": "1e05d8b3009dfd0e3c6178929914c30ead6c4f01dc6585175e02248b0cd6f5ff"
+      },
+      "future": {
+        "D": "b4e09c1bfa4a9f6e0ec028f0e6ab6eb5272895bae2be8f27cac78cd393f4bcd3",
+        "B": "551585dd731dd2128d716081e764db34a6d5c051b154b0d4b8a0486939d88c93"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 36,
+      "seed": 28122027,
+      "history": {
+        "D": "2eb5d1eafbc7eaeac1d6e376db378bfe723ccdc00a23d1321810d3d742010795",
+        "B": "88ea704567c7d6fb3fd93847bdcb01566fe3332adae5ec2a11eeb660aa766cf0"
+      },
+      "future": {
+        "D": "7aacb8e265069d1415761afde93877d69407b82e2eca232692e1caebae5db9e9",
+        "B": "d00d6c050eaf3da4e793e0e424900503ca138a4f379d858c36223da1e0afc115"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 37,
+      "seed": 28122027,
+      "history": {
+        "D": "c12af4ec82430194d4110fc1c8370d6564eccdafc008000673e13a4965df8842",
+        "B": "e2ffda98ca193cf60f22b4e5e831062fc0341d8b320e0687a860960045cc13d0"
+      },
+      "future": {
+        "D": "48494fd5901e795ba92dcee99a080f2490024f127fb96fea5ca455e5c3cde298",
+        "B": "dfde4016ad3b4dcaa84b331cab2bf40aba968b3c92f22532775e527b5d9e00f3"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 38,
+      "seed": 28122027,
+      "history": {
+        "D": "07606875802ffe0bb5aa4c1561d50666268bd2b1086150fd8b5f2f063bb0daa6",
+        "B": "cd4982c5ae7553abe262f88095f0b374a731ceb5987976a54ff9d744b085d72d"
+      },
+      "future": {
+        "D": "91aeb52a9eb592363136b424642943991d52c74723dffc59565c8105f4bfbfa3",
+        "B": "f319aacdd61d62222e7d18d1b9d7fb224d7276245eb2a66cf39c97947af5a0ea"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 39,
+      "seed": 28122027,
+      "history": {
+        "D": "53d83a171e4f7bd3fafd24ec46fc44e9bdbf2baa9315fc562badf3a13efc0c72",
+        "B": "4b0917c606214a691d1b95d0b368e62aa1c1df0ba721deb0e7e4c45d7e5252a1"
+      },
+      "future": {
+        "D": "883c2a08ba3c57e08274eb998717fb46ad6167c40f95b34a362d081a088c52a7",
+        "B": "038f89fcf8a2e391dc054651272ef079fa29af8405317c8e370d57d3199acf28"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 40,
+      "seed": 28122027,
+      "history": {
+        "D": "1a3285da9f8e5471452263ff43e05c3adbf27152913023562806a3b5eb9636e4",
+        "B": "573a52745d13e8a3362280d3f457e4876cc26d9c8e8437aeac0d059a7191779c"
+      },
+      "future": {
+        "D": "61e27ffe69f0882895e5ccdbdad5160361ae0783d7f48cc03e498856ca00f82c",
+        "B": "070e75759bcec90141ed1d9d126d8bef15de2faa2028da2cafbc8e759d6708a9"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 41,
+      "seed": 28122027,
+      "history": {
+        "D": "3e4704a3f8bd3af287ae59af391481d3737c73d41f8a1fdfae43ba2b3318fa1d",
+        "B": "7cd1a4fdbb905ecd42da8af4a9643d39f53a3b1f37fad91653737826341dc586"
+      },
+      "future": {
+        "D": "f6e8c482139771670d1f622aa076962fb5655011a04da6843ca5fada13b9c943",
+        "B": "5d1eccaa69c777089993921124081ddb407fc3205af3efcbcd6fcce48c5e9053"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 42,
+      "seed": 28122027,
+      "history": {
+        "D": "0be3f46129d646f01510c8720c5a1fcde528f95eada2209302117b6e6bea3e31",
+        "B": "d791114ef1c7407dd4ec55561b2bf7b9b2a5ddbf0dd4b8503f18795992ed77eb"
+      },
+      "future": {
+        "D": "6ce6cd74a8c48d2be6c81d5478c2cc1a21139d0630ba16b5da50482c799e2a73",
+        "B": "92e3e5fda43b54992c8e519cdd0ce7ff9cb121cdf943eb328f07ef78e9056395"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 43,
+      "seed": 28122027,
+      "history": {
+        "D": "aff631d92be385fdfa31fd7723f3f027fd976a072a49fecccf8654a504fe8168",
+        "B": "a2e442bbc71ffdb0d367b7179108a57a65316f9995f7bbfdaf82a0c928155ee8"
+      },
+      "future": {
+        "D": "64edb9179161bde9573b538cec394eeebb55bc62944a5f79d7f1f3684cceb457",
+        "B": "a6c95ad27c0d8b26499454bb98d27aae6aae056f42815a37ca98c962fd3c5bc8"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 44,
+      "seed": 28122027,
+      "history": {
+        "D": "dd7a2ba2765cd2cd68d58b3f7d494a8ac46cdfb5b38ddbeedf0c2da09f39628d",
+        "B": "c919ae98f81d0b1fb86361f7179c9bdc5d31ddce9803393faff0504dd1cd4e2c"
+      },
+      "future": {
+        "D": "654d21f3fc8a20af7c23991ac3d1997997865f361dc6680ab0b61f91dfa83250",
+        "B": "fb65291bf033f9ada1c6a8c84f660fdf67819a6a15f6a818fe13f760ea0f56fd"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 45,
+      "seed": 28122027,
+      "history": {
+        "D": "dc4d477541aacc41f636155a1054a81f40d550b0a48783dd05a003ca4e9dae74",
+        "B": "ef4d30c849eb0f32882c9a845a8d6d8867186fbdcda392e0141ec34c23f0c366"
+      },
+      "future": {
+        "D": "0a7ac6a8f03885842f5ecea89089890fac36cb91244060c481fdfeb2883ea1c8",
+        "B": "829edd544a8f42d5706c78e4dd5d7b2e14d9472be67ae372717fa6026ed717e0"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 46,
+      "seed": 28122027,
+      "history": {
+        "D": "635603fe84f7bbdf58ec426703c5d2f1f31d31e1f8efdc1f74d99a721ac7e489",
+        "B": "5cd7ed44a80c0a30d4a508fa5315314c8a20f7f243b717b31dc6d441344dde87"
+      },
+      "future": {
+        "D": "54f0e0b0a434b310953ec581f1440a7dad63c5cddf5b927c72c93c76e9c61b03",
+        "B": "4eb0ef85c5b1b39c7bf269563f0406e625a243df3fe4c075226ed69b4f116956"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 47,
+      "seed": 28122027,
+      "history": {
+        "D": "3ea382bb52490c0ff8241d02c046b44f76eb6fe5fcd1d0152fd0b5750dd698c2",
+        "B": "081af54edcc4843345a8c83a3580d56d0f91efcb3705381fa4d1ef559beae992"
+      },
+      "future": {
+        "D": "db72c8db81c635d6a9f2e3d45d9331069485555b1c747b52a465d24e28f0009d",
+        "B": "78e4c0fe4021bbe0ccf1e085426eba514096e71bacafbc7890ef3b2da50c8428"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 48,
+      "seed": 28122027,
+      "history": {
+        "D": "a784e73e4485dda4d62b4f5554d133f6be01345aab16a1152ea6fce7dda2694e",
+        "B": "451f6c4f818d3c1ae15a7e685b70855bf52ddbd1658d3b81f239237963ea8e18"
+      },
+      "future": {
+        "D": "cf0369f91af565f7945f7569d314df387210b3e793d1514afc2702e98c64bf6a",
+        "B": "47ba81ca35245778aef6dc8fa3dd96dc69fd68ef858f531a134a5aeeaa7a20ab"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 49,
+      "seed": 28122027,
+      "history": {
+        "D": "f41173728ece30caaa9840c1b7272d178ce35a6b0fe60348466e015c37dadf1b",
+        "B": "a0d9f9e0a57471c071fad73b73ea54749d642b4970621ddb89cc598e1ac0168f"
+      },
+      "future": {
+        "D": "0bc0b7af49e0c68bd1974856b49524e3d9dbe9d9f113a1455be26e07e5dbcbd8",
+        "B": "17dbecc897f0d41d29a86c5b7237017ebf39ec7a457dc72e27aa7e98ce2f5c6a"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 50,
+      "seed": 28122027,
+      "history": {
+        "D": "35a57e7f746b8b1d7343ac8f541c157cc57df41911b18515af348f9d2e1e7b50",
+        "B": "38f3e2cab2d448f7a13dc7508419627ad9c23b3e8423f547bfb16523f766ff35"
+      },
+      "future": {
+        "D": "0bc8fd6ed348d50397ca0bc1a927e0448ef7b2c4b72ccd2ac0c01081b5c2bd32",
+        "B": "4e1aa4d966c8b76f68251ba8d341ba3311b4db183a492ceb606c40a469e4acce"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 51,
+      "seed": 28122027,
+      "history": {
+        "D": "36f7552a3711780ebc25c57a98e966a5b1baaad9fbd5455db2da1eecea696842",
+        "B": "4e5732c0af6e83194d8c13b03fdc9b303d48cfda77440a3f0ce0d585669a4bb5"
+      },
+      "future": {
+        "D": "4170978d2ffcf40d785216b3e9a10f726e8d4c36b1aba5e599ff9288563d1f16",
+        "B": "8a6bd9fdcf84544ef0bc70d411bd67bf43590fd168efb8f624d6ba747a29c6c6"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 52,
+      "seed": 28122027,
+      "history": {
+        "D": "a36e891ded1fbfcf7ade34629c39a4b16b481d89fb22783d5d553402f9f8d325",
+        "B": "f763e577a372d5fc5527f78a30bfeef6af5c164a102fba0e6ce697b2e35438df"
+      },
+      "future": {
+        "D": "7fb0c5f990b51c8032e0d2f4a8649f02cbead29767a65e0f15985e7d7a180ea2",
+        "B": "48c1cead6b5a6c15c99a4bf0f43fe0f5169b7945ceb9d1c80adf60819efd7e1a"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 53,
+      "seed": 28122027,
+      "history": {
+        "D": "6ccf33ef2a9d3108d7fa42b85b16571feb6a0cce7688308e4703442c9c031de9",
+        "B": "61aa8217104d35d58d14b5659873c4497b7440138fdb0f792002b120db4534ed"
+      },
+      "future": {
+        "D": "d9bf14dda8a175d3c20853b2690bb5a4fd88bfd9554174247dcbe4ea30ba3dd1",
+        "B": "c20e07bbb3b70411303503b02f313c376eda838dc3fec980e61d610b996d4c80"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 54,
+      "seed": 28122027,
+      "history": {
+        "D": "67ac47a110f5afe845cd420006a3b1b437cce9953f4b459fd0fbea560f163dec",
+        "B": "2008a513947927b0174c966d4aa7353b7f6d45cd1a822c363cd238ee400891e2"
+      },
+      "future": {
+        "D": "aaeb8f21026c48ffb1929bb3322c88558ee0b5595eb5a161aad2cad0476bd787",
+        "B": "2c5ba1bdad4591b1ab5f3d345998ea489cba17ab701f1ab14db5c3c49f31178f"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 55,
+      "seed": 28122027,
+      "history": {
+        "D": "67cdb57477bc09a92cf9226e9382568cda6fbd17eef4d0de384d3e8d0cb0891d",
+        "B": "665d8fb2902f83dfa8b4e84dd6ba772b7aa7835cb26db3cedb1a07c06fc6e13d"
+      },
+      "future": {
+        "D": "1c842a24501b43516e2376d3f05b345f021d2deb984f8efbd836f84346af2a8e",
+        "B": "b44621cc94d92b91479a1211356117c067f92dbbee3485fe332ca65aa89d3c3c"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 56,
+      "seed": 28122027,
+      "history": {
+        "D": "7b5cc2215664388b5cd121c7dc4dbe88f7503f4f71186b8882588f60da894742",
+        "B": "4474923a2969066ebe1380acbbea84d708a44718636885c8040eb62fb29b4d86"
+      },
+      "future": {
+        "D": "777ef6948f5bc06e6232bb714b4278e80c445c2d0c135110399566398ccf6069",
+        "B": "d34e4e4412ac9043900b77adb6fce66a3c8cff9d4b6fd87301e4cb1612a54e5b"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 57,
+      "seed": 28122027,
+      "history": {
+        "D": "98ce5d1ff2088f1de239ecfe34e4e29551968bf47af625f9b25ca3915450c059",
+        "B": "b445ddb65cc95b0351508fc4a07b90736446c010b679f39bbf293c4b46dca094"
+      },
+      "future": {
+        "D": "186c5e4359995c7e14f2376101ccc7a85ca0caf87a162fa5ad606d9b0efa0e0a",
+        "B": "bdad110f7b5445e2d8aad0d3e8888a119f8945a7d19e84f70ebace30ea774a50"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 58,
+      "seed": 28122027,
+      "history": {
+        "D": "89c5c6584ca50b382c561bd81a57ad0ddfe31c282fb361a923db267da4f64c92",
+        "B": "dbc77fbabac60fd6ecf7b9637d1c97227c1bec5a45d265ea87b7abd649d6cd74"
+      },
+      "future": {
+        "D": "88df702553437731d1f5cd2d6f7a03e80e1c79cf8d0de471543a310523187f6d",
+        "B": "8958c4cb0dce65896dfd4968c3336c805ff27d85a783c35d38407b1b0dda2d11"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 59,
+      "seed": 28122027,
+      "history": {
+        "D": "6ea6e891fba0cfaca1852dcb1a210da680206b2e19b9fd195b518ffc43caa6f9",
+        "B": "f1977f92a738f23c040c3efa15763b84231490b69ae7ea599a766c569d83f4af"
+      },
+      "future": {
+        "D": "38903634cc8f1cb728b4c038ea6490a5abfac6bb5cac45c4561e1b76a5fa829a",
+        "B": "53fbe0604ac34fb16269515576d5f20c08281ca471b9db2677ae76aa75356dd6"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 60,
+      "seed": 28122027,
+      "history": {
+        "D": "1a4b8133d9295bca965f4b6331c7db15ff223a6917eb05f395830cace06a9dfe",
+        "B": "a90d9429cbadb67edb0f97c1e84088adb8e7b68d2ae64352282cbd88a9d775c5"
+      },
+      "future": {
+        "D": "4618bdf53c347c04d92687b80589baa9a351e3411eb28c0f74f66def4b6df529",
+        "B": "a7f1d6eb4b05fe8e3eaba681b1393424c17c540346a328b9e8572866e60860ef"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 61,
+      "seed": 28122027,
+      "history": {
+        "D": "177d69d0abd308852e65d6ab1d12dfef92fa3cb568f4a7a5ecd73be8989dc039",
+        "B": "2d4a2e0edec4adc7f03d11acaf95342f3a4c80ae5af5725b1ecf2d5db5b9530a"
+      },
+      "future": {
+        "D": "75a4ff6bce902af1039a6eda062851f17fde1d8c3229a5a261176be1b9ed45e5",
+        "B": "247bef758f6695785588493f8d905498604590efe8fba11fa4d19e810c28de37"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 62,
+      "seed": 28122027,
+      "history": {
+        "D": "725b111a94d97b23ccaa170fa006745273985b86e0373f8eb0cee8aa449d5ef0",
+        "B": "7ee17c2ecbfa1ae13bd77eaf4aa783a7839e66b525589a06c12c47ee70068177"
+      },
+      "future": {
+        "D": "d99b1fb21da490d38fae2ba9f58fb6e5f8ca9c13cf6991fcd145a3fcabfb1f27",
+        "B": "10a15f43bd5aa3752e38c3fc2e88aa613d025a187d4910a8643adb9a52702ed9"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 63,
+      "seed": 28122027,
+      "history": {
+        "D": "99004379da5c03baa8b686688cd123e10a935490dc60e957ab0ca82d86672b5c",
+        "B": "9c5bde4ac6d261ab7e062dfc0145a44949c4b24ca049b0810b9cd578d7206180"
+      },
+      "future": {
+        "D": "d00329bc64e522bf25dd570d87865cb5d11918f84842b1c4760fdef2b89fea87",
+        "B": "89c87450ce612c9456d290eed8dbb7bbdf3675adc074b6f00a27d62ce852a880"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 64,
+      "seed": 28122027,
+      "history": {
+        "D": "54ec2ae139bdc52f699a258c76993b6a09ef8fe5a10f5b739ff674d2dd917ac8",
+        "B": "feb66053ff01e2bc198b3848fee22bf2efd00bb1e75f7123d756ff37d071ffab"
+      },
+      "future": {
+        "D": "2c681ae3659287b60190e51b226800a0de529d27f2a68d36eb9e65ff5830ff69",
+        "B": "95e6d579ce87d6fb39c885827d339b322529aa496f6180cea2649dc9498f3c2d"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 65,
+      "seed": 28122027,
+      "history": {
+        "D": "1cecea4070726008948f3cfe73dbf81a337bb1265a6e7f6dd9d963588170f126",
+        "B": "816521bcf4f1eff2b4d28269095b8b29bb3eda20f9c8a3bb5e25cb1024e4f250"
+      },
+      "future": {
+        "D": "25aab5ec3dbde5cf8d922cc48e49a5833329e9d4d70c0b440b1ffbe657d86258",
+        "B": "f038d2a546db9e9bc007b7b158948fd4fa46cfdba6eeeb789972ade710e27683"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 66,
+      "seed": 28122027,
+      "history": {
+        "D": "422dbc1f3f77386dd293eedc757d100589aee6f40bf6582cf634766992b4f4cf",
+        "B": "6d770a67e9a3eda7cf4281e19f27cfa2c8cb6bfe59fae1b2c46f5c1ec2ea8a6a"
+      },
+      "future": {
+        "D": "d14d826430deb23cfeedc49c2168d2f09bdf41952dc0c29dab99ddd04ee445bc",
+        "B": "427d71e82b1eadc46d6ca8f1029dc0f7a212df5dc326577662594a3762a7fa5e"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 67,
+      "seed": 28122027,
+      "history": {
+        "D": "1c965fe8b31c5a29dde33b0254e0cb203619b4dd0b12c59f45be0aedac992bac",
+        "B": "bc07df89cc0740fa4e2f20ae5e47c8f8e0b0cf5d3d370b58694b58f665d71555"
+      },
+      "future": {
+        "D": "b1ba7fc4affd7f87f1c499efa8049854fb44280f93dc13faec935582f42e9099",
+        "B": "6fe60eb68dd92b7ecb124b4ba50cba03075fbc2aa03a14bdb6c6419a0cdaaa81"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 68,
+      "seed": 28122027,
+      "history": {
+        "D": "64f9814d59a2a3a7bc13ebeaee8556ae6925f25fd66bd23bc05cdea487140491",
+        "B": "c436ad31ffafc12e9b92e0be1a4c2a2249a9dd8795980f9bff798eddc8cc732d"
+      },
+      "future": {
+        "D": "75e5aee658ccd31e10a385e76f2f4886aaa4b85230b577119edbd79a4e7c7977",
+        "B": "64eca71c7244e7691cd98f1d91f621261415a8ea82a92363f0b59178a2d93de7"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 69,
+      "seed": 28122027,
+      "history": {
+        "D": "787364851333d7d2eeb5a69730d7d74d6ca3c85b2a7f0139276887f2ac23ad1d",
+        "B": "c31f2b9d33d1a26acd635b5dfab72d600dc86ce266bf8c956ad4a84c46211ab9"
+      },
+      "future": {
+        "D": "6040ec38ac6502c60105ea7d7dc0d2b36678fecc7cd9883f1ced531f40db1770",
+        "B": "cbbf475a793da179d013473e391a3765cd6e94a4a6b1a10c58a87afe820afd9c"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 70,
+      "seed": 28122027,
+      "history": {
+        "D": "2a4374d3319a80d402c1c8868ce23be7f110776178b1c438dcadcd293886b48c",
+        "B": "2f7f7dba6966792876643e9ecc6e6bf31f71d16817d0f01d6b03b6112d1310f3"
+      },
+      "future": {
+        "D": "a653defdb9094c863f196e1cfbbd5692caf1b409731d16b199ecc99a8732dc38",
+        "B": "f5da77ab406e09f17ec2f3d3112f84a4fa074b4c96579e3526d450c55442dabd"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 71,
+      "seed": 28122027,
+      "history": {
+        "D": "41feab95506908929134c17b0660b8d2da9bfe3541cde9eb57f1732ff8d6e7a1",
+        "B": "68fa68fb1bbcb37694ccbe0f5b1aa863c8d73a8b7cccdd6bb85330a2d07a81d1"
+      },
+      "future": {
+        "D": "e21e3740d1b0445d76db91a55b1633b31f90cdd8e3b56e3f48435a76af44317b",
+        "B": "ec0c7b6b09cd1b3a60232b1035841ae79cf456eb37875fe86516b531a38c3eb7"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 72,
+      "seed": 28122027,
+      "history": {
+        "D": "0a493407fcdfaf7e8eea5efaa135fcb05fbfc15c8c68283810f2975406c4dcc9",
+        "B": "05618ce20f3583f44a99e127ba403781082320017d2fa586c1237acf60409a9b"
+      },
+      "future": {
+        "D": "cac342c4ea84d14f1d35d380c863773cf10cf959916ab95a313faa3a997d4779",
+        "B": "3248e2a50d922fe7a33baf818d1bfc3ea8af8d50ee7a4adee26504d7a44494d0"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 73,
+      "seed": 28122027,
+      "history": {
+        "D": "087e0c91339b7db14b1fb1d6bbeecebfb029836f0176c103b5d7eb5f3e106c0a",
+        "B": "830dd0ec1623fa896d469be22c4bb62c4253741e5579d15544ec3e42fb5256dd"
+      },
+      "future": {
+        "D": "fc473d7a9c9fdabf1c2c2a430e5d7b91db3b8e579939f57740647547c982f8d2",
+        "B": "dccd863a0944259bf7dc17cbbb7c4aa44afa117b1cbd36c70aba46a00bb2d9f2"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 74,
+      "seed": 28122027,
+      "history": {
+        "D": "1d0614bebaab8c4601873e6bd5a03c50a1ea0302f983125566d2d42f3c07c673",
+        "B": "da00be5517908619a5a73a4e5c6a9ab9f12265f1724e1fd420e53f73e9ae6f0d"
+      },
+      "future": {
+        "D": "f16dbd8e7d79e570c16546224b5cbf5a84c651fd0cd3e3f24d43db509a51eb22",
+        "B": "e65bfec79a3cb62ff610631ce78fda7330d7d0db7c470bbac0e7eb3b14bba6de"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 75,
+      "seed": 28122027,
+      "history": {
+        "D": "7fe93ac5db344ff47c8ad467235895b065a3544f0956218bd7baf4a2c27610c7",
+        "B": "ee9a04469f83c372b9b72c786a3f131f400f4847925e863d8fae8379e6fdd597"
+      },
+      "future": {
+        "D": "6f57420e8cd88e91d4d8ff1af72f3da4c2ad031f8a7891bd04bd8f79aef13db9",
+        "B": "a56d27d570aa96884fdd499416e07fcc9cbff6140d8950cd4d69816d7f2ac7c3"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 76,
+      "seed": 28122027,
+      "history": {
+        "D": "026f8f89980073b242f0a9bc72eb2929ce77f6b537ba951144e2914f91b126ea",
+        "B": "22de4a5d221be9341c0fac9f56b2e5fbab1673081ef0b737bf69dd173cda7f75"
+      },
+      "future": {
+        "D": "016ecc97469acd8aead1b632bb3c9e7993c6fc53b20e50470e4375222e43ecee",
+        "B": "b2e4af178a4a0b4ae4926914fbd04195e8e5617d1db94af8617750cc281f704d"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 77,
+      "seed": 28122027,
+      "history": {
+        "D": "6fd9de21bc101f2cbdae813016d51d4598b5020bb348aeb0deda23fd6e61c552",
+        "B": "b0ca7746c7ff19d25b0c7a6c96979b5baac0b9840475abd8bd75954047765337"
+      },
+      "future": {
+        "D": "a9f28489b2d01d6978e6d3d4f6fbe50d53e13153a8ef7310274f07fcc1acb525",
+        "B": "5b7e8a75a41e499fb472e330dbd5959c73392ab0dbb3c88df70eab77e42f8dc0"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 78,
+      "seed": 28122027,
+      "history": {
+        "D": "9de7176ad7d30855f85fa9bfb2499d5eb1248a6d19589648ad935c60d8a47df9",
+        "B": "7e868b7c05765754b0589aeeaa94b0eaaf6093419a7f6bbe9bd2ec0f35bf7891"
+      },
+      "future": {
+        "D": "5cd2bb15f638cbcd24f7c209b23ec8915b3cc41a5cebd54de6ef871fb41a2003",
+        "B": "9a8db68ac1131f9a57990067f7748964a2be81b09bac552d4ae0ad9a9a7a7aff"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 79,
+      "seed": 28122027,
+      "history": {
+        "D": "3425e2bb303564fc4756442bc5dc100d25e4c78d02ecf3f1de67f5d33664b43f",
+        "B": "325597286b6a23e19f5bff7910fe6a45a1d4e54f3ccb4c8771d4287bfa33ef40"
+      },
+      "future": {
+        "D": "84f132a51890af3ef6d4491bb7c289fed7f6891cfe5c314021ac44057c50606c",
+        "B": "040cc986696edf668ff9ba4b0a56a451a03c954035add39b76779b480691dd29"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 80,
+      "seed": 28122027,
+      "history": {
+        "D": "93c39115c81f570449445cdc6c2965c3b7f7381f58a7c248de4cfdb33bb7afd4",
+        "B": "325fcafd51fc754f4fe7b09aa435234b8b3783698947b3f0b8b3a9806a1fdc70"
+      },
+      "future": {
+        "D": "55eec2d77352c6c90e9b9ce2f4d6b4ab9368039f0605b2b365d70de75a839ecb",
+        "B": "b03d6df900f81c19187ece3754a17ea862f4e83830472b3e4bf8053ae4a3abb1"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 81,
+      "seed": 28122027,
+      "history": {
+        "D": "375605b37d69c7266c87a6ddc78aff650a87c9efa3a373a682ef9a00989c4ded",
+        "B": "8d6dff2965a08b3d9e1183e02747fd7ed3343981d86f3d89768a4c7189eb9d6b"
+      },
+      "future": {
+        "D": "c6beeca0c81d90c9cf7c514da8d19d494a2a7404e68d7fac9829bea99c711749",
+        "B": "c07b081713e72c4e6d8738e5d2bf707e469ee6b91c6821bf1c0193c3a817a173"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 82,
+      "seed": 28122027,
+      "history": {
+        "D": "ad8a9d535581c13c40028599d8fbea55e7d0365a6d16943b1a0acfc7558818af",
+        "B": "271ed45b572fc78256e5432c1e261e43c7fc3caec8c1a41c5a4060846a6c31e2"
+      },
+      "future": {
+        "D": "b7d738e86f3f5a2cc4b5ba62bcb7d96f2f26545959a330e15288127a219c19be",
+        "B": "eab53683d4a5337a335257a3d6b6286d140c9cbb8a93e7ba742646512b94bc3a"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 83,
+      "seed": 28122027,
+      "history": {
+        "D": "df67f27785ed6df914c55e7daf4c9d2a16cd3b7484721093999d9cd007edbf60",
+        "B": "699eda15220b3cb3680f5f8a3124892062c34f930c7a1f4a30c87436274781a3"
+      },
+      "future": {
+        "D": "b4acf9f41d740d528f194095885fdf925324a9d67f4f4225cb340bed5a6a8733",
+        "B": "513825b505da9fc695e28dcb276ffe91f50dc8355972400b4ffeac3734647830"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 84,
+      "seed": 28122027,
+      "history": {
+        "D": "91ef04a5b4cb77456b37df917673f907b776faa58055138cc0f9eacdf03a700b",
+        "B": "1c7f7c5feead024e5e3a8a124a37555e99ec7d46c074bd101eedd8f25711130b"
+      },
+      "future": {
+        "D": "f14b67c4b992a87251d33d5128ae9951b8f7e2691505dac415f858c6c5cb522e",
+        "B": "54961e1363fdcea88cd55037466c1c43d2707adb02548b8420e724f1f8b2a0a6"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 85,
+      "seed": 28122027,
+      "history": {
+        "D": "ad318f34cd3149bed58ec697c23d6a975de41f9a4295ef82af870df3f1059d77",
+        "B": "47753d2acd4bec43c7861f957484a69a787b9a5b6e749f2971d347c7cc0e925a"
+      },
+      "future": {
+        "D": "15a061bc9cbe481d96c72ea716f55c3b02cee5929bc369d560b6da5ab6062efc",
+        "B": "993668fdfae4e67502307349c078f38be8244eafb6f71e48b4e59c0cec4954bc"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 86,
+      "seed": 28122027,
+      "history": {
+        "D": "31ec3a263a4653f4bd2ea27c3ca4c0c05ed607cd9efa06719f4c9bef4be609bb",
+        "B": "31c460261508476bd732a9dea8cbf4c77582a0b90f62bdf7c2ee2c90c7568f4e"
+      },
+      "future": {
+        "D": "71e60a6d72ff1510a1de9b7885dfba178fe8409a1ae10e61a86ac24f65aec75f",
+        "B": "0f33c8f30e99ba9ade84c7bed3bbb6d4821fd3ba4b2664b5fdf8509387f95955"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 87,
+      "seed": 28122027,
+      "history": {
+        "D": "e2398e274151069e3414012ec1d792d68aa11687934d5461a58e50ae0f1a4cc7",
+        "B": "29aabcedd7d753cbd52e0b52dca76ea3c73cbb6c1763e1803072384efa1b7096"
+      },
+      "future": {
+        "D": "52fdd1e1a3b7c1e25288b036056b7a90cde39a1fbd33d51c5573d53b2161559e",
+        "B": "5f9962b4d5367ea8cbf7915a13e487501f63e7033820d33bd969be5cc46fd150"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 88,
+      "seed": 28122027,
+      "history": {
+        "D": "155dbe4e96c266565e11da7298427d843609abf359aa03c2723295b4b72e2d1e",
+        "B": "9315a6efe3f3cd4a2994820d8c02960a9583a853d586dcc4d290a8e6ed62a7f4"
+      },
+      "future": {
+        "D": "9c28a87bdc004b310f35f3ca65e4a125ffb0a129cd39e6f28316e3cd4c937880",
+        "B": "7fbccdb630cded5735e6868a28b4a75f4c6007f0bd5c4086759af3eb6ca52d83"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 89,
+      "seed": 28122027,
+      "history": {
+        "D": "b54aa396b097fa36ab712d7c021833ab7ead7442c801e6f9b9143a7ed7876cb5",
+        "B": "abd1b5887cd5ea54597b5040b0db653ae1a553a6bd8ad3bf1935be975e3b1ca0"
+      },
+      "future": {
+        "D": "b356a07fd1b47af7931b0298450fb993702de316e0f0802fe01f83a78e734ee5",
+        "B": "fff5e975b9f2dbbb9c0a77948d547b6b140bd250698b9784436e37181e22258a"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 90,
+      "seed": 28122027,
+      "history": {
+        "D": "98657587d495012637f9b879698abf061e80d5537c41dad32ddf28d30216b493",
+        "B": "de26f24c2aa1890a1452884de54682e4975f02ae45e99324ffc4c84eb2d1011e"
+      },
+      "future": {
+        "D": "6a52869d30612d044b601053dc07bfeb29976c2079074529c464f0be4e1baf94",
+        "B": "f5e0837b888d3708c12d68a8249294ea8242849865c4cdbfc687b9a946696d93"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 91,
+      "seed": 28122027,
+      "history": {
+        "D": "b8649d57127ccec08d27d5481eea3394c40c4bee0da8158d1f07c34868138191",
+        "B": "3fda3de045a3229e66ed32487a3bc25a6d016d5ab348adeb6715274e428bf480"
+      },
+      "future": {
+        "D": "de623819b2d50b94851d9d0874df562d091462bafe82389056ac4aa4d1e1f528",
+        "B": "a7cbe4b412fb0ecf851272430f2a2b9a5b0295c31e5e35537e548a488e6590f0"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 92,
+      "seed": 28122027,
+      "history": {
+        "D": "2484b0e981ec1da5c26d1dba3452bd231e8a83864361c3dc52a698c643308581",
+        "B": "f76afa6293e5b4bfebb02fe469e6b265882cb525c8ffa7701bd1ddbe4862ddc8"
+      },
+      "future": {
+        "D": "70d6db8ceb516e51a181c29563cdd281ee54059c74e0645fdf8bf66bda605e29",
+        "B": "06a58db9eaa973a68b8b25d652e49a5531b9388fdd3856c82afd9f8603f9925f"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 93,
+      "seed": 28122027,
+      "history": {
+        "D": "289657b13cf44bee8864f9144b2510fb6a2b07271392596e48cd6a5f557f0690",
+        "B": "cb59371c54e5e65a4b8d2f36d09ec17c998d1ed728ab92e094b9274615eb5f8c"
+      },
+      "future": {
+        "D": "247c4b68ab9d8a7c22d35efa8b6138c1b17ac3589fdf806b8aeb9f2d39546aab",
+        "B": "52d2507d849c3e7db027ce163bda9ae97c6f6fee7ebd85b370850840bdcb46ef"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 94,
+      "seed": 28122027,
+      "history": {
+        "D": "9f53be603f9ad66c8c81c3ed59b4149b8ac7be9dea21037cf8a029352a045410",
+        "B": "5d8ed765c3262cbaad273e7ca688e5b7a36b5ca954435ba9e8e81370a0df1fca"
+      },
+      "future": {
+        "D": "b3d975b9508ac2632fbf9cc7ed4813e5d56e66a652ec7eb17854b3c46aec2e51",
+        "B": "de80f95df4017f0db42ec05623c33d80baa6baf19457e0a8d642285bfba5e96b"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 95,
+      "seed": 28122027,
+      "history": {
+        "D": "fdfdee665abdfeb47270a309b38bf0c834a18040ef0c45116be89b3c03a1bd33",
+        "B": "9ab441587ea13b0edbc52306e36a0932101b75ea3b05561c5a26d7f3458bfe8f"
+      },
+      "future": {
+        "D": "f905811ecba0744d658a58b0169b8c16e8737782afd5a36fa82fbd81a9c0cfe0",
+        "B": "8b88655df3f1d322fd09a89284c01f3019bd7b73125c18d7908393372eb15a7f"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 96,
+      "seed": 28122027,
+      "history": {
+        "D": "e02550759f6a41bf4a98e1da126dec2bf46143a3f44e5e12f5e2c281474dc31e",
+        "B": "70baf12642ca962057cb7fa7ad93778d662491ba0fd06bd3a12941e86eab589d"
+      },
+      "future": {
+        "D": "dd56b61f6834354949981dbaf7a6bb1a00ddc61cc5934c6eb24c80999138d58f",
+        "B": "791749fe1c5d144c7911a761098494d2eae0e74a9af260be137630e1a3319ac0"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 97,
+      "seed": 28122027,
+      "history": {
+        "D": "ae120f186851a7f1f9d4ff0ff7a1488b043044d610368ef18edcc39de5afb377",
+        "B": "008af6fd118a28d6dae2565930b67f41ef373f32d9cc2436a74776b5651dd2e6"
+      },
+      "future": {
+        "D": "b0fc84e9fee89afeeec6d96ad08c1b11149cfeec2da8ecd46e3cdeb380d93d56",
+        "B": "895c3b023031b0f784b51e23e270480a7048db5edfd9da225eca05418c7f85d9"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 98,
+      "seed": 28122027,
+      "history": {
+        "D": "fcef5afe8003d691d60b037ee99ac2ca80af5d8288f96f1ca9bcf0c0cb970d3f",
+        "B": "f15b14898340eb92c291f5172c873ca5aa4bf1fa44678149c8d3f40d60a6692d"
+      },
+      "future": {
+        "D": "ebfb3aa65e1c0aa617c531ef4d11790e33d980cf7e0766febefba6c2d0433afc",
+        "B": "804cfee8e30277a8bff61d386402250a79a107e41f23ab7deb991dea7dc10454"
+      }
+    },
+    {
+      "scenario": "delay",
+      "rep": 99,
+      "seed": 28122027,
+      "history": {
+        "D": "1c8d98f3daf938678e844b2154ca694a01fdeaa40e5ff7f00aa01044922792d6",
+        "B": "ec25e633a71526035774ae119516f454f2894ca2fcf68ed030b7682581c29fce"
+      },
+      "future": {
+        "D": "9ca2a91a421415d100a255db7caab48d557d9009228daaafb261284696ec6992",
+        "B": "b8e9bfc2c9b5efff604bc840163fa371e8b32106babc33daf7789c18b26d944a"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 0,
+      "seed": 28122027,
+      "history": {
+        "D": "9fc9f795f0967f4e460702cd1c426b0ca04c80dfdd92a981c3685df33144ab06",
+        "B": "03546fe08d6a0ac3db12e74b38bd37a746d27db4ae862de8e6ea1b81cee80272"
+      },
+      "future": {
+        "D": "ebd9ec99221a9b88b8c71141e163c1e413c9e223b36d7a27c517f58127274153",
+        "B": "8073991dbc229ca818c3e855041b01a7b1d4d73dfbc4d12a84d9d46a4cd5bad0"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 1,
+      "seed": 28122027,
+      "history": {
+        "D": "fc2db4bf17d41223fd5de4fd11b28d5e33bbb9a217de48922fc08060b1be8012",
+        "B": "de38861cd4f77ef76733fcd745ba11e19a6868b48f84c131c01e9a99a8d4120c"
+      },
+      "future": {
+        "D": "d9428cbaed5777a4157b47f0418d4c6e4189da59e77c95e86413655e2ecdd354",
+        "B": "9b509be8621e6639e6f2930b54ef1121ab677e3db58acd9e960eddc1e2da7aa2"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 2,
+      "seed": 28122027,
+      "history": {
+        "D": "073371cf401a5370da189a0e12a03934a0c2f94a0c02c90a6e0bc1fb419ffbcf",
+        "B": "54bc3ee4c7b17bf244564a540cb45f15d9a9ff2a3616eeccda21081f162d3769"
+      },
+      "future": {
+        "D": "a2ddc68baa2bc532a45f86dbd37e77ab14223b97d1a41da9d6cc1f80a895c082",
+        "B": "7640d7a0332f9cbf06ebe88c2a2b057894a2d8d45de22e536916e6e79cdc662d"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 3,
+      "seed": 28122027,
+      "history": {
+        "D": "a447893f55bde398ca60be6d67484ae2e4ee5a03b649d5b6b8de7ed34c63cfec",
+        "B": "243c3826b69c5480f9a852cd3ff90fc575336dd65db12cf4adbc1d00f9a5512a"
+      },
+      "future": {
+        "D": "3795fa5ebe036ce17e7bf9a5b859e1af2fffe0c6f72f58421fbb7af776bd3109",
+        "B": "f56f15f3eea7a25b58d251172fdc2e4858aaf8e5d165fff7bb8ba1b1b0883d33"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 4,
+      "seed": 28122027,
+      "history": {
+        "D": "7f275baee159a5b0127d16e7a95262ae47a90a23f37ed26e6dc2548e6409e445",
+        "B": "9be58606fdc8b576055a8f7a8438a57ed38144476b5d054cec1656f73c07ea90"
+      },
+      "future": {
+        "D": "561d1eb98be9c358e23816747d6e201baf22c6148e37ef2bad6eb53240e6d59c",
+        "B": "6260861a8926b78fe3bb60ee9922d7c163d56c8944fc14cddae2e684f9265faf"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 5,
+      "seed": 28122027,
+      "history": {
+        "D": "d3719f075b0883e112995df92b84f9284b950ebf5f28101718a4fa105982814a",
+        "B": "a8f3b2c5792455f9461d9d518765f5d37c2a35128f6499b025d9adc708fb2a9d"
+      },
+      "future": {
+        "D": "d7a70509f233b368ca7c0fc3dd6de4ab2d592fcc82643a3716932e716db1406d",
+        "B": "09314eb604aef0c0c73143055bd3408d72863af71f01564fa6c6431ad8f950ed"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 6,
+      "seed": 28122027,
+      "history": {
+        "D": "ed016c82a5ca8b4e4a3c0bb30bb404f3df20c65a4a99d0ecc6fe9897bbef7ba9",
+        "B": "4173377211c29139bfe76b62d5e6e00f24e7b34c64a987291fcec023ab7e1db6"
+      },
+      "future": {
+        "D": "4d57e4af484c79c52fd3b28d838a41701b558ad001186057003325ffa991df19",
+        "B": "cc0e9c2504ba56e38836285cc59446bed7a154bc5226ea87d5fa148797c88eb6"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 7,
+      "seed": 28122027,
+      "history": {
+        "D": "71dda318f7b86cb3be45e3c3011fd1a96a13a18577389626495aaf913635b427",
+        "B": "062087ee3955435a833988315c3d91023e17db9f979aec965e5ed4cd5a02941e"
+      },
+      "future": {
+        "D": "2b4b41a3b436ce413c686c3ebd3a5867dad16e6aeb17b1cadbbaf29301b35529",
+        "B": "9300068d0167cc3daedb893351173562cb0c107fdaef28d7f14c2da84a4d4ded"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 8,
+      "seed": 28122027,
+      "history": {
+        "D": "994c5135ad14403164bfaaed8e199e98ccdf58ddea734282d856fa7b4533c584",
+        "B": "0ea9ae5f685efafd130d5ef615f5d8513918c7e82840589834d3d408b66c001e"
+      },
+      "future": {
+        "D": "096d03a4cdbadab018c1aed08c1352429ca4f6f47b3adf44a200c1d618d82112",
+        "B": "2b8216336394570ffd70f1e0dc3acadbe214e1624472ddc3983d0edc1d4602ec"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 9,
+      "seed": 28122027,
+      "history": {
+        "D": "9990ea44d6987de7f60e131933544a548f8156b2e69d241dc3c5b7033df2cff9",
+        "B": "00cd49bfa8236d89c4b3c37c8f84bb73138c415b753fe1206e12050ffc858318"
+      },
+      "future": {
+        "D": "7560dcb37442880ad9da6cc2e16dc790bef1b3cd928ba6d8063ff0197f4dc25b",
+        "B": "263fcbf0862ff63d49dfaf21028906454683c1e3f93838de01237efb6e030df5"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 10,
+      "seed": 28122027,
+      "history": {
+        "D": "ff5c18215ee2c87ed663447bcebd49a86fb70aa88cd31e3cef8561c4f8933e6e",
+        "B": "6bb21bb5eee90ac365a98bfd80b9a61a7b7f7614f2220019649ebfc9d69d080e"
+      },
+      "future": {
+        "D": "22dbb669820e1b274a7579acaf5a5de9394cb252ce3a0296adf3251f04dd0d56",
+        "B": "d21b0a27e98d735cf5e8d49f07673f977ce1fbafef0681fd68b0310ecb1bff96"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 11,
+      "seed": 28122027,
+      "history": {
+        "D": "a6c8a47ba327ac7dd260b142772748b38707e4e7f33c684367ff7b726fa0eb33",
+        "B": "58c6cbc7fea6905f3f3c66505549474900fab0f387b696a5af762785747b4f86"
+      },
+      "future": {
+        "D": "10c3a5f074be3bb253208ed089c66cb1ba72192a86e9318a5ebcb6b7d02552be",
+        "B": "a602ed21a661dab3a948b4643e1c7296f4f372ef31eff77a1b54b30fbec1bd8c"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 12,
+      "seed": 28122027,
+      "history": {
+        "D": "5f0552275f4e1b0f0446bbbab9caec12ecbb0259ab4cc25bb07950a94e31e54b",
+        "B": "c08e24d2dfc4204f8ec0defaed3457c04e37de6bde80a9e46758225804c84a94"
+      },
+      "future": {
+        "D": "b36f0fe87873b3cc1080f998430900afcb4955a1a083ffcc7865921d93b0777d",
+        "B": "08f1365deed33f15523e82a18de446d8b24a7028150cfb8bb0a2140f6a6d4bb3"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 13,
+      "seed": 28122027,
+      "history": {
+        "D": "6d08a96fea1f030748a7941d8ac5e5e587a5c8a5ffbc93411ca6a1870faeef01",
+        "B": "45613cf7e3c687cbb0a901c6e5050c4b2f89d762bdb496acfe1d1ffcbf54ef9c"
+      },
+      "future": {
+        "D": "0b8b88ddc1b42bd9823a9cc6f7d9c81c8e30c9c86996364e30d698ceba11e0fb",
+        "B": "9e9bb938522832a019e62b0dc5d676a0c32dd88f0f1f67d5d38862526169784a"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 14,
+      "seed": 28122027,
+      "history": {
+        "D": "11922bbf4dee901014b90aa29f2fc2e99c2d0c632de03dd06e07af2bf17d970d",
+        "B": "e5ee79eb548e4c9305262f3386a052434a529715ce702853714fa67596b4e78e"
+      },
+      "future": {
+        "D": "5378621b8f4deb0c083302c33718d391f59ecf8cd349a19f6fbf01a1d86bca16",
+        "B": "e7d7d4ed7fbaba5b2ed277eaa469833302b0c6779e8cd53d9707af2089996bd8"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 15,
+      "seed": 28122027,
+      "history": {
+        "D": "cc644fdba806d7ee087eae50c1dad83ac5e7211e938d66aa3e0583f68a880cf1",
+        "B": "4061340e45bddae63aaac5901437d62d3860308e4f3187e34b5b3023226dadb1"
+      },
+      "future": {
+        "D": "3beb236fb22e55002569ab8bdb6a88c66bcf175c87b2f25fcd2af983970bbd6d",
+        "B": "e2d83b38fa15b15af7f08adb71a1625c50de21fcee2f00b74a11e8d3999a221e"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 16,
+      "seed": 28122027,
+      "history": {
+        "D": "4d3bea733d26acbcbc4e7204711dcb7c4a8312d3e7dc41cc5e77308ec32590ee",
+        "B": "7628ddf9e529e45e710ddc13c8a95eb44850fba972517decbb19ca68323f9d5d"
+      },
+      "future": {
+        "D": "5e06ea850408501751a876c6abf18b5d5aa2dac5057b36e3d6da710f32dffc52",
+        "B": "779ec3cf62062f2c848a3b2dec090560ed81a63d36f17041f1ee6eebb37fec8a"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 17,
+      "seed": 28122027,
+      "history": {
+        "D": "337325b064b6db2f089b8e23a809ee7c504aa287dca47d6bd095d7519f480fb5",
+        "B": "5b1f02b8b15e403ff7695126111ffa7b527f8ff4d352cdb0d37f31f9bca40eb9"
+      },
+      "future": {
+        "D": "be5e0e64a5aa0bd401f909e57e09888302ad72f58a6573fe2f258a81add5e3f4",
+        "B": "1908d3411f3ec99b1d20c57258cc8abf9a03fe6e7554238d6e500d3c4172b700"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 18,
+      "seed": 28122027,
+      "history": {
+        "D": "18379dcb7b8c7e33f1d92a4c92e464ce39eb520f1982d6fd1396b53c388af8bd",
+        "B": "9df5d7b65b1a0e84327add75458414903ead35eb1d626bbf4f2c5a775a406f96"
+      },
+      "future": {
+        "D": "379bea7885c0e9c155353c723f9a8a9fc8c7688bd4bd1fe0dafdb2ff0972be18",
+        "B": "32a236e7e253169ab01fefc5dc7e412b1dc294583490f6809df70134acc6b2c5"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 19,
+      "seed": 28122027,
+      "history": {
+        "D": "bf520144e308ac754f77e4404ea6c2002ce755c84fa7e36d04d7f9c894d0fc26",
+        "B": "55d15da8be9da9b62769ae14b93b3ecc39dbce6ce94794238d4cd5f36f27fc09"
+      },
+      "future": {
+        "D": "4dee54e1a7ef562e790dfe78bcee7d9762b514ac3efd90d854f4f18969a38f7d",
+        "B": "956ac5b789d7a3be193596e1de6ebc3eb74fffab10e0382390224fddaaf01ced"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 20,
+      "seed": 28122027,
+      "history": {
+        "D": "222c4c54476dcd547a3715094796fff2d2440bc917c0948b2bf3a25a10eeb9b6",
+        "B": "676beb47aff0f23125dbe71fe5c23ac84968199bbd7665fbf0b1351b46b72955"
+      },
+      "future": {
+        "D": "5117fa4bf92f389bc79becb7657eeaf031e5059344b4f0b3f99003d8a8e10cae",
+        "B": "36775af31d6c82c4dd56ece7a0ea53254644ee84b7c32e2cf805f435d038ab85"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 21,
+      "seed": 28122027,
+      "history": {
+        "D": "9239170c8f0f6db60a78faa06ac046120879a86548632a3f46a7f57dae71ca89",
+        "B": "8f8d1b7a3aebcf3a6cb8c7554ac90a1c5455fd461093f5d46c8e38e3a8bb5095"
+      },
+      "future": {
+        "D": "f081b4487cedb0afa34972eac28e4993b1e59a188c148df1e1bad38afb393698",
+        "B": "076dd81b775bb42f3abda8a70297dba909c3098576e9a9085095ef2375f75e6b"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 22,
+      "seed": 28122027,
+      "history": {
+        "D": "7fa6d03d1f3c9202d48849e176ac4aa5680298e7cb0d74976173adc0a3de82c3",
+        "B": "816f9292fd5afdc1cc3c7421fb91562972c486e3594907362356ef656cdf5c5f"
+      },
+      "future": {
+        "D": "3740c7c7ddf66ee34218c920447809087cb764d4bd47e008a43e2b9f8d2df4ae",
+        "B": "e361109c61797468c6be3a7cd474f23e37f284a0fc500085102139582fce1d94"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 23,
+      "seed": 28122027,
+      "history": {
+        "D": "c94a6f7804cbe9c435ae0c5e6b798593cfa24a0427b735fe54e6a6a5ed4396b5",
+        "B": "5cf54142ad437a2f0ed36af3bfe6e10cf1e69a0d7a464435f4d41c2253f099b0"
+      },
+      "future": {
+        "D": "c6fc7d4c31ec3083d719ed691bab083d74ffef5244f12e0e75b25651be2c860c",
+        "B": "a1c520a71da757aabd202f30d5e64ddc0f39e71bc30cb4f3f1bbde0a6d49976a"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 24,
+      "seed": 28122027,
+      "history": {
+        "D": "2468daff30292ffc5b6547fe5bd4ebc7bea4f3d144b689b7586194488a7d74ad",
+        "B": "846174c5f78e7106887cc32ef903dc1b041057d0b360d9f97e1ce8d20e542cd9"
+      },
+      "future": {
+        "D": "6725d383778ca09e21b98292503fdea681c302736d0e765165c91bdef0d02535",
+        "B": "c2c54ae9acf27280ce306b05995798958811bfbc3ade3db00974ea11982144f0"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 25,
+      "seed": 28122027,
+      "history": {
+        "D": "109d0ba7442b093e4b5253ff9dee16576f7d733163dfd1f9747c7f46a070ca35",
+        "B": "1542fa21a05a6b2688e871095bca7202259b91079f0e0685ebb1c9f9643df533"
+      },
+      "future": {
+        "D": "242eab226f5fb3d0e4ca28840bd95bb1a038f3dd06a19cc2fc43647e70c3431a",
+        "B": "74164ab864ece4eaaa04a7b1fe0a8cfb67d14253b5049ff520fcbf9bab6d896d"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 26,
+      "seed": 28122027,
+      "history": {
+        "D": "3c3d180fa7e875e6346a0797f6a6a261d494e35c70906301dc3626a372060598",
+        "B": "c251cb8f54fd4c4a4637ab22390f1a9b3cf9bb951109da18b78b598e136c1a0d"
+      },
+      "future": {
+        "D": "99824f06989c44d80272ad5e2d7c4dbbcde8fd56fe9aba0b91015c06521ac419",
+        "B": "cf7cad79c929944222d708da8990f70ebb5af76d7798c8923404f8540c4ae519"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 27,
+      "seed": 28122027,
+      "history": {
+        "D": "341b53e275de7987f90d1b5b1daebaae6de41c5c617d523b45510d1ef5e33752",
+        "B": "748bebd457515acc8a6e0a0c5e08a761ffaac920e9845d44c94bbc2e6d775430"
+      },
+      "future": {
+        "D": "4f6e77cae1b367f3b36683557dbbd8b61b37831eadd5c6b8ecaac163f36ca682",
+        "B": "1456a6987f6cbe10be986136ac9e5d371c7917a99c830cf268dacbf36cadb108"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 28,
+      "seed": 28122027,
+      "history": {
+        "D": "f160b9510c1d51dbc51b1f792be1838c97cda4e290d1027ee8f1c7c1b3c7e12a",
+        "B": "9e1a0a079dbca36db6ec5e4b17b32ac8947e6b2eb480cb066b68c8202305dc65"
+      },
+      "future": {
+        "D": "2a1939a0157c031916c3b79ec4122f0abb293a3a0b72d21e277bf68d23f654c1",
+        "B": "cf1fcb7f1663bf663823c8f640c9caf1a769828012d359952b82bab6563e19ed"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 29,
+      "seed": 28122027,
+      "history": {
+        "D": "016db9cb557431a63895fc3234852be6fe875d5b81f9f5253726e6008f28f7c3",
+        "B": "e79d6e7ce0f0b19dfa0e1baf47c18b4faac45c284de11a8cdb9d413941e54c65"
+      },
+      "future": {
+        "D": "79972420e4ba26b9eddddc607ca1332ba2e03b6160ebe5f139e2931fbea415ad",
+        "B": "fdf7fab04fc43b464ac51d46e5534367c0dd222ef2ff6edf270bb1b6001a1adc"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 30,
+      "seed": 28122027,
+      "history": {
+        "D": "dd5c6673eb841cc82a4207b929c26a6c3a547d6041e6c9c831bf742c4e074290",
+        "B": "39d52253d2c097392ed6d14fca3504e591744f071aaf8d29ac9b2931c79594e0"
+      },
+      "future": {
+        "D": "043c4fbdbb17694f92c95d05bce2debcc17388bc02d1075440f7a10511e7dd6b",
+        "B": "8e80c07d72ab2ed58bb461e0a848a4c305e3622b4aa88f3c6d052e39b5fd6102"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 31,
+      "seed": 28122027,
+      "history": {
+        "D": "abb1fd1cc5fe95a09c33a5a1695b46f8a05134465419fbc01248cfbb5f892941",
+        "B": "210c12314673b473bc9a7446292932490430e01da93ab19920e906745372fb91"
+      },
+      "future": {
+        "D": "295eff16d52b5167e5d22ea3d5d72a1b7041232de873fa670a9fefbc0f99307b",
+        "B": "bd773c27cbf7056b68d8080e7afa0fdf6a4198fcd3fdc57de6bc6439a25862e0"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 32,
+      "seed": 28122027,
+      "history": {
+        "D": "03cece7146e150bc520fdbac156ee718f37a74e2afeb2b476885bbfa946c08eb",
+        "B": "e319f5494cd97f0a3d7229709bfa7d1ae18349c45fbcecd23aac04faad344825"
+      },
+      "future": {
+        "D": "e291955d8c27d6c7c526c459f71c9dbb311e5594f7ef5c0e2a2e1e527ab1e571",
+        "B": "4837def815ecbb0ea3e9ac2543af3b319b14f8e1c20b8bc1630bd62a93e3ae9c"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 33,
+      "seed": 28122027,
+      "history": {
+        "D": "8a4b450a5770663f0f4642b20cf5ba997c5dd88afe3b82f08a8610015800f279",
+        "B": "c99c62ae21a056b813eed35aef50908f7f3a125551152c5708379b9d5d47429b"
+      },
+      "future": {
+        "D": "77189040b160d6394d71600980bed11957fa7ab4aa474c3a24a4033f7be8b2b3",
+        "B": "5ad5b7527816b060a3dbcc0397a696342e6092146de96ff52f6c8af8d7c0031c"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 34,
+      "seed": 28122027,
+      "history": {
+        "D": "81d7ac90a462a0de4cc5fc5ca59da0ba60f8812c79f28c30c43c19e804d8be04",
+        "B": "64e7459919a3bd36b7ee58605aa34b1da4c95bd2e9eacb0afae9c3b0429a56d7"
+      },
+      "future": {
+        "D": "bc7493afd2ac9c36978d9dc0fbd73285afc2c777fd04e000063aa23d25bea514",
+        "B": "cafa461313717a0e0ee5ae0b7ebe555ec1f9b3f20feef10a1781e97b4e93bbf5"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 35,
+      "seed": 28122027,
+      "history": {
+        "D": "a77d268e96258a55285e4480fa0510b9bb60433203e2ff39ba0d6cecde532474",
+        "B": "2b799031ae7192e93e8f3d4fb513f694e2ca97b4658d224d668ab178a19e3d50"
+      },
+      "future": {
+        "D": "cc52644c99efdeeb57ae95a9cec92aa25cf6c35a7fd35e4ba4c11cdb24d34d92",
+        "B": "58ad6959be81b16daeb8b7f7eb9f6391567d89c158584cc63cfae70951f1bf71"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 36,
+      "seed": 28122027,
+      "history": {
+        "D": "59836c1ad384d5f6a0c9b42d679d99270630249021878abe2b6824184c2d6dfa",
+        "B": "0e12400fa151acf8dcf948039025c7aa598b954597bd3a6a802a006563ef8b11"
+      },
+      "future": {
+        "D": "aa3a31c5c6cf3b62d5247808f5780642c7783f703e77cadfad3d3a3ceeb615cf",
+        "B": "3a35e4f9543b82623592df20b1065efb8c47062d6ed89f68cdb0f86491543e19"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 37,
+      "seed": 28122027,
+      "history": {
+        "D": "366ea59283e80da32fe69cab43208e7fe12d3795f30fa7592670e8fbf804ceac",
+        "B": "2fb7572fae04169c618b5c33c999d1fef1d2ab6abeda0f8a7ee65db3205e8b99"
+      },
+      "future": {
+        "D": "fcac756c0f9cd280356ccb6bf1dcbc6804dff0e686d92eb674aa7a3b1a9ae0cb",
+        "B": "ce5463e2bc313c57bf5ae2848edad59795e6394338928b5f65d1b58107309a15"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 38,
+      "seed": 28122027,
+      "history": {
+        "D": "7edb87a9caaa672a5417585cf304eae70743da76b44d710a56f30159fcaa5621",
+        "B": "5ace55cf1aa81b8634a4e0a8400daa5805c4fee63aac0f50c002c2f2c5087734"
+      },
+      "future": {
+        "D": "69eccdf318c0cafafa81e7a185d5b6cfb6a03e75b09a8dae941c59f40ca48bed",
+        "B": "b5aa163cb49f46eb392d2ded29f12c05a2beef1a2385b23f085489690caa9b0e"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 39,
+      "seed": 28122027,
+      "history": {
+        "D": "332564a34562b2bbc700f12c56dddc49d5c3e3757499502045187f2e9a5a6453",
+        "B": "c8f5ea4a9238618655365e95ffd9612b37d159a8d95c799e3906bc8f3f832a5f"
+      },
+      "future": {
+        "D": "2179388a2837e9daadd43f8328c3434e4c123976e203967f668cb87586cab4d5",
+        "B": "9768c5813bf2128aed0a483d09651244245a46469864b1111c889e667f822981"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 40,
+      "seed": 28122027,
+      "history": {
+        "D": "eb199da269021e26feb29333e200b424e325b4f2bbc89ebb7b5e6b13edf59e60",
+        "B": "669aedb9476b8ec64f5961a0b14d88238fb2000ed78cd43cacb100b9e992e01f"
+      },
+      "future": {
+        "D": "d908529ab7ce48ae01ee2f768e2d2bd6b3f61256517aa4e935a1f7bcbd064177",
+        "B": "a46c47480409a0fb42ff27f0cff871762de0821efd634d9da1958d2a81c2d89e"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 41,
+      "seed": 28122027,
+      "history": {
+        "D": "1b10b64473a12e41ff305fa56334a151b1c079e594bdc360a51dba7623fcecf3",
+        "B": "8682c084ba4b04461dea4ab4049b306111bfc28db1189947151b66ddb3c2c516"
+      },
+      "future": {
+        "D": "c7810ee67077ce3818c25e4c6a2fff5984da37809222415065ae9d2ed7c9bd08",
+        "B": "9691fe85f1c73951c65d900038b363699da9100719c1534a87158757dab9d566"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 42,
+      "seed": 28122027,
+      "history": {
+        "D": "bf7e33ace6ea97e7afa8b0880c7ed42de77da5dcff334dc117746e6621364a45",
+        "B": "696cffaff7647b6fb31618857a48991678bf0376fa06d47d495fcdeb293c77c0"
+      },
+      "future": {
+        "D": "03c2b4565bac93d40bec0ae70cd9247b9b723455b81176ab89b17027a7ce7df9",
+        "B": "a8503e0b02836d90eb5510ce21c6a9271fa4362b7558dc6a9be4ce9586456993"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 43,
+      "seed": 28122027,
+      "history": {
+        "D": "5229e1398aebc04b61b16cc881db42eac4149a8f6bd574ef8a1e483552eb0f23",
+        "B": "9108d4f5d3d2e598dbc3ea2ebd2d57ce06a2c4ae2650fe6abf3ca8a3fdad140f"
+      },
+      "future": {
+        "D": "a0a47824323f8dc327544413651107a57043a5a8d3a3c7d0e26912bbc8071bbf",
+        "B": "3253ddb8c505f7a4f6aa8058a7e5670b89984ac19ff3113680cad9670a08a091"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 44,
+      "seed": 28122027,
+      "history": {
+        "D": "880cc125e8bfc14e1c4596e7395117f97cb3680cf7b164154dab092b66f18616",
+        "B": "620f628fb424d5022cc501ba9a89f17bd583e93ba2237b55a2338546979041d6"
+      },
+      "future": {
+        "D": "fd8b376c44b5d541416d6ba3c11d4cc3c7defa7250ab0a24f04fae0f44346108",
+        "B": "7fa8aaf538bf2a6817885c5d1ffeba2d42f67b3c965e2fafdba4d05e046522fe"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 45,
+      "seed": 28122027,
+      "history": {
+        "D": "db772e1c7f69504f4b5310397f3a123a93af94a0a1a673c5ae9a9ad47bc8e951",
+        "B": "d09e0444ac51b158a28e85e541ff923e745f4d23ffd57cd8cd11b57a34d574ea"
+      },
+      "future": {
+        "D": "22c80520bf11eb545f4001d9f3e75f6dae596db301a6163f2ccf2e7c3351df40",
+        "B": "160d4348c4ff3bc189d1d0756556807706fcc398d953ea29f1ca1652081d8618"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 46,
+      "seed": 28122027,
+      "history": {
+        "D": "ffe67bd8c794fd3abfc8063e14c170be6a7fe6d6be1a943c3a139230be40e6fa",
+        "B": "fac125d43094fe408d711ab92e84e034f1dbc92d2cc6b28b0cb8094731b28b3d"
+      },
+      "future": {
+        "D": "3aec3f86ca269015aefd63d8af07cccdb15fabca3a52e3c597e4d7d02a34e8e1",
+        "B": "5dde1af5046b1dbb64604b0c3be6d1a4f889dd9f65f3b3fa0bcf783166c12cd1"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 47,
+      "seed": 28122027,
+      "history": {
+        "D": "1ca96d61133b75f4c35641461222a15a4140b9015662e8959a5d6d3d625bf9d0",
+        "B": "2c23cd5c29bbc48f8666458ade96ae979ca2e6f1c0fc536afe3342b5b5a1b7eb"
+      },
+      "future": {
+        "D": "8f95928e6c0eb128ee2f5671f8996fb5cc14f5ebbbbf34b52434f790ae7fe946",
+        "B": "63296deefda8bc4eef2f88fc279da084bf3820d5b8eac37d5618fb0861d2252f"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 48,
+      "seed": 28122027,
+      "history": {
+        "D": "11a4296299ff9d4d13bacec580e5a3583481770d9e808db4bc96b4137d4f5585",
+        "B": "f23c0da948c215aeacaecd8bb7ec36574a3d3410a8db7e64dd1fd19e1e87ef66"
+      },
+      "future": {
+        "D": "15ae23a2c398ae6e3294024e837fae54d4e3c8a4f3c25889f813edd4cdd11ee6",
+        "B": "d23c9e15e275210d057ffe5459945427760c7b2ee5c8b84c826038718138fc73"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 49,
+      "seed": 28122027,
+      "history": {
+        "D": "309672a9743e064241135c82da747e6b3219f2793ef620e9c4752d1daa90906a",
+        "B": "1cb4d6695fa1577d2c95c2d89a7d367f825ee9f44c689c7e1083ccadd3b0119d"
+      },
+      "future": {
+        "D": "054f3a57eb87ba399ff22b254550c6c8c4a11d821121ad6203add84203f3f968",
+        "B": "2e47c9c0483e38336fc834412bea4a98d0f68868b84e4649ace8a993738b0229"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 50,
+      "seed": 28122027,
+      "history": {
+        "D": "c522e37284a9674a78448814629fcff9d832bba147c6cac8476898db32316306",
+        "B": "d6602e7ac42ed4d90d9b23376c71b29a2221f0457fd83f56a2b0699474640728"
+      },
+      "future": {
+        "D": "79478d71e97f83b08666cd065dc1e500e4cbd53787bccdc70ac5a67cb2e56702",
+        "B": "4e7595ced1f35b22c51f16833a5fd2df3e3fb5be4bdb25b1913022f5868d3796"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 51,
+      "seed": 28122027,
+      "history": {
+        "D": "0fdbbaf5aa11191dce912149fde005093ef38c948dc0915802ad2a9bb62714ba",
+        "B": "7f8e1bf4fdb367a4c44160b13f97fa0ed4a0e334d91df99725c7ec972932c690"
+      },
+      "future": {
+        "D": "1bdd469522829316df16f48194c88a255910b2715b3266462c8c7994d9b34f86",
+        "B": "aafe5645a68f024de78e728e7dd700536f12d9e7c5bf8d141a4acd4573219986"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 52,
+      "seed": 28122027,
+      "history": {
+        "D": "b3b6f579a711c29ca9d960c4eb3d0f439edbacc54309cc3fefdce8b12c3a334b",
+        "B": "27270bc4504d59d7b249d2061f369e5868577b961648de752f1e38ae1cf15ce9"
+      },
+      "future": {
+        "D": "8e6952cf06b9e000735e0f990a28b449a258e9536ddb2f720873a512da44918b",
+        "B": "7250d70a82ae0e56ab9eb962d3afded870debc924bf3dbd0eacf29f4bd4c2bcc"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 53,
+      "seed": 28122027,
+      "history": {
+        "D": "7eafb743817e1455710338679324ced44210ff0162a36d7e1490c0d11b862e63",
+        "B": "fadc5a2950d2a2de471af1a9cfd340c382d6d8837daed7fa4751e792d9c4a2ee"
+      },
+      "future": {
+        "D": "187c16f152119b3c185e992445a95d2d81aaef37837d6c6c20eaf53370597d90",
+        "B": "d606e51ae8b42862e750bae5a97d37723223837ff4b5524749a8223743f759e5"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 54,
+      "seed": 28122027,
+      "history": {
+        "D": "f1a9980002cef80b7258eb270100b25fcb2d259937b71aca0b9cfa5e280bb7c2",
+        "B": "ccbc61144a0cbd77d2f47b41bc9ae3543c7e9d241849d1982834bec30bd30ec9"
+      },
+      "future": {
+        "D": "e2e196e0ed9017814f029aa82c1e8b2f1c63ee02197bc39d64d3ff9dae346a75",
+        "B": "3c962df20707e16a182dbc9dd2c74273ed28495af96d176fa13bc5f07c2696d3"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 55,
+      "seed": 28122027,
+      "history": {
+        "D": "6d700b5e480db7e569db8c4ca1d759346779001f14fccf59babc0109b2b51c85",
+        "B": "c7aae958053c6c601e88a10560f52aa3c98c69661a1802620eacbca575c4af01"
+      },
+      "future": {
+        "D": "a33c0f1c5050f753a3eca4216b3669976b5dacc449eec29cf7acbdedbb7e2121",
+        "B": "efac7ab6da07a582e55ab454ac25de60a6b83ea65c1fc70d6ccf302b2f2e1003"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 56,
+      "seed": 28122027,
+      "history": {
+        "D": "bf9c40aaf74be075637808105077fd42e162fac6b2c9e28cffed9bb12ad8d8ea",
+        "B": "eb4e153afed9a084bda49fdf3b24eb0df50e078c5bbc7989202deea6a7861771"
+      },
+      "future": {
+        "D": "66616d3cf6da4cdd54ea69b977263867e06837dcbb836cf55feb78f0db393d19",
+        "B": "f47b979fb1217280caba22a40c7c61380985050effa228da243aa085ff2be717"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 57,
+      "seed": 28122027,
+      "history": {
+        "D": "c637c7b41cc38aeff8a6c1dae71f429edccfcb9c505eccd0ada21dfe3d008c8f",
+        "B": "3ef8b2baad6adf7067ceb9c3abda8567e2fd6a533d327ccd5433134836966b9a"
+      },
+      "future": {
+        "D": "4db652f4adf05fa16f71a48cb275cf0041838167d36a40f617a267ab77f377bc",
+        "B": "ce4f78734f1bb3d77d022cf113edab593b0ab97bd9933bcd56d168122a045fe5"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 58,
+      "seed": 28122027,
+      "history": {
+        "D": "5ecd0716ef21afa585d1ddd9831e75e65c2f878e7bec3158b0652504cde70d83",
+        "B": "ebb70936f1c6b31abbde7f20e95ac02a5134fa18fb4e561175c431a2365b8d30"
+      },
+      "future": {
+        "D": "1b3a979966f4331743ac847925db594a2fa0e12a8a9c72020d246e32a68c0652",
+        "B": "e4093099af4284acb45cbe11a48c7df95fe7acb928565ba31922a3dee8573bea"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 59,
+      "seed": 28122027,
+      "history": {
+        "D": "9b243ecc15399d56b8a17445b2498cff52c9054f5746542c76ed8706609307c3",
+        "B": "38ea431eb23f70b288df3ceca66310ab0c24ecdd3828ebffbbdf0005b8f95926"
+      },
+      "future": {
+        "D": "9f0347c5056d277b2b4b64ed566653f8985926cf501ba7dd99fed2aace6226a4",
+        "B": "bf2d9dd9bff143d1e15eaf5041b8f2999bee8400468b5dd93d3b2bb83c8d665c"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 60,
+      "seed": 28122027,
+      "history": {
+        "D": "41af6789e443e655727658334de2dad015ac124c3a20f9896c932d65a0fd7de1",
+        "B": "84327cba2c79c1906672a5da1799d814d53a679f97bf36cfcb198b36e0f7d2ba"
+      },
+      "future": {
+        "D": "6a2672d65551eca7c5137a554a1001024c0f47c7b4ee43d72f18150128e47854",
+        "B": "9a9932d58e9a051bed55fa83534fa3db33bd2bcbe9d762debafb4f01191cb274"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 61,
+      "seed": 28122027,
+      "history": {
+        "D": "48ffb560a30adec1fcba921612debbe54232772835a19109366b221863dfe661",
+        "B": "c153dc5832a69ea2cb16f2786d07f088eab62099d44ed637c68f08556dd99734"
+      },
+      "future": {
+        "D": "6c4412ae00f416a69db12985eb68b5ca55df812ba61690f0e86d8e5dab465db8",
+        "B": "c9360bea4502ab099573e8a00780b298c46b428ee77cb223717fdd441500ba2b"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 62,
+      "seed": 28122027,
+      "history": {
+        "D": "a32ec11e55b28f28921acd47212fa64abbdacf47c1d3229b0b28a6ec41f3930b",
+        "B": "3c581a6f62d32d7caa2791f118d15eecc9f90ae1096aeb57a6e247c6c3cb4bef"
+      },
+      "future": {
+        "D": "02a904c4a598dd14a4c42e64be7a394b7c048181ee38c4c48f35d35bf7b01eb1",
+        "B": "0afe2cfb1dfd6a3f6fa65ec73217006aacf12fbfad9c07f23fbbcce6ca8b17dc"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 63,
+      "seed": 28122027,
+      "history": {
+        "D": "902d392709f5702564847c5dfbb8d4411ee85d59b18b8009ce4d8b80138dbd64",
+        "B": "98954e5eebce313b6a67b2e0efdce65f3b1e4e7da8b32551b7865c862e690bfe"
+      },
+      "future": {
+        "D": "b0a7581190edff2c26d2aa11ef59327de8b6d156d67c7e8a94b7004806914b93",
+        "B": "90f77f41149e4903d89e6d95333ae902b70307282834ab8f7ce868a78618ffb6"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 64,
+      "seed": 28122027,
+      "history": {
+        "D": "897c5594dc803f011254ff3550c15fd9622decef09e6611a60434cdd0a91db29",
+        "B": "2b10aa0e703ee5cd6724558caa7b0d81c200db54163a90dee341a910db45927b"
+      },
+      "future": {
+        "D": "073e51bc96fa615462ec44dd382fab1627abdeabf934b525bd10329e7d2b8711",
+        "B": "eea1562cd7d8c704b292b19ddeeb79cefebd406573bb047287198a550825e93f"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 65,
+      "seed": 28122027,
+      "history": {
+        "D": "1b379cbf6e8f43aa60a048868f93014d339a22998b253747303ae0d3e1e2af03",
+        "B": "4c259ccf2db2b3542dafbae6a6ab112f1454d81d625aea8692a6d7e155912fb9"
+      },
+      "future": {
+        "D": "006a7a9a61c94537826bc11ec62b7df3fc6dc8b6bf512802dea1f14b3b7962a4",
+        "B": "1a88197f0ec1567f5c0d30613b50c8f5d82016fbfe1af5034aac7cbaea6fc69f"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 66,
+      "seed": 28122027,
+      "history": {
+        "D": "45668be218522a0003c0d558d60255b22fa40fda0a5d05a6ee5f7fc85c2aa0c3",
+        "B": "8ba20ac1b21d6103233d82bfaa9fe2f77d9900b28988d77941de14fa5a7c743c"
+      },
+      "future": {
+        "D": "af328ce3701e235cd76754643540d3cb171315760a19f69ce68d26811d58e908",
+        "B": "4088aa67c9fb09faaea5a0332e256242b7a5ae447380272b4541c0547697b22b"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 67,
+      "seed": 28122027,
+      "history": {
+        "D": "60e77be1d9f77834ecbcb410a5846dfb7568747aea667c3e12fca2adc246acb7",
+        "B": "b3578c5a33e5d29fb7af043b092c6e30dd17afa20a490a46496c232399461c93"
+      },
+      "future": {
+        "D": "862167711b77d7ba38b03bb8e1982d679a206b4ba4ba8285c454daabc46e5169",
+        "B": "9df6043d807ec9f04f19bca88a905415a1c2f1ca3d05169172b9f8af80f906b8"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 68,
+      "seed": 28122027,
+      "history": {
+        "D": "15f03cd31bd4ac71773782d16378968ecc0e37e0678b878aaba949eb6d203559",
+        "B": "5a21dbba626690d5577f00cf6ba788fd78e438238ec5a8d7425a3f80f3fddfd8"
+      },
+      "future": {
+        "D": "335f156494745ec0d13f7fb5ea382b7ed6cc86930c38133f39b0c75de71feda7",
+        "B": "8bce4735a925ce627d643a1c2dd9144d5228503024b26eb89130288bf57bc943"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 69,
+      "seed": 28122027,
+      "history": {
+        "D": "045a2bb6b7b2108c2f6531f476b0984034f40094737bd52751414457850055e9",
+        "B": "a9ed8d821ec9e84a7a07f904a2fa8214b2f83c19b39a9f322e7768034d37f467"
+      },
+      "future": {
+        "D": "49851fb4014f8173e2d890e1eadde25739990b07b16ff7c479186539fd9cfe6f",
+        "B": "1f399cddc051fab323bdeea30bae5ae3837adace65c0a37d7201046a2d7199d7"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 70,
+      "seed": 28122027,
+      "history": {
+        "D": "f20cea751953ac5dbab1fe0eb947a7b6dc0cbcc4868a026422e34a44dee353e8",
+        "B": "d3ae54357d254caacb3c5add3ba804b5a35ee59b242b797136b814dcdfdfba93"
+      },
+      "future": {
+        "D": "a99705954b3b2896feb0ad2772585319ff4f991db2f6477f2b4cd8ed782c468f",
+        "B": "06b3d986650286d377749b2cac16aad3b535b531ab578a918f502745e6f765b1"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 71,
+      "seed": 28122027,
+      "history": {
+        "D": "6f3b3a464f39de8148e0b43bb6821bb8cdedba1e7053c507bed26040ff500f6c",
+        "B": "10304eb4348ee08f2a9073dc1194534d8b661cb60d0049722b14e6a2233e9334"
+      },
+      "future": {
+        "D": "b822501728b5d0153354019ea93c6b41f2544db8297bc91d2a43c4b725fdbce4",
+        "B": "e9d0ced31e1704b366f8cb6b0165f1c73bf8a9b79427a7b178ff798d9853b2e0"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 72,
+      "seed": 28122027,
+      "history": {
+        "D": "5da400438dead02ab9c136055af9969e4d992de9bd00f5c03bbd7918fe891337",
+        "B": "7909b8d5ce9f360db13c9b75ba6532f728ea2325c8460b16fc00f07f7cf74345"
+      },
+      "future": {
+        "D": "1725ae46303d31e115b527468d52f335b24eb9060895a15f9580786c494ceec5",
+        "B": "3f792bbdfbf637bc42f97b4922e0b85fe4334f70aa8ff3ac048d20b3c1f3a666"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 73,
+      "seed": 28122027,
+      "history": {
+        "D": "0383a6da3ae056e677e5778d055e01ccb843346dd8fdfe81f8efc97870945678",
+        "B": "ec501f8a41ec7fe14e80e91321e4cb38906a24b7b3afc154802a0ccaa485fcf5"
+      },
+      "future": {
+        "D": "3507eec6820054b2ba6743eb370e3123e2b2b3e3cc8afa8b211f7f22aaf31fb6",
+        "B": "87b53a868895bd1d842f9936f53f9d15dda9f6189f7b389342687a3390780b0d"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 74,
+      "seed": 28122027,
+      "history": {
+        "D": "6214fb34db8a6e5bc0cc8ac846e85636feb7d5002c79b1ddecc23a5d528ec235",
+        "B": "ec2037d05c4501a331fad9ccec65c0ee520188c1c98ee2185aac5e84905efa3d"
+      },
+      "future": {
+        "D": "835f79b45a1d3fb5549fdfefbf1fecc69e20d16ea38f9b651b2656659710009e",
+        "B": "7d81038323d3545a369883ece8791ea64d5c4426833a1f238cc94bf5d5dfcd4b"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 75,
+      "seed": 28122027,
+      "history": {
+        "D": "e64d610f3907aa071447339542c7650d68eed35908f61364c71f8e98b72773cc",
+        "B": "dfda2cdba64332b2f08ed453dd7a50e3861f64cdd4efb26fd72b636532c90e8d"
+      },
+      "future": {
+        "D": "21d4e13d0eb59606c2f0f4af1c2f488fa5bde1eacd195279c6e2e57025c81afb",
+        "B": "5063ccbaad04ad5d459d796857736138d10ec8573426aba65db227921642f314"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 76,
+      "seed": 28122027,
+      "history": {
+        "D": "c4a89df105e37f75829cec432fb70b7caed0e8cdacdffeeafffd231cb61ef95e",
+        "B": "8899aa5b9a8f2c808e50b1ef0322c69aa609a6dd499d2c5df8297d3eec50631d"
+      },
+      "future": {
+        "D": "a08b66694539d9d141a1d9edf6e2f3cb6d625b1d9ef89eb449a7d4acc6c7e76d",
+        "B": "74fbbe6afd895890a40038b775e41ec64c342260591ce6536c27b2c3e6f29c99"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 77,
+      "seed": 28122027,
+      "history": {
+        "D": "d6a6cc8d8aee7f3d8055a2a86e69f48ecb926fe3c58cf1f92acb5bb356b57286",
+        "B": "585cddd2aff2ef6151f48555e8d5165dbd284b402381f9f2cddf63b4df3a8ece"
+      },
+      "future": {
+        "D": "3ec8d2b7dfd966f54b1f26497e8a0ce91cdfd8893ae27e9b6bb0318feb26100a",
+        "B": "351721d40fe037a151074881745a462afccf335fe71febb6349db9d0613aa9cc"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 78,
+      "seed": 28122027,
+      "history": {
+        "D": "49e11c102a734541b2dd4065b2243a45e1b3b9e1a6a3cbce56fd4ef588e599d8",
+        "B": "0c709145013648b0d361b3e00f394db7f16e31886f54c5b45c1dac05b5155ac1"
+      },
+      "future": {
+        "D": "e7f5e7682f75a9454c2e84355e2194d92515203e4d24244a9e8d4ffc824b8a25",
+        "B": "8bf021258f42c1e30ed163dce2bf40f44a7b13b94a5eb1fa88af4097c1130dd6"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 79,
+      "seed": 28122027,
+      "history": {
+        "D": "72d2fd8a925dd846866c044772a042eba9dab0a3f6f809d62aef76fb27782104",
+        "B": "4f47b1c4f343f595e1729d6934a741d0ba2233b069c305140cb35c2509a42699"
+      },
+      "future": {
+        "D": "68b6418ec12364419791f7be6027d83d22374c9a488bbbfadd198931a0743567",
+        "B": "615fb85370d942ed0d76c12ce94bf64574ea5cf36b281ea115b7ec70e88b31a8"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 80,
+      "seed": 28122027,
+      "history": {
+        "D": "6ad0a116ecabc74a406b9218d680e0ba297c1558373bd8745737b16ea91d5d5b",
+        "B": "72f867a2e12e397f99045f62bc29c07e3be2077fc678b7c8154781917495b0ca"
+      },
+      "future": {
+        "D": "791c9b631c8124c33cd34617ab2a6cc1c25ee1a5fb31a45ab8652de950481fa1",
+        "B": "e85d667b9588c1fb76592cd83f5015a6217c1645a0c791c09cb4cb150b3ad477"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 81,
+      "seed": 28122027,
+      "history": {
+        "D": "15b84cb923ed5079d14fa162b8d0d8deafc259ec54cd043b66b79951d4831c1a",
+        "B": "e9c93a44f56caf6f0a8edd1fa7f820dd29cf8dc0c5962348d0e94ae7771f0daf"
+      },
+      "future": {
+        "D": "b87522210c664bb94b23c7f7d3c5559e698a4e355afa2e25da5f608f2dd182b5",
+        "B": "c2bff90115b9f9585ac50d0fa04105dd1452188b155b7f6f750ca1941a970730"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 82,
+      "seed": 28122027,
+      "history": {
+        "D": "0a55b0bd351fb44fe5eb70695f5dc416724a1d75f485078aa85ca36e922709f3",
+        "B": "ea990d8a3b43216d7759c0d293ea81051601819950320cda8be40d8a7a495bd6"
+      },
+      "future": {
+        "D": "70c3837c420b229af031f0afcb13571ee7f20bc8efbfa8f7b1177b6bb24ab02f",
+        "B": "b91e805571bf190bc33299dfcf9d11cd48c5061df0260f3ece250a5c44f5d59d"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 83,
+      "seed": 28122027,
+      "history": {
+        "D": "5431fc879fca8a4b91f7a09145b6a2b62e5203c6dee4634b9720c4152dc8fe03",
+        "B": "c544f01f7a7db5b9936889f285a912805160353768f313a0d8765c594ff073dc"
+      },
+      "future": {
+        "D": "60dcece8df36cd231ac5cbfca4ade769ea9c7d96c5d8bfc3528579391e89ecdf",
+        "B": "c16e8b49e8b906e91297e26fc537ee67d12552a5aca659fc93182bc32bd19ef4"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 84,
+      "seed": 28122027,
+      "history": {
+        "D": "523db616b1a0281619323654b6b16ec79b1237c95ca03cab4401f59a9ee74d75",
+        "B": "73d8d2e231f0f0dccbd35b832dbf75088dc725ae31a9206e01e7adbb8cadf9e1"
+      },
+      "future": {
+        "D": "ad4190acf04a32566380caf18af925882409f5346d442484bfa5565cdb6cfe66",
+        "B": "3e1a82e00796746bc2d0d4931fd5ca4c07fa1c651e50c1569155e500824916f1"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 85,
+      "seed": 28122027,
+      "history": {
+        "D": "d1d776615ca426cb9b353cfb5e34aef88c99084184d0c72c5c6c0a28ec8b5601",
+        "B": "6da9f1ba1cc1fed057e8808e76bfc9debc5b54a6a900d1e7ca60737aa41f74b6"
+      },
+      "future": {
+        "D": "db206a7337d09c5057d4cbdce9a4b3dd23842e059f91fe855c5f30a05fe7a545",
+        "B": "c2bea91628f1d93463793e97ca1604f2d8ff846e36beed40428b9b7187891b35"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 86,
+      "seed": 28122027,
+      "history": {
+        "D": "03cacb9b14f647113e920657db2c1901c6c105d66b16f8a363fae085dadf8260",
+        "B": "8ac4b65391776b74c3d50ae56e3f2536a863698bb6f60f3edbc648c269ade57c"
+      },
+      "future": {
+        "D": "72df57e617a78d89c72f94274bd98f54a806033feb8d0f5ec48824b980050ff9",
+        "B": "3b3e2fd4ec5efab98e38779e07dd5093ba228cefd8b2fdc1665970ef955cb7aa"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 87,
+      "seed": 28122027,
+      "history": {
+        "D": "22cb6374f389cb237f8a9c724a2b7783f1f9513576b86f31d590c5a9a0f4bc17",
+        "B": "a34ca6aafab9bb1f15950e5925bd519fec2a70f5802adceaf64d6918a538780e"
+      },
+      "future": {
+        "D": "85798d0b04d47cee05d07d1602b698e1b6cf00efa1e4225296685674b5e3250b",
+        "B": "15415ed8732b4fa193d4dafc34a6eb5148511eeff4ffd3fee7f3f9a42535c0d2"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 88,
+      "seed": 28122027,
+      "history": {
+        "D": "8e198efc5733c6dd7ee1ad8df6dd7b37228e0ace24c912d522436f366946ce83",
+        "B": "0ab874bdcb2f94541184e6b0fec80de4fbf9a8d71bb46e0a20ab7d402ac378c9"
+      },
+      "future": {
+        "D": "d52348ab79f99f20ad8e7c9e69b5fc76a9d8ecd90d553532185ea16cf354412b",
+        "B": "2d778f6f9f6f1edb32b3d5f84cff935afacdad490b92a14a5ca6f8626b432182"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 89,
+      "seed": 28122027,
+      "history": {
+        "D": "a1917d159f71f294aa4a7f4e2889b3a3877c5753cfb2f22fcc0a801e26076b4b",
+        "B": "1bb9272252f6a5804f2d4d869ac47fe76b6b8268b44e47bec2591ae6021fb25b"
+      },
+      "future": {
+        "D": "d3693fe379514d415a03b2bbf6d4e6863aa54a72b7374ba9c6d79992d5971030",
+        "B": "c53e6c1b6459841fbd35b6ba538653483cab85a197f41994ce1f738d17414404"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 90,
+      "seed": 28122027,
+      "history": {
+        "D": "739021a7b4fc65b6e93bfb948a45e70ae98fc9e843154d5ab5bfbde236f1ab0a",
+        "B": "8c75dff742a37bf1f84e859a609b1e17090f8cc4a2e27d87fba8b531ba72d395"
+      },
+      "future": {
+        "D": "a7e0b25a338b46373861cfc3f61b34480eecc8450cdceb8959a32999af0ce6a9",
+        "B": "22d4fb56dffc94c54b8c77788798e0e28aa47b51c8c7f1f2ac7fe457e0b03a4c"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 91,
+      "seed": 28122027,
+      "history": {
+        "D": "a8a6d68e45e1f4cb4e497d4afc40be0f2043d1c08418d6115fb9c594e6325f3d",
+        "B": "3ad0e8c86fb93a4cf1624abfb8f2d0a90822ab54e3df8530eb94e7ac0ac48399"
+      },
+      "future": {
+        "D": "faada56b052162a54241dd99192224a93b2c547a1c472cc8edba2e6cd5c265bf",
+        "B": "f45a594a6b436e2292cba4d10ebbb83f923b18bc6345b287d987e8226adf942a"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 92,
+      "seed": 28122027,
+      "history": {
+        "D": "ee10d39761a03b3af5882037b2f65aab0cf22a76a417fca2db54832eff549fc7",
+        "B": "524e56099c7b5ad48fbfbad60bdcbafba708186afe92c9b87824907006111e81"
+      },
+      "future": {
+        "D": "76c9d3e3d8a4a19247c1a8a34eb2c33cc639bcad9d4ca803280d442a56549ebd",
+        "B": "092f5ad10d35ab61bcb2702ba428c5778845976bfb937158bd733a4b12326111"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 93,
+      "seed": 28122027,
+      "history": {
+        "D": "fc22a9728a4f5bf38d5a7e8a0c92e9e3ed7e6d49f88af3ee61df3a706ffc85c4",
+        "B": "2a4211be11c77edbc08d425efb009404ff3328c3fd45fe72e454f7dab38c2d9e"
+      },
+      "future": {
+        "D": "8dfd9a9c3a680fbf7c69880adf2dd57d37f6fb290ea0673b73217ae876e75baa",
+        "B": "ed6e5e15084f64db51ce5316b53843c7cb872baabc3faad7b829762bf69ae80a"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 94,
+      "seed": 28122027,
+      "history": {
+        "D": "d6855855709351189731830eab4f95757e1cdda0fbdfbccea6df2905698669b9",
+        "B": "297ffdb22f4b0816c2df543b9888319550cca2e870099984dc60d19b97d52ecc"
+      },
+      "future": {
+        "D": "649892addaab74780e5b93914ec0e5b073f3bef19979428b64c3da24a8b2565f",
+        "B": "a8655a0c23e60e25b47aeb1d4bdee61f7d29a13f3a4e6ba3f464d35305d05f59"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 95,
+      "seed": 28122027,
+      "history": {
+        "D": "982f0c28c8ee96052eacd1fefb1b718061b8819c947e8b0072d060bab0d46829",
+        "B": "1cff5d7b5b120f97e3bc0128258bc780d692d7d588ef79da55f74863de41c341"
+      },
+      "future": {
+        "D": "c5435e61b13ada509c14793eeb0355271b16d3a7cf98db3152236f3a78744ef7",
+        "B": "1c13e751d3628e2f6b028217d1561cfb93a5d7f751032752a6d21743148d527f"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 96,
+      "seed": 28122027,
+      "history": {
+        "D": "fe610f2bbc15de81408d8bc056d694411486a0b18c9301d774853be4a86ba142",
+        "B": "27c00873c486c82861c0735dba06ed74b89e2dbc49024d0f0d57278775dff95c"
+      },
+      "future": {
+        "D": "770ca5188284dd471c7d801ba272f1eb411c934daff0ceb77d6ea5448f6715c6",
+        "B": "3df851b694514f55713c2b92de226d35b660ac537f144068849236d514ccc396"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 97,
+      "seed": 28122027,
+      "history": {
+        "D": "1f603059e1c1dd98f8532a8632010ef5fd628282741a6a7fbb84101ec439fdef",
+        "B": "a5975f784bb2f80d2a6dcd25b1cd21e4fb9e48a634533d3abc618e9863d3d561"
+      },
+      "future": {
+        "D": "bd85c5a72513f5826d3735db5b9e369f7ab9839d23108217c088025ceb5b3fae",
+        "B": "19a02d8037bfc971f8cf2fe40e42962674e2803a5cdffbe8a04858839ef648d2"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 98,
+      "seed": 28122027,
+      "history": {
+        "D": "98cba4d71f599ca7490a3901479bbab3f2706a72dcf652b4d67b99b199bb836a",
+        "B": "99e6e16da77ebf74f5af90811d9e31cea6a520920918a34a5d856455331abc9b"
+      },
+      "future": {
+        "D": "806a3dd325efe63f215771183f626087a216e1f52884c2cfceeccb707cc4aa55",
+        "B": "4fbcf70712ad00f492038db8c731f30def1f2c3b390966a58511836ebc056fb0"
+      }
+    },
+    {
+      "scenario": "separated",
+      "rep": 99,
+      "seed": 28122027,
+      "history": {
+        "D": "cddc85b66d0d105b0c86f1081f6df8f065272e9ae4d3486c785c20017af5baf2",
+        "B": "c454a45002637b03490335d612fc06cac22e107254e38c2bf1d42f5dca981e5a"
+      },
+      "future": {
+        "D": "f705aafe3678729ee1c913701440cb7e3670e798fbec43b00159bac95e74959b",
+        "B": "acb10d5f69376389cd0484cd6117ed935417874bef48f35ffc1777c5fef4f270"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 0,
+      "seed": 28122027,
+      "history": {
+        "D": "196df9a76728d2c7898427f41d5bcfc013b8a1bcc924e678a93970cb5d30c588",
+        "B": "a9781f5b1730023acd043c60d6ed59c0783e0c7240e6ded7911688fa9e4c7fae"
+      },
+      "future": {
+        "D": "ebe200a6e6d1184ae56520385b25023955f34152ad20ecad98f8f5d1664bedf7",
+        "B": "0eff7dbb46618237151bbe560a9066ff4d98c20dd2b56fa9d913ca97936011f1"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 1,
+      "seed": 28122027,
+      "history": {
+        "D": "66120b8812b595a372690ab4163e4d5e886780ea0001cbc5dbf78d4f201bb2c1",
+        "B": "8949e69d7372dfd58fa3b9b14cad471c6aae4d5cda16470f440ddab295970e7c"
+      },
+      "future": {
+        "D": "973b64982a4285b650271cb1223dbc3f324f20307490d842df38db462e7e64e2",
+        "B": "8f499299c6656466fb2805824e87ed033b638a7e3495ffa6c3f6e7acdf5babe6"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 2,
+      "seed": 28122027,
+      "history": {
+        "D": "c61a58a316447a934b11aef2791a1efc741a46d4acc1d94851b503686f126649",
+        "B": "044a292f6d155f9bde584821cba6b0b1a906fb68a0e3c4189edf2a75f488f9b9"
+      },
+      "future": {
+        "D": "83f947ed117be0d1f495724bdfcf289d22488ea2a60c0f3e8cc25047521350a7",
+        "B": "0396925aeecb44bc4ba6383337107af2e0c3432f24f893021620e4d539852a7f"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 3,
+      "seed": 28122027,
+      "history": {
+        "D": "a8949b8e77f23b513091e5e6a8af833d5b6870ab13f257b476ec399b30323f6c",
+        "B": "053e67cd5882a88241247ff74732842e140938aa0c4c1462700b64a08d31d3fe"
+      },
+      "future": {
+        "D": "6747bbf5f72b62d737e7bcaeda67ec0ffbad17ae8afb1046b6c6655c54d621e5",
+        "B": "3e29d3ba92321fbf399075111bbaea6fbba8ca77543ccf4aaa8d48424ca03ad5"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 4,
+      "seed": 28122027,
+      "history": {
+        "D": "eaba306e8108878a0ee535b590539b1f0fd1eb39f342ec025f9f25f62c05cf6f",
+        "B": "355385cf439966447aff39922215bb2d344db664c6686ed4f4e114af834dc237"
+      },
+      "future": {
+        "D": "d2dc13a06976ea4cc4615bd8fc7c44de3f195ab25ee391e99288b1995243f69b",
+        "B": "4d3bc219b206a43eac21ab657f408bf7b04db5120c74595c8eb5739d7152b35b"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 5,
+      "seed": 28122027,
+      "history": {
+        "D": "d783e52a244c7293772bc54f846be890dd88a0f585f4e1c81b77b9aea1882f2a",
+        "B": "df1e5cf7be66cf27867c6c8032baa5fc973337f7433ed067b5b3c2b6e2904ea6"
+      },
+      "future": {
+        "D": "54ec5045e8b61a543d6f5db2421d77515d70a5c7724f427e2caa58ffdf3dcfbb",
+        "B": "d85265bfa719124b1f2f10857c13686902c7c5b2add7a5065c87b62423f5890b"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 6,
+      "seed": 28122027,
+      "history": {
+        "D": "eeb9b018774d30dd4c5781a150100d482234538194de3f567ca285cd23d41c79",
+        "B": "04da61608e7f4e6963f48913c284f3d339f704c7198be5ac09a8c5d76997eaf6"
+      },
+      "future": {
+        "D": "54d0eb2cb5f25d95def78cfffae7f129f5ea002876faec961f0f99145c56a4ca",
+        "B": "5844efba03000c8f3497b887cea4c15c81a96ec406ec640f50d670008564dcc4"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 7,
+      "seed": 28122027,
+      "history": {
+        "D": "e6563793974ae64708f9dcc344dc7f82f5c6c49e571b9bf39642f3cd9b047ea1",
+        "B": "5472e1fc397e25558bb5915caec63f2c7e26e7047c89e6e49e72d7dca6b10650"
+      },
+      "future": {
+        "D": "b9b4f5a9ff31405349ee27de3296ae366af28ac49447e5418cbfd04398c30d69",
+        "B": "3e62049a4462a77f4060f1de0e22c6b139719347836cfa8f495ee084817aef0a"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 8,
+      "seed": 28122027,
+      "history": {
+        "D": "6f91b550848e32687d4bc5dedede75ee1fb7ee50f883430af592e0d9eff567ff",
+        "B": "ece872b3cd172558bacda2374858636f7bd08d78b685a110fc9388f108462491"
+      },
+      "future": {
+        "D": "dd4601c1123ce2c059737ed7e0fc62d24f9ee9ab4cb4c6576e5b5df533f3771b",
+        "B": "a4e06621e6dfbb31bce9202b3cf748e16026151d8410e61bd27d9df39ae4899c"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 9,
+      "seed": 28122027,
+      "history": {
+        "D": "2e908f0f6dde7331d18c4ef6f60c20196eb51064be946e97bd46f8cae50b1879",
+        "B": "d9e474df19b22e1f27c8c427cc2c141f0d95fabbb5a2d058e10fafac17dd8618"
+      },
+      "future": {
+        "D": "b4964c9474a978082efc25bd736b06d8ec6536cc600842f5538463147c05d177",
+        "B": "f83767f6157f36806b8f86292c124ac8f82bad84c63fe231964d3aa211531841"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 10,
+      "seed": 28122027,
+      "history": {
+        "D": "4c16cf8cfd01e258fc94867b6601a3205cdad0c6e9686b36a0c2634e5ac64da9",
+        "B": "8a24b4c9fe20a24b6305a0858eabf0a47584a692ab6c6275ae94416e2cd004a7"
+      },
+      "future": {
+        "D": "4268c94aa5eab88109c54a12fbe65a261a11d0e382afe69d24d2431947d97038",
+        "B": "8d7208b5daa9930ac97e37b7010ddd3fdf465348a388796ec5804b31d99df6b0"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 11,
+      "seed": 28122027,
+      "history": {
+        "D": "b3992c72e25433cecabfe4aa926008f883d33735597ea575b0a944bb4ed1cb3e",
+        "B": "c4c7cbae3031225bf8831c9173fdbaebdf4960fdb5a49619ee4e83b76ecca7b9"
+      },
+      "future": {
+        "D": "cee3faadf28b2e0883527c838af4b24c8e40f503982711302bb4b3c2f79239a4",
+        "B": "bf7ef06bb6c21dcfcb4bceebf2188134c1b93174496a8cd53356d7c5b550065d"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 12,
+      "seed": 28122027,
+      "history": {
+        "D": "e36f72e6f5a20c91b006eeaca0a68e8e3fad2b09fe71618ae006840021f9e513",
+        "B": "8e986f7bfc8216ce46dd7bd1681e9a4d69d599bf504ee5457a7cbfb9f98b26d8"
+      },
+      "future": {
+        "D": "c7b75e38603efc66b374ce4b628e323b1a10cada31af6988a0ea6089a4fc2e79",
+        "B": "d3ba4fafb7e711c47c8f5c6c55e8d012b20f11dcc12a9ed831df943bb2a6ab8c"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 13,
+      "seed": 28122027,
+      "history": {
+        "D": "d3599c7f63101bc75a8636065cae3e7a9d74046f387f644e7d48ef26b9b4d120",
+        "B": "96a4b378c25d610805256a41936756d4aafa858fef19970a39f9cfdafc3fa489"
+      },
+      "future": {
+        "D": "ff95e264868fc3823b6e8c3a4162ec6b418320c8da313154558fb65324d9e1d7",
+        "B": "1abee8f773add2f07d89517789769dd6a5127d7b2cb003576ed54edcc7ddce77"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 14,
+      "seed": 28122027,
+      "history": {
+        "D": "6d0117a8a90c25c5977e07c35cd7123205c691cf51f4dfa5a442f19e67ea0416",
+        "B": "c81af0be8ec873f44695250289123aed34518c2e6905ae934669c3372d93698c"
+      },
+      "future": {
+        "D": "5fd228a8c32364498008a6af42ec117ba50b90d22498f4632d3c0ed00b2924e3",
+        "B": "22a49416ca852899a39af6f6d65182b22d06fb4bbe7cfc438b294b4a1526bf73"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 15,
+      "seed": 28122027,
+      "history": {
+        "D": "38df90c70a46424cfa86c9e9d58fa62638fb0c6813e66cb80a1879517ceab7e5",
+        "B": "7d235f748800eb30458d8b0dfb617ce0488c970bd534fd7728f7cc50fe7f2f1b"
+      },
+      "future": {
+        "D": "fa453d2a122047214a650cf9475ae1dd280a22d8dc7e23f3d0f6219715df4aee",
+        "B": "441a6486a2c054fb17274c5dbd8af181b3232495e7a6ace44bb640c75316d2f8"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 16,
+      "seed": 28122027,
+      "history": {
+        "D": "a71a4f394d49d6339236471bc72026eed058925373c92a1e9635517204c5f6ac",
+        "B": "6cb8b161cb2e730957138962d84faeceb81760894da23fbc0d7ce74dca8334dd"
+      },
+      "future": {
+        "D": "1c17031f8e2febc8f9a7b86978943bb2d3ce370a241981eb55875f99164db78b",
+        "B": "de82a5523e56ad050aedc3d926f77d03413102c216d5d1ccdc9986c810102455"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 17,
+      "seed": 28122027,
+      "history": {
+        "D": "4e99ec26aedc5f8bb354fe5552457720639de2a4ecb57041f23f541ad56623f0",
+        "B": "71d830cef63c63404733c7be9f92937420bd15686fbc2335276e6153d6f0cef1"
+      },
+      "future": {
+        "D": "2a9696afa68fd7ee92db8feb3b37c6ea4f9e4548fb3dc44e2b0399378246407a",
+        "B": "9dc12a42e4d20072574b4025f612ee447741446640920150c2e8d092e5730689"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 18,
+      "seed": 28122027,
+      "history": {
+        "D": "bd6cff61514156efc1908a0d6bc6256ae85410362359c2ce7d0c2250d61c1770",
+        "B": "a489c38eb67381ec493a86f771fc387e5222a316c1a4d17d33538dbb9885d4c5"
+      },
+      "future": {
+        "D": "01dfb090e5947913408f9ad729b793bde5f689dbfc78173a79b69d52c1320498",
+        "B": "e807c7d77ebc408ad60f6c40dec752f369150684b00667e44c8d01696f22fe7d"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 19,
+      "seed": 28122027,
+      "history": {
+        "D": "ae56c620cce6dd6c8efc830b1d7e1a8b2ba371e70a7198bf8d897285f9b1a93e",
+        "B": "9bc4ee55d29c15c1ce139506bd6dd84158a39d4fcd1d3c714ed739b06141551f"
+      },
+      "future": {
+        "D": "ccee97249233b21f595a5859744f32892abd6436c2229d913a2fbcfd0027b7ca",
+        "B": "4a786e41e1db4ff3ccc968324e2e2e400a8675eee1bdbce0d119438e348a25d2"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 20,
+      "seed": 28122027,
+      "history": {
+        "D": "72127ceb7f992d6061567709da382c6b71e55488fcdfd4bcd27bc33838955121",
+        "B": "ed35118e8f053b5b8e4071e9777d2d34bee17b3e6291c58cf84c2992e54a6aa4"
+      },
+      "future": {
+        "D": "4d7c25de4a0b966200785d182ed8c3637bd1c9736cad72b79cfee5cb06b8d929",
+        "B": "f857c3cbcf91c2b07712924e648bf51918535edacc1bc5fe253bcc213886dc68"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 21,
+      "seed": 28122027,
+      "history": {
+        "D": "e0c1f871352b5f0a708ea1cde1831ffa44e3e181207b245ec6b58cf61c62f612",
+        "B": "e440f7e65fadc4480b0509ee9fb738e5d98299a910b30a4345a3bdfa800e9bc3"
+      },
+      "future": {
+        "D": "5d0db2a58c548826829ce1e786ac4248882cb72a138d0322e06bc59c22d182bc",
+        "B": "9a49f508577d81636a7353902ff85c594c9fef26461e56ad8f36909e3521fd44"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 22,
+      "seed": 28122027,
+      "history": {
+        "D": "ded868f5b39c74337fd1c0008e31146d4a74896559634e41e91a2ddb843b9aa8",
+        "B": "3fbf5767f28013137f4412d95255e1e5ba09e5fbc30c097e677b9b1dd095ed89"
+      },
+      "future": {
+        "D": "381bf2988f761d0fbcbd2aa65e189ba1d46d018582bf9d2555ffa863fce2f03f",
+        "B": "a68511bd598c33605a6a4d27df9edd4aa382dbe96aeff79cdc2bdc1895f34ffa"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 23,
+      "seed": 28122027,
+      "history": {
+        "D": "39d29199d44edb6129b583c29ef0d6c4d77dfa4e4af319bb2ca233ebad9680d9",
+        "B": "dc49863ddd8d00a60956a7df5d48b147760901853dd317810642367911f13c02"
+      },
+      "future": {
+        "D": "a5f28fbbeff45ad7a86371789894127bb8db314eee93bd640eda45fd151399e4",
+        "B": "fc26dd13ba5cb224a1187307f5684d532dd1e9199603fd7592ba81369863187d"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 24,
+      "seed": 28122027,
+      "history": {
+        "D": "63297a6b7115445565708e6e124097ba68e2272886ce6ca4f8051f0217e0626e",
+        "B": "678be475853167e070f55ff970a17ade9b531afb02d0273bbc193d97f1dace6f"
+      },
+      "future": {
+        "D": "b11e8c0557e6c081ba45622acdf297a136e0dcb617d21f48976584044acea3af",
+        "B": "3dcc7c9fda49bc356b3383fb320788e9d0d26cb10d2b812cb5998d8408196fbf"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 25,
+      "seed": 28122027,
+      "history": {
+        "D": "c3897316e950d818ba2afdd8865816e17d8aaaf0e74264e19ebb2f0351251c71",
+        "B": "a8fcd5b0fe5d8f3f6812160be878bbf232c5b704e53504973a22c49bd4fda863"
+      },
+      "future": {
+        "D": "f8b61d89c97397f2786c761ad97fb0fc7676501e76aebe2949b21e8d9363fe36",
+        "B": "641c9c88b886fbea1f443bf8f7423a31ac15a73a3c8cb175109886d22e078ba2"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 26,
+      "seed": 28122027,
+      "history": {
+        "D": "a233d8be3cb83abddfccd73505a5131daf2425a756c44c8f618017bf8c7fff28",
+        "B": "9f1f81ff59efefcec23aa8ff08197d4afdbc5474f01268dcd359564443082a4a"
+      },
+      "future": {
+        "D": "4fe7b821540e4e2cee565bbde26421db78c502d1f5fbb3ce7848e5e582c97531",
+        "B": "36569a1b9aedd0368e696c6f69dd5b2212ee1b7a11493c3f7bb7865a4db0e71f"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 27,
+      "seed": 28122027,
+      "history": {
+        "D": "1bf46b4a2a721909ef3643e151631416379a3064abcd8b0808dfc8ec947f8117",
+        "B": "4d8a2d68b31d528d859eda852c57cb30b8e181fa3c55da72df624a8d6356cfe5"
+      },
+      "future": {
+        "D": "67c22cd892c394e0957d51407f5ee5ed431368989c40fe88053b538cf81f0241",
+        "B": "1fa6a41c8cb5bca371800d6fab7f64d3e428eb9063b3cb58c9cac211cf47322f"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 28,
+      "seed": 28122027,
+      "history": {
+        "D": "810f9504ce51e28576cb3c786ab39aa5c7d47751226fc0a0323ef0cb8a7dc35e",
+        "B": "eb1dd39b3c2c936950edd00b6d23a8e411d85a18eb80e21384627c3f3a7010d7"
+      },
+      "future": {
+        "D": "605c6e0c59d4b59868a5fa9f807b9456119086dd68c32ae55c6018cc8ee020d0",
+        "B": "8962f39a1276ecf3c58d25a3fe16c990fa607395e236016dae562796ddf4a9cf"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 29,
+      "seed": 28122027,
+      "history": {
+        "D": "040f83994a4e53b39e070a30cb8f2af9135740ade0097d1136129c0e0d6953ab",
+        "B": "6728f3f2aafba49bbcdc70ed09faf0d0ad84a9d3db889761e9490944b0fcce59"
+      },
+      "future": {
+        "D": "41e6dbc85aea96e484c30eb4ae1fd39e00f95d5ecd8a1c04aa3f672ddb455329",
+        "B": "708e2bf39f9cef88b7093097d7922808cb230857dae75ca72fa030e8f698dd86"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 30,
+      "seed": 28122027,
+      "history": {
+        "D": "fdd70db713ff7776f249b473fc36c300dc331a7a7e58656f4c60b2ed70b806d1",
+        "B": "1f493ec7b8986c08fab84e232529d608036447dd05fbb2a3d13a0b3a92a8fc42"
+      },
+      "future": {
+        "D": "686af833d80160ebd3099c7a3683b02b2237a8b006915e1dc0408c046aa9cb1d",
+        "B": "5b8cc4e043fb864382801469f802df4063e26aae670aaa134266f78db394183a"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 31,
+      "seed": 28122027,
+      "history": {
+        "D": "5b43bcbea10d7736a5763e89deb34685e9a648a818118799df0ec5e5609ef85d",
+        "B": "540b8098c80a72a41d05bbc9be82b8ad91f640dacb7498a8d3203ddc2664d783"
+      },
+      "future": {
+        "D": "fed034cf3f01062a687252a629254838a39944859ce08049ebe7c6454a9f7a28",
+        "B": "ec39f434264f934f1d6b337ff272f703176bf67fd1eb8fea9cff5fbdca374ed8"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 32,
+      "seed": 28122027,
+      "history": {
+        "D": "840d8b199a16cfa3d6c698ad3f9a8f65d62af6a38f4cfdd57574dd8aaff4881d",
+        "B": "5561a1867e5765acd87bba513b591d860b9de00455249dcdae448e4adeee783c"
+      },
+      "future": {
+        "D": "92210648384914bdde8cf4a803da1d1813ccafb38bd57388755e0602bbdcc561",
+        "B": "bc81831521fbf1443e9592dfff3d7fecffa48e9b95572889d3de59e30883f81c"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 33,
+      "seed": 28122027,
+      "history": {
+        "D": "5bd82308bc7dd2e57c6c97e71b2fbc80776c79ef637aa46096a5e38bb822f46e",
+        "B": "ced1d544135fca6776f8111a42dc21d5b2cd2a802fef9d1d985fc1f7c02c49c3"
+      },
+      "future": {
+        "D": "dc9531a224d5a82eccbfa6923fad68ddaec936c2418353ffd308191d4125d66d",
+        "B": "a73c7411cbee591ab1366c5b35be92b24a94aaaca8973392834988b88f02b65e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 34,
+      "seed": 28122027,
+      "history": {
+        "D": "53aee9cbb5c056c50366e43fc2b303f713a89db75f1e932f8bc13d96f71a32b1",
+        "B": "e52e5aa69aa8162e5b7657ce6b6d50a10535644fd51aadcbc1dc629a21d79a38"
+      },
+      "future": {
+        "D": "f5a3f096353c6bae33f3ec4f107ac8c30e787c7fdbba3949c60bd641448ae1a5",
+        "B": "1c70590375e459241dca42c774411b606633e2726b4ff5cba7a92f8fdcdd4cd6"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 35,
+      "seed": 28122027,
+      "history": {
+        "D": "428c0bc2d74d5fbde02ec118c7f136bfad6c4c6efe128feced18604dfa10fea8",
+        "B": "bbe6da1494e86433faa74064e99de1be2cbe122b5d1bd3076e6685b5c0f79d77"
+      },
+      "future": {
+        "D": "ea1836debaedbcb38353f4a6898c9c9e1dce82fea3aa8cefe565a9d89a557711",
+        "B": "6c77f579122c5754b60ed51baa06bff1d8c43da3435eb3eb21cf9bd46963bce3"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 36,
+      "seed": 28122027,
+      "history": {
+        "D": "1da863a2241859645144d3c1f02a594a357b16f5ffe464917b8e277bf6c57d9d",
+        "B": "ee7be94edf0a05d759ab89ec11f5d9833e188d3842d4f7f1df18b32501951a35"
+      },
+      "future": {
+        "D": "4c970fdb6c47bf8a3b97792dd72868904f9162b8a13454f604ca0cf9583c396b",
+        "B": "73293fafb1dd35b540a9c2d1d313228c01dafee73c6fe1be58e9dc9fcf53922a"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 37,
+      "seed": 28122027,
+      "history": {
+        "D": "9d979d948e5818969021b0535a09127a9b1c2dd13db1b38d1a459b76e7bca0a6",
+        "B": "5361c2ab1c44edb8e21098c8be32a400c41b284fb3b4ff26efe9f6d01a6feaa4"
+      },
+      "future": {
+        "D": "2172e6d5ecc641cbfd9b786bcadec47624555730b6dd84e4c7df000a5e77cc3d",
+        "B": "f0ca3913c1c7c461dffe1ed099fd613395b3bee49a66fc966f6ad0c26bc73030"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 38,
+      "seed": 28122027,
+      "history": {
+        "D": "6aef771a16700131b3d7754e76b9ec24c68af4a5edf9bc0b24ea3ebfcfb2af1a",
+        "B": "4962d6068a21cdc25e718724cda0c01ea7532c08ac4b133135f17e1fac4d7606"
+      },
+      "future": {
+        "D": "f0406f91edc5c04d804b5a08ea06683b41101f30b7ea60a9c8691e0e74efa85a",
+        "B": "1f83ba9ad80612d2cd4ec2e435ca7bb9dcbb22f4b9b70b6efbe6e28cadc40ffd"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 39,
+      "seed": 28122027,
+      "history": {
+        "D": "bf6a4a33d5686e99cbfd83e9df879dfc1db3b905ffc7fd643facb5a7720f23ee",
+        "B": "fe05738e1b48bf0592ccc5f57708f6f0ddca1204e77944adc9a68ac7e57f6942"
+      },
+      "future": {
+        "D": "723c065461cd6dbca838d9ac351033c11817d4c240fb8b3c9493cf9456d5c84c",
+        "B": "27725692a8ca1fe7a93a2d62e875d7ebd29e81df5f996a43728f7955526fbb93"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 40,
+      "seed": 28122027,
+      "history": {
+        "D": "8c9c1ea77929e764c923af5e97659ac47a4f413c301bad7a4e0f02abc98ab5e2",
+        "B": "d3193bd2fe1042e4f1c218182d55691f375b1afbbf977ad750c6c2b64b9e8a87"
+      },
+      "future": {
+        "D": "fbed7fbd8a1db91eae85ff9aa0f6849635d79579ff5dfed8acd0f6b7c0c2eb6e",
+        "B": "520eb0b9a2cde4ab810af80de77619f44b7ee67d9cbf5cfa12c27631de156227"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 41,
+      "seed": 28122027,
+      "history": {
+        "D": "07774817c45d0022fd3ebdd8845f721b0d220012f3b0e2edab0d1bffd70232de",
+        "B": "e60cf6a31b71bd4fd0d34021a285e2e5987528495f77c80aa4fbc96756b67e6a"
+      },
+      "future": {
+        "D": "ff4feb7e3ac00dfb2c6c7cdc991e940c4700376683de2eff5d0e796b22c7c1fb",
+        "B": "fe4bb74dc9758086212437656f3d6d35a0ead844d7ee03ae99273cf0424a83ac"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 42,
+      "seed": 28122027,
+      "history": {
+        "D": "448f788996256ef7415208c70494c9c803396459d10a7d149870261b197d692c",
+        "B": "32ca1325dee115588963bad31d6c528746c5e33c015506e6df3d9639e85b8c29"
+      },
+      "future": {
+        "D": "747d0959ef89b99f3b8e00b618a0ac1aded71370712a95ff0bba853897861c7a",
+        "B": "0081808ad23c4214d86fbeaa13345b687519029e474cd898cf3827bf1c62e074"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 43,
+      "seed": 28122027,
+      "history": {
+        "D": "5d9d6d98276f6f3e9fa172898303801cff33109e228fdf8747f0e069372d8c5c",
+        "B": "5a0d3643cd22b2ee3f52f8bcf197cd920e7cdeb4b8565a17b6f8663afab596af"
+      },
+      "future": {
+        "D": "d6e121f913f0bd8feb4128d42f9f3ef98119ba226875721cc1250c9dd2884b9e",
+        "B": "03f51fd8570b6e03e3faabdeb1022dcc4075b056635f0546f9d01935027c70fd"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 44,
+      "seed": 28122027,
+      "history": {
+        "D": "f2a3c4a900f679a9e24b02733c2d016ec1c01b975e4338b87689716e069135b2",
+        "B": "bb8114d4fc4bf2383afbc07fa8e5f12f9290073e41b63372840e6099f06158b1"
+      },
+      "future": {
+        "D": "85f038f164c5e7c10d88eeb9e9b4dcfc56d19354bc2cdfc9ddb03746f3a5a8c6",
+        "B": "4a7a0794f3b3167d3f49d68e1fb4a3662197515dbe2d1b762dab939e0f30a97d"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 45,
+      "seed": 28122027,
+      "history": {
+        "D": "e64dd0586d793bb65b5893970c1e2babe70abd0c95df77c851513f65fc96979c",
+        "B": "29f60c8fb0634ea3efd49a73c7c8c722930fc50c33ecbd5eb2cda86c513c726a"
+      },
+      "future": {
+        "D": "f0c6338db1b5bbced146c52fc6a62baa84e39818c283e93d0ea76570e23e0ad0",
+        "B": "8d8d5493cbcc13b4fcb8690a7175ca70e214abd6e056bb3d2518e1d592deab2e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 46,
+      "seed": 28122027,
+      "history": {
+        "D": "49c7c1a901d2d4b49cb030084227e7eee30602e4e9b221fec8e51cc6a702371e",
+        "B": "bdddc423f244dabe6b0d37aeac487b44f8eb769dcc9b6d5ae4da0689f22f64c0"
+      },
+      "future": {
+        "D": "bd4abbaeaaf7374432b4065c5d6d5cd9d5bf1b298c20b14ce1612ae06af29313",
+        "B": "2dba3e927574d50aef95730841034bac5dd1b7cefebe81c05817f30c5d4d230e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 47,
+      "seed": 28122027,
+      "history": {
+        "D": "5aa74a197cf5f561bb23ecdc418ebf3809015e9ed5cf4ab205cb5369295ac468",
+        "B": "b0cba68df6ad3be76fcd45516b6c580bfa719f467fbdea5df5f6aaa78f412b6f"
+      },
+      "future": {
+        "D": "91c1cc1c75400ba1cc408f37dd1c14e2abf5eeac05bcd1374f502215688ca74a",
+        "B": "23adcfede2c980cbe6e9dd0164ea794ea1fcb31f8c4ac2647395940c69b9bde8"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 48,
+      "seed": 28122027,
+      "history": {
+        "D": "fd9e0ca1151a655def8d8fb100b2d80b36195fa319053034d67cfe5f967cd06b",
+        "B": "00fe6e33bfd3ae5806604bd16e351cbe259370a9a1cb030b95368538fc4dfb95"
+      },
+      "future": {
+        "D": "c5efaa83b0968ac046e0413e9e71373eab4de502ec1b1595c5fb1b6d3b0d9580",
+        "B": "ac09a438f1e53adeb9c194ac4b0d3f5e3801bba7dd2d02ec506cca4ca3ca453e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 49,
+      "seed": 28122027,
+      "history": {
+        "D": "7837dc30f97aa21fc531bf1013575f2313e6d28ea73a176b3a7ecff5818d63d2",
+        "B": "1a5afb2e5b7eaa8f9f36014e72c65197aa8293e8cc10e0f189fe818cf850ba57"
+      },
+      "future": {
+        "D": "17e709d7cb4d1bb619cc6da516f3624466bcd71b4378d1869a0abbecd2c530d0",
+        "B": "bcc07c48b4997e68c45cb0a41d9be7b923760026ef893263503726f7791c8558"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 50,
+      "seed": 28122027,
+      "history": {
+        "D": "2faaf07020f71ef40f2afd8f3b072db609473d1a97b4694e7e0b4d5c106dddbb",
+        "B": "914c65833bd181dca858c5f2090470677447b4e9a84f118375f3882cd47e4345"
+      },
+      "future": {
+        "D": "a0971aa75e4db0373201fec9a81a7e3b99efa92bd880d4e207832ea7592e582e",
+        "B": "811379c3ebac6cdf12f117d03f5c4f39b448cf64bf5b51c293b07282e602e5fc"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 51,
+      "seed": 28122027,
+      "history": {
+        "D": "a3a8424de4500f178d4da070b92ada4c95668e521317e1a82acc5fe4289aa3a9",
+        "B": "3d1ab22d5b0c82c3c4b8d24ba163c91718b2719a75c9042cae105a9392f453e1"
+      },
+      "future": {
+        "D": "53095ddc632c1d867092a96c5b38f32bbde67dfffad07d6133365a822b667d51",
+        "B": "2e14f8502bc96a77c01f2037cc139c9fc1df4f3bfd3c4359fd5a2b345026ca38"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 52,
+      "seed": 28122027,
+      "history": {
+        "D": "d4ec6948f156c19d56dd1c9b49fc5fecf0c4603fc2cb1ecdd44ae87aea2dcb88",
+        "B": "b7b0364ae0e560c16dce1d81fe342687bbd74e898747820a95e3833f1325ab75"
+      },
+      "future": {
+        "D": "2f69125a1515d50ce1980ab9a3302aad64733948b8c95a6278ee116a6af6a8d9",
+        "B": "5ebb88c2772482b2848828b866335f3c96c40d6e9957a7e8c9a0eec8e3ed03c1"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 53,
+      "seed": 28122027,
+      "history": {
+        "D": "514b359e19a659f0fb76cb2fed4e3431d51d05235cec63a366e0d3a8b2a00444",
+        "B": "a1119a2a36e87cb854a865779c9b1bf051d8f71e0121f9028172cc9a89de4d97"
+      },
+      "future": {
+        "D": "eaeef1411fc4754757a1939f192629d8ac1cfee936c45664c892926ec1eac01b",
+        "B": "05b6476a4449b48f666a53ec5594df1cfe84de9f9f20c9ff364f82e548de1b27"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 54,
+      "seed": 28122027,
+      "history": {
+        "D": "0a63c95223bdba69d4e8c741e48736cf308ef0c55f6671a7aab37824af7b7f22",
+        "B": "54e392c6df556cc8bd787ea145a4ebcb50bc1cb5ed2147ba714130c64ec1c8cb"
+      },
+      "future": {
+        "D": "62ad2e4963b0f30d204af4cd2561220546df2e42bf12b0685345eff8c1136d55",
+        "B": "f35d4a95078deba48517767eedf83a731ea42987e45834a92d2522424c56e5cf"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 55,
+      "seed": 28122027,
+      "history": {
+        "D": "83aad9b42ea8ae86da2306c2c4c21a748bbe534f83067bc95a1a961ec2f55a89",
+        "B": "b85fd1e4b921c3c1bf2ef7f367f26951bcb562db46ae95479a50652d8a461bd7"
+      },
+      "future": {
+        "D": "3e383297998052ea6a31bc60d5a0f8fe0ad14a31e9365e8fafaf28abc517bd77",
+        "B": "e44f5b17ee08f131a87c22a77b244666edd0374d1e67a5a3333434db82c79e57"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 56,
+      "seed": 28122027,
+      "history": {
+        "D": "68de5d81fa22f0c51f340c9b594c24cb1f42e3f78d5b7bf4b4c8c05f7da5cf42",
+        "B": "0b9710a482fad5e1e2faf6554caa600ecfa6d823a2d42f51e6984acbb42ff3f9"
+      },
+      "future": {
+        "D": "5aa63f41667f258d54d47f50d6effc90c9da3eaafdd7335c4a4380da05c044a2",
+        "B": "bd85485cefad52bd5fff1cd1938f4a1df3d32c70a835e22849041c044b3c1c26"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 57,
+      "seed": 28122027,
+      "history": {
+        "D": "db34fcca49ee71ebdef1a13f38abffecd5252c590a5f9a0a1c94e14d629b28d8",
+        "B": "8ccc21afccd259141ba70a3d3ce7f358f7d8d418b1d35741b1a724bf4ea45b50"
+      },
+      "future": {
+        "D": "6480ffe7ee0c584157e6e443ee517274d8cfb1ca07b99bc99ace2d306e35e01b",
+        "B": "12d88672812f5b064cbc8cf4cacd0fc2ba1fb42904e431b2487f8d38a363265f"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 58,
+      "seed": 28122027,
+      "history": {
+        "D": "8748b3147669480971697ede0545cbed3282c45632d6be122b49ece0dacfa3b7",
+        "B": "ac654c3cf3b0dc99d34f4fb1fdeba71956d024d144c9048397b28ba39bde4bf0"
+      },
+      "future": {
+        "D": "ad0014913fa1d07cc6048560f5516dce88de034b46e5b545c041055a19569f81",
+        "B": "0bb147dc4985ada29055a067947a460e3b915c9666db65073678472910a6f563"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 59,
+      "seed": 28122027,
+      "history": {
+        "D": "03d18e31ce4096bebb22ed7292785fa54cc4261c8f0f823b1c22a4814ddb4b81",
+        "B": "5e40f4cea8f7c54be6a34d05224f2043a5ab9cddfad2ad7225e4aa735118bd83"
+      },
+      "future": {
+        "D": "32ccd5728170e21a0e4867f02330c9959b38c462261bfa96bf54b7a9e11666ca",
+        "B": "c6aadd18af9a9528070255b226d523c6461a6f1555bedcecffc1777dd1cf1ff7"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 60,
+      "seed": 28122027,
+      "history": {
+        "D": "a7d6bcfedaebaa344444c50af48954746062c2206ddefd459e61c29ebea3515e",
+        "B": "a1f420e7a29820b724e0d3b23f701b94b6624f8fb3418e0ccead980b3aa819dd"
+      },
+      "future": {
+        "D": "cb9309791a36701623a0fa2dfcd69ba23debce05025f9c1d1af8436c2dc28916",
+        "B": "f7541facb4b0bfb21e536341f63d58aa2729d69c6e8ddfa40517f308c8ce7213"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 61,
+      "seed": 28122027,
+      "history": {
+        "D": "cb5faedc65acf65dd6ffd260acfca2277d78932dc791286601749c1c288f5b59",
+        "B": "3ce9ed11e56573f6106de448fc580dbaf9269f6da1ddee4247410ad146928c21"
+      },
+      "future": {
+        "D": "f6abd36bbf948e4ee53c46be5277e6e96ef944f688dff80c7b8f62bdcf8d442b",
+        "B": "329bd7e077e5b73cb9188a91841801e733e16799d08ae9e7193cf65b254afdf7"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 62,
+      "seed": 28122027,
+      "history": {
+        "D": "3ee598c6011cf5e82ae4097c860189cd080ae960f42f5ce4feb2ea6c47b98af5",
+        "B": "a2eb86b400cf3a97ee63678dc8dee1bc301e74b5a35ae6c580e171bf5bec1ada"
+      },
+      "future": {
+        "D": "526669a0fbea4bf72c67f77e4e5bd301856d530e699fa142ec235e1e33faa239",
+        "B": "dc28d194aac8a2c76c4bb007a1f4cb3b677e4cc947d808b74ee31d0c09a04c9f"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 63,
+      "seed": 28122027,
+      "history": {
+        "D": "6134b8df950e0a69f3f2b17756ec3dbb86b56c11a2bc504b22f68e469240bc02",
+        "B": "6a5b9e20ebab1b92d2ff78dc7b34233d58e7259db9d3d000c02e5f94eb447ff4"
+      },
+      "future": {
+        "D": "e658067e07ab15526d2ea771c99e99789703825fda645fae2e792c1414811312",
+        "B": "b4fe6d2504f798f002ed2ec519aa0bb8d35232455889953134a99655e3cff69e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 64,
+      "seed": 28122027,
+      "history": {
+        "D": "e56f38391eb0a078a6d9c57fe2df46336c9714eab2a97f3e0ceec625dc4738b2",
+        "B": "421b3e8ee4aaca7314dc9da8f443c10ab06817c6de4ffc3edd81160d7fc7391f"
+      },
+      "future": {
+        "D": "1ba195a888e80b185ff07d15d9a2a8f03a075ad3abb036fa7be4f4e140a32e8f",
+        "B": "a9f669422ba4c1614904bbfd0d5f50e5b170461108f888ae3a995c60012f0bd1"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 65,
+      "seed": 28122027,
+      "history": {
+        "D": "0a65347acf17e62000756d933b9e918a48efcf851738e13e2f450d98f32eb471",
+        "B": "de86282f8c18a5c9bc0f3c0dd87eccf4c076dc86dabd416523f39725fd56b834"
+      },
+      "future": {
+        "D": "78c89bfc2b83b05c199b1cbc339f5a9129c5d9d549985c2c03ab1ab1e10d7ab3",
+        "B": "d6cf543099bb0ac981ab376931354126160e473ac87cb4dc60cbcf28c7609cb8"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 66,
+      "seed": 28122027,
+      "history": {
+        "D": "547d70f2a92c18ad52d4f394164c446a82c1f8bded7775985faca6fedb8c1741",
+        "B": "13c76d069f7553f441177c40b34530fb423967fdb5adb0bab51dd0d69c3af208"
+      },
+      "future": {
+        "D": "4c4951dade27f5ad11c9159873f5297b1f9f73c54785c998054f0cd16265ec67",
+        "B": "acc1dda210e02d8c831876153875b4127c10692d3ced9152989d85c3bf879dc8"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 67,
+      "seed": 28122027,
+      "history": {
+        "D": "9891637b4f081529105a9fed9a16bf5574dcbcb13348ad3c866d2fd6133fe111",
+        "B": "aded922aa7bd32b1d7b667ff44c1eb9be09b6eda8f4a431af81a363e27816b80"
+      },
+      "future": {
+        "D": "55cac8552c8d2a111ac9c629bdbb070150780f1c35ae497aa1580caf1eb73e43",
+        "B": "b0d70a02c869c4c8ae631e888c3b3768b4b389c8b1bee3f94739032d867888f0"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 68,
+      "seed": 28122027,
+      "history": {
+        "D": "e7f605d290f92fd2361d96d5e259f87fa0689b80ca42520bb574cdf9d2779a2c",
+        "B": "fee10ac622d8176075d03d32cd06ea81473c819aa840d87f6258c9a811da242e"
+      },
+      "future": {
+        "D": "3f20e729eb12acd680f63c5a711b64aaa1c89fc4ddc09fe9403e186350dca7da",
+        "B": "a86bdd9c587f80f3afb881bdc959926e4b6b9d9698cd56d2a148de82baafe06e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 69,
+      "seed": 28122027,
+      "history": {
+        "D": "faac4d60f397528e2450b9100238b2b8ad0533c17017a94c06808e890506ac15",
+        "B": "e75f0119c8f6f0ca686e9bc5a4e9a4aa641857076decc83d0f4a179e41a0e4f0"
+      },
+      "future": {
+        "D": "d8e0975941fe84747b30a5307edde94013c717b2234fe5536b73f03abea5bebd",
+        "B": "768d30c09ec1199eb81632385a6e202833d2fe654ae127866de1574095569125"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 70,
+      "seed": 28122027,
+      "history": {
+        "D": "1586a4bf6fd4d556231603ccde8bec3784864897f83695c40077253e09c91c3b",
+        "B": "b49486dc7e07667a67a2cc207e7dd0726b4e7391f1c5a4c6ff0c67defd984761"
+      },
+      "future": {
+        "D": "f2b50ce4cd813750ff987a507a43fb70da27338e4be5887daad44eaaf61f1bbf",
+        "B": "ef50e8106c5ee49f694ac5ef48cd4ecc8bde29a26610e2aee1c247f079c329bc"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 71,
+      "seed": 28122027,
+      "history": {
+        "D": "d90660943777afae19f7b7326fa514bef5ad38e7833e13424b2f7d2f794a4530",
+        "B": "0cadd252be7df12b70a1d7bddb7040b676459c7e7a4f9a2c72336b7c650d8d77"
+      },
+      "future": {
+        "D": "84bf20d99860d54c1c6ef4d0aafce22cdd74808cc2b5e92df0049f687db898f0",
+        "B": "88baee2b9638afb092b368a0aa358ccbb5aa45ee42419dec0de3a1cac902e362"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 72,
+      "seed": 28122027,
+      "history": {
+        "D": "cdad3230c764f9fd7fe9da183c213a52244739fdc54e74693e897c81a004898e",
+        "B": "5e015112841573978dee8c5662334369ef956fc9c5d8ec861465bfd898974e85"
+      },
+      "future": {
+        "D": "8ea5ce76052839019c07a8d71ce2afda105aa64d791603ea21276070f616f9a2",
+        "B": "ad9ca7a4b075dbb14fc8728ef403799ed06b6ad3bf3204543a8531d5d26ab90e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 73,
+      "seed": 28122027,
+      "history": {
+        "D": "bc9885a41aa58f1d09c5085fbee14c1199ff017aa4dada9aacdb47a58826bc91",
+        "B": "cfdb74d990a7d46b4acbe695c314f5a7b714b23d5786f5b90021b4883702413e"
+      },
+      "future": {
+        "D": "a5195efece584c0911140c06120603550308b0fe39d265b9e3691924bc0359a3",
+        "B": "205855788c3826225443ed4041add9bf4e716aa9f6809093295e4f808ae5fc0a"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 74,
+      "seed": 28122027,
+      "history": {
+        "D": "33fd69d1ff56f276ca6fdd231fc57568d44c1dedd9cc116797f5245c2e101c37",
+        "B": "3050a750193b4de76af43592be58a6631a4c2a5c3accd0ec31f5f352cbc4ac8d"
+      },
+      "future": {
+        "D": "6ef85b4f57476b8712d682d5f6d1a9bddb7493e009f369f849d6572be8bbb28e",
+        "B": "d9b8d5e4d08a47f6ccc7d7c1a4356a8886311184f7212b682e7212ceab224863"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 75,
+      "seed": 28122027,
+      "history": {
+        "D": "2d3ded4756e8f0fc28062da8a56f8d6db5afc34380d8b40d0806f55a5e80f9d1",
+        "B": "ccfde3a29fd7819e0aa71075d95905ffb083d3b7899d3e64838a178d5633077f"
+      },
+      "future": {
+        "D": "da13aaf4341889b3030b976ee7574fa474892c36f5220010687742f4dd56a10d",
+        "B": "6f200998ac3d69905d86d6e0080a9440ed6400420907af2740d58c456d7b4170"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 76,
+      "seed": 28122027,
+      "history": {
+        "D": "b521a625b5f22eb5955db1ce417f18a983bfc8f6b43d49bb172cf548297d6cfe",
+        "B": "5e1f5dae94d4601aed3fb89e10fd5eda8c65235f7926e53c28bbd90a71b75963"
+      },
+      "future": {
+        "D": "3137f450a2f6ebee922e54cf82a851b80089b8695ae68759c01335930f24599d",
+        "B": "22f14decf1d24f349bcb0568e85b313df49307f77fcc3709f92346209f750782"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 77,
+      "seed": 28122027,
+      "history": {
+        "D": "a93f1103b9fb71e298cb2ecf075741fa8360a29e711eae72a535175007860356",
+        "B": "3b06545303a1bc223840000cbf700316f4967e723ac5fa292949707c680f0127"
+      },
+      "future": {
+        "D": "e0d23c360a97bf0fedf3f5958d8f9b6a8acf2cbc523c73943d727f82f29ea86b",
+        "B": "abaeb0d0872d2d5ff15b94545f724253a71f8879e31e15ffc4ba25b5bb5f4d59"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 78,
+      "seed": 28122027,
+      "history": {
+        "D": "177049765868fd1a8648be0b596618a4509b922c81e73bc0b79bbf3912eb4f1c",
+        "B": "1f660d728dc790025f1fc5a71b23832ceda5fc975f393394a946770cc6bcb8c1"
+      },
+      "future": {
+        "D": "dd022de548aa2f2c02c25364d2db01f5105876634fd7b808f7d9685b58086e0c",
+        "B": "24db0794d4f04b95dc85cf313946383ccfac49504e460bd28eb3a251584be367"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 79,
+      "seed": 28122027,
+      "history": {
+        "D": "b3f0e21b23f62991f160c8a4be1f54b727ccedfca22c02772da407ce3a18e30b",
+        "B": "b9d3667463dff41f847be32fcb4c6f9e8bbeb0bebc91d69bb8ecc7f697bbda78"
+      },
+      "future": {
+        "D": "d74caa90b8d59ebfba4986753ea968320fd328b0b2f85e87b0578b584cd03e5d",
+        "B": "eb6f61b40d90f0649a712a2388fbdbefe1daf32e49fc8e7a6d08fef1e0e8442f"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 80,
+      "seed": 28122027,
+      "history": {
+        "D": "68455168132e5e895faeea002f94c9458ac23fdba3ae87efd61d08b5c82e7068",
+        "B": "a9c3dfc202c72069e9d78a829516764d6c42e985718a6418db8cb24b50c66a60"
+      },
+      "future": {
+        "D": "3a66dfbd9285f83684cd0f33a00e0aa64db2c95ea02239234f1bf2b08310cddf",
+        "B": "d0a285356925504a7934e1f82df570f515dd3927af66045ab70805f320ceb012"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 81,
+      "seed": 28122027,
+      "history": {
+        "D": "ae6e65fdb9afaa22da24cecfabbaee194a3ebdc8ffe4abf7db35f663012c484f",
+        "B": "e73c68d0ad4d078b1b882db4618a59651dc9bd1415d19bdd6d28155dba763e28"
+      },
+      "future": {
+        "D": "03418e42d6cc4b6d8865ea6bdec19be0cef94a43ba069deb8373308ff5db2950",
+        "B": "5e38fd7a53824ba9d96acbe8c096ae02ebd778f83111f65a48aec9fda3d71372"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 82,
+      "seed": 28122027,
+      "history": {
+        "D": "dc999d5d948077d7c960e256b5ac4defd92e4eb8df21ffc774240d9f74f7e3e1",
+        "B": "c0cbf72ddfe7fc2003fbb6a620a7efa3b68640d24ae1961810c294a15a52610e"
+      },
+      "future": {
+        "D": "5ec7ee3377626dc1e8d66551e225f7ed87218fc3bb0d915b6aeea6ee825a9dc4",
+        "B": "c5808b099d64953445e099fa7748c696d864d872e375acf90772c0826a0c51a5"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 83,
+      "seed": 28122027,
+      "history": {
+        "D": "2350cd342473d1dd1d872a13b0e683afb345dab4bc55fac6b9f9590131bb8ec3",
+        "B": "64cd390148ef63050632188ee48f810395f83f8520347a28aa41fca157f0e167"
+      },
+      "future": {
+        "D": "bd52652f4976b955fc88bc9fe54088f2ab4124eb0764e3a7a76ea7eeb8405cdb",
+        "B": "911e7011dee2eaee7530af66f6a76e5fe27759daf1c1dc3408ff6125b0d85180"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 84,
+      "seed": 28122027,
+      "history": {
+        "D": "c225be95295dd52cb3a8ce9507e76d35395d9acb703b9b0e7ba3180b878ba40b",
+        "B": "d45d62cec2cd5454287b890429d70caba141db8a29d305701dd1a9361ab4da5a"
+      },
+      "future": {
+        "D": "3f3d53e5552d2176c7ab84e89d82c9dd66697ee481afe8df1ecc3f7ac133a588",
+        "B": "fdfd827123942a4e61a3b21c5ea0d53976d00744771f19f297a8bbabfbf58a4e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 85,
+      "seed": 28122027,
+      "history": {
+        "D": "7bb5d754a25d0ce7d1aeecded3592cb7cd151a8502eeab6f618d1468e9be32a4",
+        "B": "96ce5204f9df535d6c42b04553ae3607827178f0b4b9713b660cc22ab2dec2b1"
+      },
+      "future": {
+        "D": "4795a0a9e4b093177a4f2d8aae43af402ed4aa1973282a56487eb567e6c3c198",
+        "B": "8c48c6129f7c25392948021d26d7b5dde454faf95f6856e6491873d7bbed8420"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 86,
+      "seed": 28122027,
+      "history": {
+        "D": "61e05e7084d291b01d5ccbef0fd7890ee1a47ff3c20a9ba0dd39bf4ba1262da2",
+        "B": "ac6aade9cf17155fd16c3e61e5550ea64c74ec231641401d840486f61d27b735"
+      },
+      "future": {
+        "D": "69e89ce970612b2da9ab7089ac10001d1fbd0583412090776759ceca3175e0ab",
+        "B": "8d605eeb26601acce3f341a56a0ee87ce2fb4ffaa1434b6449cbc7e1139430fb"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 87,
+      "seed": 28122027,
+      "history": {
+        "D": "ba2a2598f0bcc57efb3d2516ff20540b786194bf66fe739c9f7f018381a06f4f",
+        "B": "b6b34ced571a5b020bef472e62e6096cef2fc47b4ba07a2f4ab808f52368531d"
+      },
+      "future": {
+        "D": "4c60013cb27d3bc702bf25f31cde9c7a173e4324b684daf5b67b9be1962e2d03",
+        "B": "68cd03e9c80ec9463b07bcba46acf68dffa34e8b497a7e1faeff1b646404f2ee"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 88,
+      "seed": 28122027,
+      "history": {
+        "D": "17f7ac51e0454901ef89d27f04495423622662d5fbae31b2b302cda5b2c24220",
+        "B": "7f5591c50550228d738c12a8866140a23fdc2f9d8b91a324801cd4d8cf53e2f2"
+      },
+      "future": {
+        "D": "f79ac15b053eb1d312bd64861aab080ca770e75c8dbbf7a1f8a5b06a66770d18",
+        "B": "e1bbc35e3a243946c90a52d92a92f107e63774c99bc429a59161c2ef82470351"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 89,
+      "seed": 28122027,
+      "history": {
+        "D": "aecce0b4ab096df8f406a4a8672884391c28ad656d5c8b0451ddd6ff5f07f23e",
+        "B": "98e861a2d43838fca36cebdad843c0679dfd806623ed1d791816cfb80142e68b"
+      },
+      "future": {
+        "D": "d4ae26fd201dfe0a83b0f0e7f5b3020d4f7509a8a304392fdcbb1b69b610bd21",
+        "B": "d8768685383fb993ccfb9f04f92755d37be7c6d5adfb2c10ac54aa78d9aa2459"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 90,
+      "seed": 28122027,
+      "history": {
+        "D": "50136333a1070090d8cd9e30a443aaea5cdabc98f1cbd301e62e0b1ebc3a7c1d",
+        "B": "b5c4bb0624992c50b72ab551aea1f2dcde1da6ed8d73f739a3289cf804c07363"
+      },
+      "future": {
+        "D": "e7087e54e1459457e65386693d23bbe10615f8c14f8cf2039c7a686b0e541ee5",
+        "B": "04923b56cb84be1c7eaa163d99679e68ba304273feeabe20eb39d8ba26fed31a"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 91,
+      "seed": 28122027,
+      "history": {
+        "D": "b43f27c74b6f269125f4905f488b690626dcff06d16fdb26cb285526af589005",
+        "B": "db4bddd47c53d69d1bbb6f453690c8c46b238200f56aed440e263231e5dab124"
+      },
+      "future": {
+        "D": "24b5f2a79d7250d6e3d8f2b89c50ab991ce20e6a5403fce9f8f906df35265e01",
+        "B": "e1fd43c00bc7fef2bac560a192f038f18872fc9a41af3cae61ec365365ec852e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 92,
+      "seed": 28122027,
+      "history": {
+        "D": "3537707ac136012c7fefc1aaa81a7d35262108c391db74d2b123f97a99d2810d",
+        "B": "d0d5c9bfe9c0f186357614cbbbc267b6cb688ab51279360ba6a46f48ce842346"
+      },
+      "future": {
+        "D": "a6fb083c2a1e9928e31d8022febe001079f00605811c1feee898bb95dac31693",
+        "B": "64b4fbbb4ec4f8ab759659ef66da57b908f9e22de2accbd6010d5f23f4f44812"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 93,
+      "seed": 28122027,
+      "history": {
+        "D": "f37f19d9d4e4433fdeee61737b0c853a5de23de3e646d70e136d98617cb7d18c",
+        "B": "3af06bc4a34557b18ce092293fc04da5e20919c9fbeb0f60646727c0029c920a"
+      },
+      "future": {
+        "D": "a94634aac23b23a58f3767584ddc69edcdf2bf022e49f837063118d6017ced56",
+        "B": "a8eb93f8bb5dbd4a573d9618332671b3c59c9f0b5576c36d044b8cbad0e732eb"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 94,
+      "seed": 28122027,
+      "history": {
+        "D": "e651a90166681106e12bd2c53488931183dcd3ba6c56e992144bf9b9675dd7d3",
+        "B": "cc25f2762ee2a8f44940178d0dab52bd905fc629f69cf2ebbd3f2e9d975e9529"
+      },
+      "future": {
+        "D": "058117e534d68420cf8ab44a6f6fe46bb0dd1ecfef5c76469867eae09f08d452",
+        "B": "fd0d7934fda5660ba7e7eb2d520367de01ef69d5013b754a36d9e493237aefbe"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 95,
+      "seed": 28122027,
+      "history": {
+        "D": "7991b33f11a040cc1b2e96d05121432286052066fc10418932b5e2e65c4468cc",
+        "B": "7d677383aef174daebc06b07211b409325fd4aa0f98320f8052c113e0cb3fb1f"
+      },
+      "future": {
+        "D": "6a5989538fd308d7388ae2de5e5a2bb0a5ee956d1d2e03ecc76400982ef8e9f4",
+        "B": "708aa152ee7777eb5b222920ff62916749d3355bd3063849a9861f594cf09c74"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 96,
+      "seed": 28122027,
+      "history": {
+        "D": "5443add0f2246783cf1af5b5453917db6ffdd1ef279e528389793bc3014efc00",
+        "B": "d9a25cd209ef695c463329783c0d6cd5a6bf67cd99a6026a51113cbb5b015672"
+      },
+      "future": {
+        "D": "42469949cb76c36c3880c51d6c4d02b048653cc460540eae5cd31c3f6ff53b05",
+        "B": "66ce7aed1443e9edcdc19ac5e88d638aabc836760d1ec022067bc5b86c17987d"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 97,
+      "seed": 28122027,
+      "history": {
+        "D": "66348098845c902ba72aaeb59bcf640bf85cd39e867c14a8e8a5719a79951eb2",
+        "B": "a1fef7f48ac42ab287143abd972b708cad95aa0610c9a9c32b76e652d7af7fe3"
+      },
+      "future": {
+        "D": "bb43fb07cdf2ca668441d44629916d550b69d09e3fc57681af818950c6d61a59",
+        "B": "7431ed4ee8c645ce6b745885e715f1233eb953f856793821ba6a4c0afcf9b3e6"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 98,
+      "seed": 28122027,
+      "history": {
+        "D": "a6178531e590205681c074772f76e2776a2c6f3c053a42207f7de1f170c36fc9",
+        "B": "11e4381366637f15fdd71dedc7fac6c571774c92fd51f7da7331d1b1df04c766"
+      },
+      "future": {
+        "D": "4099328f5c453669a0330f87776e0cce5ad22c382c92bd40a6452bc08d966338",
+        "B": "8813092fc98d63b155f5457a410dc356458d796540753d595354833943ad168e"
+      }
+    },
+    {
+      "scenario": "reversal",
+      "rep": 99,
+      "seed": 28122027,
+      "history": {
+        "D": "3db3c9e23c323e79235962887755a018434c030d2c0d89a2687f0cf39da0f468",
+        "B": "60b446152fe93efbac9440c284dd779494fe9a3133459550f291ab83078fe67d"
+      },
+      "future": {
+        "D": "23cf9731a080d9238cad3be4bc3efbd23299ef9f7bd69f0a1a59e8ed7aad6cb6",
+        "B": "6977b1906fbf77823746135e6e9eb1a8e901e7823eecd1477e7f62d1904f1125"
+      }
+    }
+  ],
+  "bytes_measured": false,
+  "timing_scope": "decision and local query-state update; scenario workers run in parallel; excludes generation, outcome evaluation, disk and network"
+}

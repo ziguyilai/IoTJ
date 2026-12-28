@@ -1,0 +1,46 @@
+test_batch_ties_and_alternation (test_v31.PolicyTests.test_batch_ties_and_alternation) ... ok
+test_full_trace_and_method_order (test_v31.PolicyTests.test_full_trace_and_method_order) ... ok
+test_view_and_unchanged_first_batch_under_hidden_permutation (test_v31.PolicyTests.test_view_and_unchanged_first_batch_under_hidden_permutation) ... ok
+test_approximate_tie_does_not_issue_false_certificate (test_v31.RiskTests.test_approximate_tie_does_not_issue_false_certificate) ... ok
+test_batch_end_width_exhaustive (test_v31.RiskTests.test_batch_end_width_exhaustive) ... ok
+test_exact_marginals_and_collective_risks (test_v31.RiskTests.test_exact_marginals_and_collective_risks) ... ok
+test_wait (test_v31.RiskTests.test_wait) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.110s
+
+OK
+VALIDATE OK V32
+separated 25 / 100
+smooth 25 / 100
+delay 25 / 100
+reversal 25 / 100
+separated 50 / 100
+smooth 50 / 100
+delay 50 / 100
+reversal 50 / 100
+separated 75 / 100
+reversal 75 / 100
+smooth 75 / 100
+delay 75 / 100
+separated 100 / 100
+separated complete
+reversal 100 / 100
+reversal complete
+smooth 100 / 100
+smooth complete
+delay 100 / 100
+delay complete
+V32 OK 34800 results and 338800 trace rows
+real 13.35
+user 49.65
+sys 0.18
+V32 SUMMARY OK
+smooth independent audit complete
+delay independent audit complete
+separated independent audit complete
+reversal independent audit complete
+V32 INDEPENDENT AUDIT OK: 400 inputs, 338800 states, 34800 outcome rows
+real 14.77
+user 14.70
+sys 0.07
