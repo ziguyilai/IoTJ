@@ -1,0 +1,98 @@
+[
+  {
+    "file": "pilot/trials.csv",
+    "line": 88,
+    "context": {
+      "scenario": "smooth",
+      "rep": "2",
+      "percent": "10",
+      "method": "tails"
+    },
+    "delta": [
+      {
+        "column": "bound",
+        "reference": "0.9677083117088642",
+        "actual": "0.9677083117088641",
+        "abs_error": "1E-16"
+      }
+    ]
+  },
+  {
+    "file": "pilot/summary.csv",
+    "line": 2,
+    "context": {
+      "scenario": "smooth",
+      "percent": "0",
+      "method": "midpoint"
+    },
+    "delta": [
+      {
+        "column": "oracle_wait",
+        "reference": "1.7969777697775218",
+        "actual": "1.7969777697775213",
+        "abs_error": "5E-16"
+      }
+    ]
+  },
+  {
+    "file": "pilot/paired.csv",
+    "line": 3,
+    "context": {
+      "scenario": "smooth",
+      "percent": "5",
+      "reference": "random_mid",
+      "metric": "bound"
+    },
+    "delta": [
+      {
+        "column": "low",
+        "reference": "-0.19842143418585176",
+        "actual": "-0.19842143418585173",
+        "abs_error": "3E-17"
+      },
+      {
+        "column": "high",
+        "reference": "-0.17002606928755656",
+        "actual": "-0.1700260692875566",
+        "abs_error": "4E-17"
+      }
+    ]
+  },
+  {
+    "file": "pilot/stop_trials.csv",
+    "line": 45,
+    "context": {
+      "scenario": "smooth",
+      "rep": "3",
+      "percent": "50",
+      "method": "symmetric",
+      "tolerance": "0.1"
+    },
+    "delta": [
+      {
+        "column": "bound",
+        "reference": "0.08086549570129331",
+        "actual": "0.08086549570129353",
+        "abs_error": "2.2E-16"
+      }
+    ]
+  },
+  {
+    "file": "pilot/stop_summary.csv",
+    "line": 2,
+    "context": {
+      "scenario": "smooth",
+      "percent": "57.9",
+      "method": "nested",
+      "tolerance": "0.05"
+    },
+    "delta": [
+      {
+        "column": "bound",
+        "reference": "0.0304659098730761",
+        "actual": "0.03046590987307609",
+        "abs_error": "1E-17"
+      }
+    ]
+  }
+]
