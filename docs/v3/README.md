@@ -13,3 +13,6 @@ V3 研究为后续选件而追加的历史配对核对。每轮六类工件各�
 - V32 的合成逐次数据、逐批轨迹和 Git 归档见 [V32-r01 Release](https://github.com/ziguyilai/IoTJ/releases/tag/iotj-v3-v32-r01)。
 
 - [V32 审核结论](V32/审核结论.md)与[下一阶段比较方案](下一阶段比较方案.md)。A_LATE 为新主候选，冻结与 E_LATE 的同风险查询比较。
+
+- [F01 正式合成评价报告](F01/F01_正式合成评价报告.md)及[复现说明](F01/README.md)。四场景各 250 次，主要场景的四项冻结判定全部通过。常规和偶发延迟平均少查 48.12 和 58.80 条，平均等待退化上限均满足。逐次退化及压力场景另列。
+- [F01 Release](https://github.com/ziguyilai/IoTJ/releases/tag/iotj-v3-f01-r01) 含逐次数据、逐批轨迹与 Git 备份。审核状态为待审核。
