@@ -1,0 +1,30 @@
+{
+  "id": "IoTJ-V3-F01-r01",
+  "stage": "F01",
+  "formal_evaluation": true,
+  "seed": 28122028,
+  "history_repetitions_per_scenario": 250,
+  "scenarios": [
+    "smooth",
+    "delay",
+    "separated",
+    "reversal"
+  ],
+  "primary_scenarios": [
+    "smooth",
+    "delay"
+  ],
+  "candidate": "A_LATE",
+  "reference": "E_LATE",
+  "historical_regret_threshold_s_per_round": 0.1,
+  "minimum_saved_queries": 30,
+  "maximum_wait_increase_s_per_round": 0.01,
+  "interval": "paired_t_95_two_sided",
+  "decision": "all_four_upper_endpoints_strictly_below_margins",
+  "fixed_budget_diagnostic": 120,
+  "dev_configuration_sha256": "45bef78e3dcb5e1bf12b0591a8d846712a4085f05989083519aec7edc10e30de",
+  "frozen_method_commit": "0187bf68aa80d5e44b667f210957487c362390fb",
+  "development_evidence_tag": "iotj-v3-v32-r01",
+  "frozen_input_label": "iotj-v3-f01-frozen",
+  "worker_count": 4
+}

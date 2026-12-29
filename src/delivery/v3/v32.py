@@ -42,18 +42,17 @@ def path_hash(path):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def scenario(args):
-    sc,dest=args
+def replay_scenario(sc,dest,seed,reps,stage):
     out=Path(dest)
     rows=[]; timing=[]; provenance=[]; path_digests={}; n=0
     stamp=perf_counter()
     # Text output is preserved on Stella. ZIP compression applies once to the final archive.
     with (out/'trace'/f'{sc}.jsonl').open('x',encoding='utf-8',newline='\n') as f:
-        for rep in range(REPS):
-            history,future=generate(SEED,rep,sc)
-            provenance.append(dict(scenario=sc,rep=rep,seed=SEED,history=fingerprint(history),future=fingerprint(future)))
+        for rep in range(reps):
+            history,future=generate(seed,rep,sc)
+            provenance.append(dict(scenario=sc,rep=rep,seed=seed,history=fingerprint(history),future=fingerprint(future)))
             for method in METHODS:
-                obj=execute_policy(history,future,sc,SEED,rep,method)
+                obj=execute_policy(history,future,sc,seed,rep,method)
                 path_digests[rep,method]=path_hash(obj.actions)
                 for z in obj.actions:
                     # Incoming repeats the previous step's query and reply verbatim.
@@ -64,13 +63,17 @@ def scenario(args):
                 timing.append(dict(scenario=sc,rep=rep,method=method,steps=ticks.size,
                                    median_ms=float(np.median(ticks)),p95_ms=float(np.percentile(ticks,95)),
                                    sum_decision_section_ms=float(ticks.sum())))
-                rows.extend(dict(stage=STAGE,scenario=sc,rep=rep,seed=SEED,**z) for z in obj.rows+obj.cv)
-            rows.extend(dict(stage=STAGE,scenario=sc,rep=rep,seed=SEED,**z)
-                        for z in endpoints(history,future,sc,SEED,rep))
+                rows.extend(dict(stage=stage,scenario=sc,rep=rep,seed=seed,**z) for z in obj.rows+obj.cv)
+            rows.extend(dict(stage=stage,scenario=sc,rep=rep,seed=seed,**z)
+                        for z in endpoints(history,future,sc,seed,rep))
             if (rep+1)%25==0:
-                print(sc,rep+1,'/',REPS,flush=True)
+                print(sc,rep+1,'/',reps,flush=True)
     print(sc,'complete',flush=True)
     return rows,timing,provenance,path_digests,n,perf_counter()-stamp
+
+
+def scenario(args):
+    return replay_scenario(*args,SEED,REPS,STAGE)
 
 
 def read_git():
