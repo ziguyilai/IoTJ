@@ -9,6 +9,7 @@ from .v32 import replay_scenario, validate as validate_dev, EXPECTED_CONFIG
 from .f01_analysis import SCENARIOS,REPS,build,side_comparisons,fail_unless
 
 FROZEN_TAG='iotj-v3-f01-frozen'
+REPLAY_TAG='iotj-v3-f01-replay-r02'
 SEED=28122028
 METHOD_BASE='0187bf68aa80d5e44b667f210957487c362390fb'
 EXPECTED={'id':'IoTJ-V3-F01-r01','stage':'F01','formal_evaluation':True,'seed':SEED,
@@ -31,7 +32,7 @@ def validate(dev,settings):
     fail_unless(git('show',FROZEN_TAG+':configs/v3/f01.json')==settings,'settings differ from frozen tag')
     fail_unless(not git('status','--porcelain').strip(),'clean source required')
     head=git('rev-parse','HEAD').decode().strip()
-    fail_unless(head==git('rev-parse',FROZEN_TAG+'^{commit}').decode().strip(),'use frozen execution commit')
+    fail_unless(head==git('rev-parse',REPLAY_TAG+'^{commit}').decode().strip(),'use frozen execution commit')
     git('diff','--exit-code',METHOD_BASE,'--','src/delivery/v3/model.py','src/delivery/v3/policy.py',
         'src/delivery/v3/risk.py','src/delivery/v3/run.py','configs/v3/dev.json')
     return head
@@ -73,7 +74,7 @@ def execute(dev,settings,out):
     table(out/'scenario_wall.csv',[dict(scenario=s,workers=cfg['worker_count'],wall_seconds=b[5])
                                    for s,b in zip(SCENARIOS,batch,strict=True)])
     analysis(out,data)
-    manifest=dict(stage='F01',formal_evaluation=True,source=head,frozen_tag=FROZEN_TAG,
+    manifest=dict(stage='F01',formal_evaluation=True,source=head,frozen_tag=FROZEN_TAG,replay_tag=REPLAY_TAG,
                   seed=SEED,repetitions_per_scenario=REPS,rows=len(data),trace_rows=ntrace,
                   independent_histories=750,history_inputs=provenance,
                   reversal_shares_smooth_history=True,runtime=[platform.python_version(),np.__version__,scipy.__version__],

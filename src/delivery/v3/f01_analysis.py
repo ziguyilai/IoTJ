@@ -25,7 +25,7 @@ def fail_unless(ok,reason):
 
 
 def at_gate(upper,limit):
-    return upper < limit
+    return bool(upper < limit)
 
 
 def index_rows(rows):
