@@ -1,0 +1,74 @@
+2026-12-29T14:40:26+08:00
+05370f195ac8b5ad58c866289ddb6a4ec3211619
+test_approved_design (test_f01.FormalGateTests.test_approved_design) ... ok
+test_numpy_gate_serializes (test_f01.FormalGateTests.test_numpy_gate_serializes) ... ok
+test_strict_gate_and_constant_difference (test_f01.FormalGateTests.test_strict_gate_and_constant_difference) ... ok
+test_batch_ties_and_alternation (test_v31.PolicyTests.test_batch_ties_and_alternation) ... ok
+test_full_trace_and_method_order (test_v31.PolicyTests.test_full_trace_and_method_order) ... ok
+test_view_and_unchanged_first_batch_under_hidden_permutation (test_v31.PolicyTests.test_view_and_unchanged_first_batch_under_hidden_permutation) ... ok
+test_approximate_tie_does_not_issue_false_certificate (test_v31.RiskTests.test_approximate_tie_does_not_issue_false_certificate) ... ok
+test_batch_end_width_exhaustive (test_v31.RiskTests.test_batch_end_width_exhaustive) ... ok
+test_exact_marginals_and_collective_risks (test_v31.RiskTests.test_exact_marginals_and_collective_risks) ... ok
+test_wait (test_v31.RiskTests.test_wait) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.111s
+
+OK
+separated 25 / 250
+delay 25 / 250
+smooth 25 / 250
+reversal 25 / 250
+separated 50 / 250
+delay 50 / 250
+smooth 50 / 250
+reversal 50 / 250
+separated 75 / 250
+delay 75 / 250
+smooth 75 / 250
+reversal 75 / 250
+separated 100 / 250
+delay 100 / 250
+smooth 100 / 250
+reversal 100 / 250
+separated 125 / 250
+delay 125 / 250
+smooth 125 / 250
+reversal 125 / 250
+separated 150 / 250
+delay 150 / 250
+smooth 150 / 250
+reversal 150 / 250
+separated 175 / 250
+delay 175 / 250
+smooth 175 / 250
+reversal 175 / 250
+separated 200 / 250
+delay 200 / 250
+smooth 200 / 250
+reversal 200 / 250
+separated 225 / 250
+delay 225 / 250
+smooth 225 / 250
+reversal 225 / 250
+separated 250 / 250
+separated complete
+delay 250 / 250
+delay complete
+smooth 250 / 250
+smooth complete
+reversal 250 / 250
+reversal complete
+F01 OK 87000 results and 847000 trace rows
+{
+  "passed_all_four": true,
+  "passed": 4,
+  "total": 4
+}
+
+real 32.51
+user 124.60
+sys 0.34
+F01 SUMMARY OK
+TECHNICAL REPLAY MATCH: all 87000 per-trial results and 847000 trace rows are byte-identical to first-run output
+2026-12-29T14:41:02+08:00

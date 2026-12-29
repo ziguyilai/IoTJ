@@ -1,0 +1,5 @@
+scenario,workers,wall_seconds
+smooth,4,30.859900211915374
+delay,4,30.8370940790046
+separated,4,30.665528437122703
+reversal,4,30.975978709058836

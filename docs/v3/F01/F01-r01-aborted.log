@@ -1,0 +1,91 @@
+2026-12-29T14:38:54+08:00
+73d8333dda8183794dc1f99fcfb3fa9e6ab80272
+73d8333dda8183794dc1f99fcfb3fa9e6ab80272
+3.13.9 2.3.5 1.16.3
+test_approved_design (test_f01.FormalGateTests.test_approved_design) ... ok
+test_strict_gate_and_constant_difference (test_f01.FormalGateTests.test_strict_gate_and_constant_difference) ... ok
+test_batch_ties_and_alternation (test_v31.PolicyTests.test_batch_ties_and_alternation) ... ok
+test_full_trace_and_method_order (test_v31.PolicyTests.test_full_trace_and_method_order) ... ok
+test_view_and_unchanged_first_batch_under_hidden_permutation (test_v31.PolicyTests.test_view_and_unchanged_first_batch_under_hidden_permutation) ... ok
+test_approximate_tie_does_not_issue_false_certificate (test_v31.RiskTests.test_approximate_tie_does_not_issue_false_certificate) ... ok
+test_batch_end_width_exhaustive (test_v31.RiskTests.test_batch_end_width_exhaustive) ... ok
+test_exact_marginals_and_collective_risks (test_v31.RiskTests.test_exact_marginals_and_collective_risks) ... ok
+test_wait (test_v31.RiskTests.test_wait) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.110s
+
+OK
+delay 25 / 250
+separated 25 / 250
+smooth 25 / 250
+reversal 25 / 250
+separated 50 / 250
+delay 50 / 250
+reversal 50 / 250
+smooth 50 / 250
+separated 75 / 250
+delay 75 / 250
+reversal 75 / 250
+smooth 75 / 250
+separated 100 / 250
+delay 100 / 250
+reversal 100 / 250
+smooth 100 / 250
+separated 125 / 250
+delay 125 / 250
+reversal 125 / 250
+smooth 125 / 250
+separated 150 / 250
+delay 150 / 250
+reversal 150 / 250
+smooth 150 / 250
+separated 175 / 250
+reversal 175 / 250
+delay 175 / 250
+smooth 175 / 250
+separated 200 / 250
+reversal 200 / 250
+delay 200 / 250
+smooth 200 / 250
+separated 225 / 250
+reversal 225 / 250
+delay 225 / 250
+smooth 225 / 250
+separated 250 / 250
+separated complete
+reversal 250 / 250
+reversal complete
+delay 250 / 250
+delay complete
+smooth 250 / 250
+smooth complete
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "source/src/delivery/v3/f01.py", line 114, in <module>
+    main()
+    ~~~~^^
+  File "source/src/delivery/v3/f01.py", line 108, in main
+    execute(a.dev_config.read_bytes(),a.config.read_bytes(),a.out)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "source/src/delivery/v3/f01.py", line 75, in execute
+    analysis(out,data)
+    ~~~~~~~~^^^^^^^^^^
+  File "source/src/delivery/v3/f01.py", line 46, in analysis
+    (out/'verdict.json').write_text(json.dumps(verdict,indent=2)+'\n',encoding='utf-8')
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "python3.13/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "python3.13/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "python3.13/json/encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "python3.13/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type int64 is not JSON serializable
+real 32.06
+user 123.26
+sys 0.37
