@@ -1,0 +1,9 @@
+﻿window_label,version_label,method,cache_state,status,evidence_ref,boundary_label,bytes_origin,d_rows,b_rows,d_unique_keys,b_unique_keys,matched_1to1,d_duplicate_keys,b_duplicate_keys,d_unmatched,b_unmatched,ambiguous_pairs,wrong_version,clock_offset_ms,clock_uncertainty_ms,normal_arrival_missing,history_risk_s_per_round,realized_history_regret_s_per_round,priority_choice,paired_queries,valid_batches,serial_round_trips,retries,wire_up_B,wire_down_B,wire_total_B,init_marginals_B,init_index_B,request_B,business_reply_B,setup_and_retry_B,gateway_extra_ingress_B,other_and_overhead_B,join_ms,decision_ready_ms,measurement_uncertainty_B,notes
+,,E_LATE,cold,pending
+,,E_LATE,warm,pending
+,,A_LATE,cold,pending
+,,A_LATE,warm,pending
+,,LOCAL_JOIN,cold,pending
+,,LOCAL_JOIN,warm,pending
+,,GATEWAY_SUMMARY,cold,pending
+,,GATEWAY_SUMMARY,warm,pending
